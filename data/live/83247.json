@@ -4,12 +4,12 @@
  "home": "VFB",
  "away": "SGE",
  "kickoff": "2026-11-28T17:30:00Z",
- "updated_at": "2026-11-28T19:06:04+00:00",
+ "updated_at": "2026-11-28T19:07:06+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "65'",
+  "minute": "75'",
   "reason": null,
   "score": [
    2,
@@ -17,6 +17,36 @@
   ]
  },
  "events": [
+  {
+   "min": 73,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Noël Aséko",
+   "in_id": 1596359,
+   "out": "Mario Götze",
+   "out_id": 177714
+  },
+  {
+   "min": 67,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Chris Führich",
+   "in_id": 892679,
+   "out": "Atakan Karazor",
+   "out_id": 684983
+  },
+  {
+   "min": 67,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Bilal El Khannouss",
+   "in_id": 1340895,
+   "out": "Ramon Hendriks",
+   "out_id": 1125187
+  },
   {
    "min": 64,
    "plus": null,
@@ -138,24 +168,24 @@
  ],
  "stats": {
   "BallPossesion": [
-   48,
-   52
+   50,
+   50
   ],
   "expected_goals": [
-   0.9,
-   1.07
+   1.13,
+   1.14
   ],
   "total_shots": [
-   9,
-   14
+   13,
+   16
   ],
   "ShotsOnTarget": [
-   3,
-   5
+   4,
+   6
   ],
   "touches_opp_box": [
-   11,
-   25
+   20,
+   26
   ],
   "big_chance": [
    2,
@@ -167,72 +197,72 @@
   ],
   "accurate_passes": [
    {
-    "n": 213,
+    "n": 257,
     "pct": 78
    },
    {
-    "n": 229,
-    "pct": 79
+    "n": 254,
+    "pct": 78
    }
   ],
   "yellow_cards": [
    2,
-   0
+   1
   ],
   "corners": [
-   2,
+   4,
    7
   ],
   "blocked_shots": [
-   6,
+   7,
    6
   ],
   "shots_inside_box": [
-   6,
-   12
+   9,
+   13
   ],
   "expected_goals_open_play": [
-   0.4,
-   0.76
+   0.56,
+   0.82
   ],
   "expected_goals_set_play": [
-   0.5,
+   0.57,
    0.31
   ],
   "expected_goals_on_target": [
-   1.71,
-   1.44
+   1.72,
+   1.69
   ],
   "passes": [
-   273,
-   290
+   328,
+   327
   ],
   "own_half_passes": [
-   118,
-   118
+   130,
+   125
   ],
   "opposition_half_passes": [
-   95,
-   111
+   127,
+   129
   ],
   "long_balls_accurate": [
    {
-    "n": 13,
-    "pct": 33
+    "n": 16,
+    "pct": 36
    },
    {
-    "n": 17,
-    "pct": 44
+    "n": 19,
+    "pct": 43
    }
   ],
   "accurate_crosses": [
    {
-    "n": 4,
-    "pct": 33
+    "n": 6,
+    "pct": 38
    },
    {
     "n": 3,
-    "pct": 13
+    "pct": 14
    }
   ],
   "Offsides": [
@@ -240,53 +270,53 @@
    1
   ],
   "tackles": [
-   17,
-   7
+   16,
+   9
   ],
   "interceptions": [
-   8,
+   9,
    7
   ],
   "shot_blocks": [
    6,
-   5
+   6
   ],
   "clearances": [
-   29,
-   17
+   31,
+   21
   ],
   "keeper_saves": [
-   3,
-   1
+   4,
+   2
   ],
   "duel_won": [
-   39,
-   31
+   43,
+   35
   ],
   "ground_duels_won": [
    {
-    "n": 28,
-    "pct": 61
+    "n": 31,
+    "pct": 58
    },
    {
-    "n": 18,
-    "pct": 39
+    "n": 22,
+    "pct": 42
    }
   ],
   "aerials_won": [
    {
-    "n": 11,
-    "pct": 46
+    "n": 12,
+    "pct": 48
    },
    {
     "n": 13,
-    "pct": 54
+    "pct": 52
    }
   ],
   "dribbles_succeeded": [
    {
-    "n": 4,
-    "pct": 50
+    "n": 7,
+    "pct": 58
    },
    {
     "n": 4,
@@ -298,7 +328,7 @@
    0
   ],
   "fouls": [
-   8,
+   10,
    8
   ]
  },
@@ -569,43 +599,43 @@
   ],
   [
    65,
-   null
+   -11
   ],
   [
    66,
-   null
+   0
   ],
   [
    67,
-   null
+   0
   ],
   [
    68,
-   null
+   16
   ],
   [
    69,
-   null
+   0
   ],
   [
    70,
-   null
+   16
   ],
   [
    71,
-   null
+   100
   ],
   [
    72,
-   null
+   100
   ],
   [
    73,
-   null
+   100
   ],
   [
    74,
-   null
+   98
   ],
   [
    75,
@@ -975,31 +1005,122 @@
    "type": "RightFoot",
    "result": "goal",
    "own_goal": false
+  },
+  {
+   "team": "SGE",
+   "player": "Jonathan Burkardt",
+   "min": 65,
+   "x": 89.3,
+   "y": 17.5533757979,
+   "xg": 0.02952026203274727,
+   "xgot": 0.2528720498085022,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "saved",
+   "own_goal": false
+  },
+  {
+   "team": "VFB",
+   "player": "Deniz Undav",
+   "min": 69,
+   "x": 82.1470873792,
+   "y": 34.68625,
+   "xg": 0.04698624089360237,
+   "xgot": 0.01342028472572565,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "saved",
+   "own_goal": false
+  },
+  {
+   "team": "SGE",
+   "player": "Ritsu Doan",
+   "min": 70,
+   "x": 82.7101941752,
+   "y": 41.888125,
+   "xg": 0.033064521849155426,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "miss",
+   "own_goal": false
+  },
+  {
+   "team": "VFB",
+   "player": "Jeff Chabot",
+   "min": 71,
+   "x": 93.7,
+   "y": 30.492499999999996,
+   "xg": 0.018088774755597115,
+   "xgot": 0,
+   "situation": "FromCorner",
+   "type": "Header",
+   "result": "miss",
+   "own_goal": false
+  },
+  {
+   "team": "VFB",
+   "player": "Jamie Leweling",
+   "min": 71,
+   "x": 93,
+   "y": 26.942142857,
+   "xg": 0.1150229200720787,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "blocked",
+   "own_goal": false
+  },
+  {
+   "team": "VFB",
+   "player": "Bilal El Khannouss",
+   "min": 72,
+   "x": 100.8275862072,
+   "y": 26.69,
+   "xg": 0.05112491548061371,
+   "xgot": 0,
+   "situation": "FromCorner",
+   "type": "Header",
+   "result": "miss",
+   "own_goal": false
+  },
+  {
+   "team": "VFB",
+   "player": "Bilal El Khannouss",
+   "min": 74,
+   "x": 96.4122807008,
+   "y": 46.1727388498,
+   "xg": 0.0553,
+   "xgot": 0.2922,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "saved",
+   "own_goal": false
   }
  ],
  "zones": {
   "home": {
-   "left": 32,
-   "center": 41,
-   "right": 27
+   "left": 36,
+   "center": 40,
+   "right": 24
   },
   "away": {
-   "left": 19,
-   "center": 33,
-   "right": 48
+   "left": 22,
+   "center": 32,
+   "right": 46
   }
  },
  "lineups": {
   "home": {
    "team": "VFB",
    "formation": "3-4-1-2",
-   "rating": 6.9,
+   "rating": 7,
    "players": [
     {
      "id": 1478098,
      "name": "Dennis Seimen",
      "pos_id": 11,
-     "rating": 6.2,
+     "rating": 6.5,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -1008,7 +1129,7 @@
      "id": 1270002,
      "name": "Luca Jaquez",
      "pos_id": 33,
-     "rating": 7.6,
+     "rating": 7.7,
      "captain": false,
      "x": 0.21,
      "y": 0.292
@@ -1017,7 +1138,7 @@
      "id": 867080,
      "name": "Jeff Chabot",
      "pos_id": 35,
-     "rating": 6.4,
+     "rating": 6.7,
      "captain": false,
      "x": 0.5,
      "y": 0.292
@@ -1035,7 +1156,7 @@
      "id": 1074968,
      "name": "Jamie Leweling",
      "pos_id": 62,
-     "rating": 6.8,
+     "rating": 6.9,
      "captain": false,
      "x": 0.125,
      "y": 0.485
@@ -1062,7 +1183,7 @@
      "id": 614384,
      "name": "Maximilian Mittelstädt",
      "pos_id": 68,
-     "rating": 7.6,
+     "rating": 8,
      "captain": false,
      "x": 0.875,
      "y": 0.485
@@ -1080,7 +1201,7 @@
      "id": 840241,
      "name": "Ermedin Demirović",
      "pos_id": 104,
-     "rating": 7.2,
+     "rating": 7.5,
      "captain": false,
      "x": 0.3,
      "y": 0.87
@@ -1089,7 +1210,7 @@
      "id": 661519,
      "name": "Deniz Undav",
      "pos_id": 106,
-     "rating": 7.9,
+     "rating": 8.1,
      "captain": true,
      "x": 0.7,
      "y": 0.87
@@ -1099,13 +1220,13 @@
   "away": {
    "team": "SGE",
    "formation": "4-4-2",
-   "rating": 6.8,
+   "rating": 6.9,
    "players": [
     {
      "id": 1281100,
      "name": "Noah Atubolu",
      "pos_id": 11,
-     "rating": 5.9,
+     "rating": 6,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -1114,7 +1235,7 @@
      "id": 1175708,
      "name": "Ansgar Knauff",
      "pos_id": 32,
-     "rating": 8,
+     "rating": 8.1,
      "captain": false,
      "x": 0.125,
      "y": 0.357
@@ -1132,7 +1253,7 @@
      "id": 1073941,
      "name": "Lilian Brassier",
      "pos_id": 36,
-     "rating": 6.5,
+     "rating": 6.6,
      "captain": false,
      "x": 0.625,
      "y": 0.357
@@ -1141,7 +1262,7 @@
      "id": 1421821,
      "name": "Elias Baum",
      "pos_id": 38,
-     "rating": 6.3,
+     "rating": 6.5,
      "captain": false,
      "x": 0.875,
      "y": 0.357
@@ -1159,7 +1280,7 @@
      "id": 177714,
      "name": "Mario Götze",
      "pos_id": 74,
-     "rating": 6.5,
+     "rating": 6.8,
      "captain": false,
      "x": 0.375,
      "y": 0.613
@@ -1177,7 +1298,7 @@
      "id": 1345875,
      "name": "Farès Chaïbi",
      "pos_id": 78,
-     "rating": 6.1,
+     "rating": 6.2,
      "captain": false,
      "x": 0.875,
      "y": 0.613
@@ -1195,7 +1316,7 @@
      "id": 947901,
      "name": "Jonathan Burkardt",
      "pos_id": 106,
-     "rating": 7.7,
+     "rating": 8,
      "captain": false,
      "x": 0.7,
      "y": 0.87
@@ -1209,18 +1330,18 @@
    "team": "SGE",
    "name": "Mario Götze",
    "keeper": false,
-   "rating": 6.47,
+   "rating": 6.82,
    "goals": 0,
    "assists": 0,
-   "xa": 0.07,
-   "key_passes": 2,
-   "touches": 43,
+   "xa": 0.08,
+   "key_passes": 3,
+   "touches": 49,
    "touches_box": 2,
    "dribbles": 0,
-   "final_third_passes": 8,
+   "final_third_passes": 9,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 2,
+   "recoveries": 3,
    "duels_won": 2,
    "duels_lost": 4
   },
@@ -1235,21 +1356,22 @@
    "team": "VFB",
    "name": "Maximilian Mittelstädt",
    "keeper": false,
-   "rating": 7.55,
+   "rating": 8.02,
    "goals": 0,
    "assists": 0,
    "xg": 0.05,
-   "xa": 0.25,
+   "xa": 0.36,
    "shots": 1,
-   "key_passes": 1,
-   "touches": 58,
+   "key_passes": 3,
+   "touches": 75,
    "touches_box": 0,
    "dribbles": 1,
+   "final_third_passes": 3,
    "tackles": 3,
-   "interceptions": 1,
-   "recoveries": 5,
+   "interceptions": 2,
+   "recoveries": 7,
    "duels_won": 6,
-   "duels_lost": 3
+   "duels_lost": 4
   },
   {
    "id": 625175,
@@ -1260,35 +1382,35 @@
    "goals": 1,
    "assists": 0,
    "xg": 0.28,
-   "xa": 0.01,
+   "xa": 0.02,
    "shots": 2,
    "key_passes": 1,
-   "touches": 41,
+   "touches": 50,
    "touches_box": 2,
    "final_third_passes": 4,
    "tackles": 4,
    "interceptions": 1,
-   "recoveries": 2,
+   "recoveries": 3,
    "duels_won": 6,
-   "duels_lost": 6
+   "duels_lost": 7
   },
   {
    "id": 628201,
    "team": "SGE",
    "name": "Robin Koch",
    "keeper": false,
-   "rating": 7.81,
+   "rating": 7.84,
    "goals": 0,
    "assists": 1,
    "xa": 0.11,
    "key_passes": 2,
-   "touches": 57,
+   "touches": 61,
    "touches_box": 2,
    "dribbles": 1,
    "final_third_passes": 4,
    "tackles": 0,
    "interceptions": 3,
-   "recoveries": 2,
+   "recoveries": 3,
    "duels_won": 5,
    "duels_lost": 5
   },
@@ -1297,14 +1419,14 @@
    "team": "SGE",
    "name": "Ritsu Doan",
    "keeper": false,
-   "rating": 6.15,
+   "rating": 6.16,
    "goals": 0,
    "assists": 0,
-   "xg": 0.07,
+   "xg": 0.1,
    "xa": 0.04,
-   "shots": 1,
+   "shots": 2,
    "key_passes": 0,
-   "touches": 42,
+   "touches": 44,
    "touches_box": 2,
    "dribbles": 0,
    "final_third_passes": 4,
@@ -1319,22 +1441,22 @@
    "team": "VFB",
    "name": "Deniz Undav",
    "keeper": false,
-   "rating": 7.85,
+   "rating": 8.07,
    "goals": 0,
    "assists": 1,
-   "xg": 0.07,
-   "xa": 0.53,
-   "shots": 2,
-   "key_passes": 3,
-   "touches": 29,
-   "touches_box": 2,
+   "xg": 0.11,
+   "xa": 0.64,
+   "shots": 3,
+   "key_passes": 4,
+   "touches": 38,
+   "touches_box": 3,
    "dribbles": 1,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 2,
    "interceptions": 1,
    "recoveries": 2,
-   "duels_won": 4,
-   "duels_lost": 3
+   "duels_won": 5,
+   "duels_lost": 4
   },
   {
    "id": 684983,
@@ -1359,19 +1481,19 @@
    "team": "VFB",
    "name": "Ermedin Demirović",
    "keeper": false,
-   "rating": 7.19,
+   "rating": 7.52,
    "goals": 0,
    "assists": 1,
-   "xa": 0.08,
-   "key_passes": 2,
-   "touches": 21,
+   "xa": 0.1,
+   "key_passes": 3,
+   "touches": 26,
    "touches_box": 1,
-   "dribbles": 0,
-   "final_third_passes": 1,
+   "dribbles": 1,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_won": 2,
+   "duels_won": 3,
    "duels_lost": 6
   },
   {
@@ -1379,19 +1501,21 @@
    "team": "VFB",
    "name": "Jeff Chabot",
    "keeper": false,
-   "rating": 6.44,
+   "rating": 6.68,
    "goals": 0,
    "assists": 0,
+   "xg": 0.02,
+   "shots": 1,
    "key_passes": 0,
-   "touches": 43,
-   "touches_box": 0,
-   "dribbles": 0,
+   "touches": 53,
+   "touches_box": 1,
+   "dribbles": 1,
    "final_third_passes": 4,
    "tackles": 0,
    "interceptions": 1,
    "recoveries": 3,
-   "duels_won": 3,
-   "duels_lost": 2
+   "duels_won": 4,
+   "duels_lost": 3
   },
   {
    "id": 869298,
@@ -1419,7 +1543,20 @@
    "id": 892679,
    "team": "VFB",
    "name": "Chris Führich",
-   "keeper": false
+   "keeper": false,
+   "rating": 6.46,
+   "goals": 0,
+   "assists": 0,
+   "xa": 0.1,
+   "key_passes": 0,
+   "touches": 7,
+   "touches_box": 3,
+   "dribbles": 1,
+   "final_third_passes": 3,
+   "tackles": 0,
+   "interceptions": 0,
+   "recoveries": 2,
+   "duels_won": 1
   },
   {
    "id": 928454,
@@ -1432,20 +1569,20 @@
    "team": "SGE",
    "name": "Jonathan Burkardt",
    "keeper": false,
-   "rating": 7.73,
+   "rating": 7.97,
    "goals": 0,
    "assists": 1,
-   "xg": 0.2,
+   "xg": 0.23,
    "xa": 0.32,
-   "shots": 3,
+   "shots": 4,
    "key_passes": 3,
-   "touches": 35,
-   "touches_box": 5,
+   "touches": 40,
+   "touches_box": 6,
    "final_third_passes": 3,
-   "tackles": 1,
+   "tackles": 2,
    "interceptions": 0,
    "recoveries": 3,
-   "duels_won": 5,
+   "duels_won": 6,
    "duels_lost": 5
   },
   {
@@ -1453,16 +1590,16 @@
    "team": "VFB",
    "name": "Angelo Stiller",
    "keeper": false,
-   "rating": 6.22,
+   "rating": 6.03,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 7,
+   "touches": 10,
    "touches_box": 0,
-   "tackles": 1,
+   "tackles": 0,
    "interceptions": 0,
    "recoveries": 0,
-   "duels_won": 2,
+   "duels_won": 1,
    "duels_lost": 1
   },
   {
@@ -1470,40 +1607,40 @@
    "team": "SGE",
    "name": "Lilian Brassier",
    "keeper": false,
-   "rating": 6.45,
+   "rating": 6.55,
    "goals": 0,
    "assists": 0,
    "xg": 0.09,
    "xa": 0.08,
    "shots": 1,
    "key_passes": 0,
-   "touches": 46,
+   "touches": 51,
    "touches_box": 1,
    "final_third_passes": 4,
-   "tackles": 0,
+   "tackles": 1,
    "interceptions": 1,
    "recoveries": 2,
-   "duels_won": 2
+   "duels_won": 3
   },
   {
    "id": 1074968,
    "team": "VFB",
    "name": "Jamie Leweling",
    "keeper": false,
-   "rating": 6.83,
+   "rating": 6.9,
    "goals": 0,
    "assists": 0,
-   "xg": 0.06,
+   "xg": 0.17,
    "xa": 0.03,
-   "shots": 2,
+   "shots": 3,
    "key_passes": 0,
-   "touches": 41,
-   "touches_box": 3,
+   "touches": 46,
+   "touches_box": 6,
    "dribbles": 1,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 2,
    "interceptions": 0,
-   "recoveries": 4,
+   "recoveries": 5,
    "duels_won": 4,
    "duels_lost": 2
   },
@@ -1517,7 +1654,7 @@
    "assists": 0,
    "xa": 0.12,
    "key_passes": 1,
-   "touches": 47,
+   "touches": 48,
    "touches_box": 1,
    "final_third_passes": 10,
    "tackles": 2,
@@ -1531,19 +1668,19 @@
    "team": "SGE",
    "name": "Raphael Onyedika",
    "keeper": false,
-   "rating": 6.56,
+   "rating": 6.58,
    "goals": 0,
    "assists": 0,
    "xa": 0.18,
    "key_passes": 1,
-   "touches": 39,
+   "touches": 46,
    "touches_box": 0,
-   "final_third_passes": 3,
+   "final_third_passes": 5,
    "tackles": 2,
    "interceptions": 0,
    "recoveries": 2,
    "duels_won": 4,
-   "duels_lost": 4
+   "duels_lost": 5
   },
   {
    "id": 1164506,
@@ -1556,22 +1693,22 @@
    "team": "SGE",
    "name": "Ansgar Knauff",
    "keeper": false,
-   "rating": 7.97,
+   "rating": 8.09,
    "goals": 1,
    "assists": 0,
    "xg": 0.07,
    "xa": 0.06,
    "shots": 2,
    "key_passes": 0,
-   "touches": 65,
+   "touches": 75,
    "touches_box": 3,
    "dribbles": 2,
    "final_third_passes": 2,
    "tackles": 2,
    "interceptions": 1,
-   "recoveries": 10,
-   "duels_won": 5,
-   "duels_lost": 4
+   "recoveries": 12,
+   "duels_won": 6,
+   "duels_lost": 5
   },
   {
    "id": 1176780,
@@ -1584,20 +1721,20 @@
    "team": "VFB",
    "name": "Luca Jaquez",
    "keeper": false,
-   "rating": 7.57,
+   "rating": 7.65,
    "goals": 1,
    "assists": 0,
    "xg": 0.39,
    "xa": 0.01,
    "shots": 1,
    "key_passes": 0,
-   "touches": 39,
+   "touches": 44,
    "touches_box": 1,
    "final_third_passes": 2,
    "tackles": 1,
    "interceptions": 1,
-   "recoveries": 2,
-   "duels_won": 3,
+   "recoveries": 3,
+   "duels_won": 4,
    "duels_lost": 1
   },
   {
@@ -1611,34 +1748,45 @@
    "team": "SGE",
    "name": "Noah Atubolu",
    "keeper": true,
-   "rating": 5.9,
-   "recoveries": 5,
-   "touches": 28,
+   "rating": 6.03,
+   "recoveries": 6,
+   "touches": 33,
    "tackles": 0,
-   "final_third_passes": 4,
+   "final_third_passes": 5,
    "interceptions": 0
   },
   {
    "id": 1340895,
    "team": "VFB",
    "name": "Bilal El Khannouss",
-   "keeper": false
+   "keeper": false,
+   "rating": 6.02,
+   "goals": 0,
+   "assists": 0,
+   "xg": 0.05,
+   "shots": 1,
+   "key_passes": 0,
+   "touches": 6,
+   "touches_box": 1,
+   "tackles": 0,
+   "interceptions": 0,
+   "recoveries": 0
   },
   {
    "id": 1345875,
    "team": "SGE",
    "name": "Farès Chaïbi",
    "keeper": false,
-   "rating": 6.07,
+   "rating": 6.24,
    "goals": 0,
    "assists": 0,
    "xg": 0.13,
-   "xa": 0.08,
+   "xa": 0.09,
    "shots": 3,
-   "key_passes": 0,
-   "touches": 30,
+   "key_passes": 1,
+   "touches": 36,
    "touches_box": 6,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
@@ -1661,20 +1809,20 @@
    "team": "SGE",
    "name": "Elias Baum",
    "keeper": false,
-   "rating": 6.32,
+   "rating": 6.45,
    "goals": 0,
    "assists": 0,
    "xg": 0.04,
    "xa": 0.09,
    "shots": 1,
    "key_passes": 1,
-   "touches": 28,
+   "touches": 33,
    "touches_box": 1,
    "dribbles": 1,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 2,
    "interceptions": 0,
-   "recoveries": 0,
+   "recoveries": 1,
    "duels_won": 4,
    "duels_lost": 2
   },
@@ -1689,24 +1837,24 @@
    "xg": 0.48,
    "shots": 3,
    "key_passes": 0,
-   "touches": 26,
+   "touches": 29,
    "touches_box": 3,
    "dribbles": 0,
    "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 1,
    "recoveries": 4,
-   "duels_won": 1,
-   "duels_lost": 7
+   "duels_won": 2,
+   "duels_lost": 8
   },
   {
    "id": 1478098,
    "team": "VFB",
    "name": "Dennis Seimen",
    "keeper": true,
-   "rating": 6.15,
-   "recoveries": 7,
-   "touches": 31,
+   "rating": 6.54,
+   "recoveries": 8,
+   "touches": 35,
    "tackles": 0,
    "final_third_passes": 1,
    "interceptions": 0
