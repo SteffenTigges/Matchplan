@@ -32,7 +32,7 @@
      {
       "key": "possession",
       "label": "Ballbesitz Ø",
-      "value": 0.4145,
+      "value": 0.4136,
       "fmt": "pct",
       "rank": 18
      }
@@ -59,7 +59,7 @@
   {
    "key": "against_minus_xga",
    "label": "Gegentore minus zugelassene xG",
-   "value": -7.61,
+   "value": -7.23,
    "fmt": "signed1",
    "rank": 1
   },
@@ -82,7 +82,7 @@
   {
    "key": "possession",
    "label": "Ballbesitz Ø",
-   "value": 0.4145,
+   "value": 0.4136,
    "fmt": "pct",
    "rank": 18
   },
@@ -103,7 +103,7 @@
   {
    "key": "xgot_pg",
    "label": "xGOT pro Spiel",
-   "value": 0.9173,
+   "value": 0.8709,
    "fmt": "dec2",
    "rank": 18
   }
@@ -144,7 +144,7 @@
    "evidence": [
     {
      "label": "Angriffe der Gegner über links",
-     "value": 0.40700000000000003,
+     "value": 0.408,
      "fmt": "pct"
     }
    ]
@@ -156,7 +156,7 @@
     {
      "key": "aerial_rate",
      "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4863,
+     "value": 0.484,
      "fmt": "pct",
      "rank": 13
     }
@@ -199,7 +199,7 @@
    "evidence": [
     {
      "label": "Angriffe der Gegner über links",
-     "value": 0.40700000000000003,
+     "value": 0.408,
      "fmt": "pct"
     }
    ]
@@ -210,28 +210,28 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.4145,
+    "value": 0.4136,
     "fmt": "pct",
     "rank": 18
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.7302,
+    "value": 0.7309,
     "fmt": "pct",
     "rank": 18
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3435,
+    "value": 0.3441,
     "fmt": "pct",
     "rank": 15
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.3432,
+    "value": 0.3412,
     "fmt": "pct",
     "rank": 18
    },
@@ -245,7 +245,7 @@
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.4212,
+    "value": 0.4198,
     "fmt": "pct",
     "rank": 15
    }
@@ -260,7 +260,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 3,
-    "xg": 5.65,
+    "xg": 5.74,
     "shots": 63,
     "share": 0.5
    },
@@ -272,7 +272,7 @@
    },
    "Standard": {
     "goals": 2,
-    "xg": 4.19,
+    "xg": 4.16,
     "shots": 41,
     "share": 0.333
    },
@@ -304,7 +304,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.2136,
+    "value": 1.2191,
     "fmt": "dec2",
     "rank": 16
    },
@@ -318,14 +318,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1043,
+    "value": 0.1048,
     "fmt": "dec2",
-    "rank": 14
+    "rank": 13
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -7.35,
+    "value": -7.41,
     "fmt": "signed1",
     "rank": 18
    }
@@ -335,19 +335,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 10,
-    "xg": 13.09,
+    "xg": 13.24,
     "shots": 109,
     "share": 0.526
    },
    "Konter": {
     "goals": 5,
-    "xg": 7.51,
+    "xg": 7.36,
     "shots": 23,
     "share": 0.263
    },
    "Standard": {
     "goals": 2,
-    "xg": 4.75,
+    "xg": 4.37,
     "shots": 42,
     "share": 0.105
    },
@@ -368,8 +368,8 @@
   ],
   "goals": 19,
   "opp_zones": {
-   "left": 40.7,
-   "center": 24.5,
+   "left": 40.8,
+   "center": 24.4,
    "right": 34.8
   },
   "metrics": [
@@ -383,7 +383,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 2.4191,
+    "value": 2.3845,
     "fmt": "dec2",
     "rank": 17
    },
@@ -415,16 +415,16 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.3591,
+    "value": 0.3573,
     "fmt": "dec2",
     "rank": 13
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.4345,
+    "value": 0.4,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "corners_pg",
@@ -446,7 +446,7 @@
    "minutes": 547,
    "goals": 1,
    "assists": 1,
-   "rating": 6.41,
+   "rating": 6.39,
    "xg90": 0.58,
    "xa90": 0.11,
    "why": [
@@ -461,7 +461,7 @@
    "minutes": 857,
    "goals": 2,
    "assists": 0,
-   "rating": 7.11,
+   "rating": 7.1,
    "xg90": 0.26,
    "xa90": 0.3,
    "why": [
@@ -485,6 +485,21 @@
    ]
   },
   {
+   "id": 1659420,
+   "name": "Vitalie Becker",
+   "pos": "LWB",
+   "minutes": 459,
+   "goals": 0,
+   "assists": 0,
+   "rating": 6.4,
+   "xg90": 0.01,
+   "xa90": 0.2,
+   "why": [
+    "Tacklings (100. Perzentil)",
+    "Rote Karten (100. Perzentil)"
+   ]
+  },
+  {
    "id": 518346,
    "name": "Robin Gosens",
    "pos": "LB",
@@ -494,21 +509,6 @@
    "rating": 6.75,
    "xg90": 0.12,
    "xa90": 0.09,
-   "why": [
-    "Gelbe Karten (100. Perzentil)",
-    "Rote Karten (100. Perzentil)"
-   ]
-  },
-  {
-   "id": 1249185,
-   "name": "Soufian El-Faouzi",
-   "pos": "DM",
-   "minutes": 853,
-   "goals": 0,
-   "assists": 0,
-   "rating": 6.84,
-   "xg90": 0.05,
-   "xa90": 0.15,
    "why": [
     "Gelbe Karten (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
@@ -525,7 +525,7 @@
   "Angriff": {
    "id": 1047664,
    "name": "Adil Aouchiche",
-   "rating": 7.11,
+   "rating": 7.1,
    "minutes": 857
   },
   "Mittelfeld": {
