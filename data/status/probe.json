@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-28T17:30:54+00:00",
-  "ok_count": 6,
+  "checked_at": "2026-11-28T19:28:59+00:00",
+  "ok_count": 7,
   "total": 9,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 790,
-      "bytes": 373580,
+      "elapsed_ms": 763,
+      "bytes": 374816,
       "error": null,
       "purpose": "Spielplan, Ergebnisse, Tabelle",
       "sample": null
@@ -21,8 +21,8 @@
       "url": "https://www.fotmob.com/leagues/54/overview/bundesliga",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 99,
-      "bytes": 1076242,
+      "elapsed_ms": 745,
+      "bytes": 1055523,
       "error": null,
       "purpose": "Spielstatistik, Noten, Kader",
       "sample": null
@@ -33,7 +33,7 @@
       "url": "https://understat.com/league/Bundesliga/2026",
       "ok": false,
       "status": 200,
-      "elapsed_ms": 478,
+      "elapsed_ms": 890,
       "bytes": 26719,
       "error": "Inhalt unerwartet",
       "purpose": "xG pro Schuss, Schusskarten",
@@ -45,8 +45,8 @@
       "url": "https://www.bundesliga.com/en/bundesliga/stats/players/distance",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 157,
-      "bytes": 994486,
+      "elapsed_ms": 100,
+      "bytes": 994441,
       "error": null,
       "purpose": "Laufdaten, Match Facts",
       "sample": null
@@ -57,8 +57,8 @@
       "url": "https://www.ligainsider.de/borussia-moenchengladbach/5/",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 548,
-      "bytes": 274088,
+      "elapsed_ms": 749,
+      "bytes": 274301,
       "error": null,
       "purpose": "Voraussichtliche Aufstellungen, Ausfälle",
       "sample": null
@@ -69,7 +69,7 @@
       "url": "https://cdn.ligainsider.de/images/teams/small/fc-bayern-muenchen-wappen.png",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 571,
+      "elapsed_ms": 772,
       "bytes": 0,
       "error": null,
       "purpose": "Spielerfotos, Wappen",
@@ -79,13 +79,13 @@
       "key": "transfermarkt",
       "name": "Transfermarkt",
       "url": "https://www.transfermarkt.de/bundesliga/startseite/wettbewerb/L1",
-      "ok": false,
-      "status": 202,
-      "elapsed_ms": 248,
-      "bytes": 0,
-      "error": "HTTP 202",
+      "ok": true,
+      "status": 200,
+      "elapsed_ms": 253,
+      "bytes": 237638,
+      "error": null,
       "purpose": "Karrieren, Marktwerte",
-      "sample": ""
+      "sample": null
     },
     {
       "key": "clubelo",
@@ -95,7 +95,7 @@
       "status": null,
       "elapsed_ms": null,
       "bytes": null,
-      "error": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /Bayern (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x79e37ab79c40>, 'Connection to api.clubelo.com timed out. (connect timeout=30)'))",
+      "error": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /Bayern (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x74fbbcc4dd00>, 'Connection to api.clubelo.com timed out. (connect timeout=30)'))",
       "purpose": "Elo-Stärke der Teams",
       "sample": null
     },
@@ -105,7 +105,7 @@
       "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 889,
+      "elapsed_ms": 1397,
       "bytes": 43269,
       "error": null,
       "purpose": "Quoten, historische Ergebnisse",

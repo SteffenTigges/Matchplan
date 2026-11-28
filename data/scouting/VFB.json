@@ -1,7 +1,7 @@
 {
  "team": "VFB",
- "matches": 10,
- "fotmob_matches": 10,
+ "matches": 11,
+ "fotmob_matches": 11,
  "idea": {
   "formations": [
    {
@@ -11,37 +11,34 @@
    {
     "formation": "4-2-3-1",
     "games": 4
+   },
+   {
+    "formation": "3-4-1-2",
+    "games": 1
    }
   ],
   "tags": []
  },
  "next": {
-  "id": 83247,
-  "home": "VFB",
-  "away": "SGE",
-  "kickoff": "2026-11-28T17:30:00Z",
-  "tip": [
-   2,
-   1
-  ],
-  "probs": [
-   0.5419,
-   0.2092,
-   0.249
-  ]
+  "id": 83263,
+  "home": "SVE",
+  "away": "VFB",
+  "kickoff": "2026-12-06T16:30:00Z",
+  "tip": null,
+  "probs": null
  },
  "strengths": [
   {
    "key": "cross_accuracy",
    "label": "Flankenquote",
-   "value": 0.3099,
+   "value": 0.309,
    "fmt": "pct",
    "rank": 2
   },
   {
    "key": "against_minus_xga",
    "label": "Gegentore minus zugelassene xG",
-   "value": -7.5,
+   "value": -6.73,
    "fmt": "signed1",
    "rank": 2
   }
@@ -50,60 +47,27 @@
   {
    "key": "shots_against_pg",
    "label": "Zugelassene Schüsse pro Spiel",
-   "value": 19.3,
+   "value": 19.3636,
    "fmt": "dec1",
    "rank": 18
   },
   {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
-   "value": 13.2,
+   "value": 14.3636,
    "fmt": "dec1",
-   "rank": 18
+   "rank": 17
   },
   {
    "key": "goals_minus_xg",
    "label": "Tore minus xG",
-   "value": -4.63,
+   "value": -4.83,
    "fmt": "signed1",
    "rank": 17
   }
  ],
- "matchplan": [
-  {
-   "key": "late",
-   "text": "Kassieren spät: in der Schlussphase Druck machen, Wechsel offensiv denken.",
-   "evidence": [
-    {
-     "label": "Gegentore ab der 76. Minute",
-     "value": 5,
-     "fmt": "int"
-    },
-    {
-     "label": "Anteil an allen Gegentoren",
-     "value": 0.3333333333333333,
-     "fmt": "pct"
-    }
-   ]
-  }
- ],
+ "matchplan": [],
  "findings": [
-  {
-   "key": "late",
-   "text": "Kassieren spät: in der Schlussphase Druck machen, Wechsel offensiv denken.",
-   "evidence": [
-    {
-     "label": "Gegentore ab der 76. Minute",
-     "value": 5,
-     "fmt": "int"
-    },
-    {
-     "label": "Anteil an allen Gegentoren",
-     "value": 0.3333333333333333,
-     "fmt": "pct"
-    }
-   ]
-  },
   {
    "key": "strength",
    "text": "Stark: Flankenquote (Platz 2)",
@@ -111,7 +75,7 @@
     {
      "key": "cross_accuracy",
      "label": "Flankenquote",
-     "value": 0.3099,
+     "value": 0.309,
      "fmt": "pct",
      "rank": 2
     }
@@ -124,7 +88,7 @@
     {
      "key": "against_minus_xga",
      "label": "Gegentore minus zugelassene xG",
-     "value": -7.5,
+     "value": -6.73,
      "fmt": "signed1",
      "rank": 2
     }
@@ -136,70 +100,145 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.532,
+    "value": 0.5264,
     "fmt": "pct",
     "rank": 6
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8265,
+    "value": 0.8228,
     "fmt": "pct",
     "rank": 8
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.4227,
+    "value": 0.4208,
     "fmt": "pct",
-    "rank": 6
+    "rank": 7
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.447,
+    "value": 0.4428,
     "fmt": "pct",
     "rank": 8
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.3099,
+    "value": 0.309,
     "fmt": "pct",
     "rank": 2
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.4393,
+    "value": 0.4384,
     "fmt": "pct",
     "rank": 14
    }
   ],
   "zones": {
-   "left": 41.6,
-   "center": 30.9,
-   "right": 27.5
+   "left": 41.1,
+   "center": 31.6,
+   "right": 27.3
   }
  },
  "scoring": {
   "situations": {
    "Spielaufbau": {
-    "goals": 11,
-    "xg": 13.82,
-    "shots": 108,
-    "share": 0.733
+    "goals": 12,
+    "xg": 14.54,
+    "shots": 119,
+    "share": 0.706
    },
    "Konter": {
     "goals": 1,
     "xg": 1.4,
     "shots": 6,
-    "share": 0.067
+    "share": 0.059
+   },
+   "Standard": {
+    "goals": 4,
+    "xg": 6.51,
+    "shots": 55,
+    "share": 0.235
+   },
+   "Elfmeter": {
+    "goals": 0,
+    "xg": 0.0,
+    "shots": 0,
+    "share": 0.0
+   }
+  },
+  "bands": [
+   3,
+   2,
+   2,
+   5,
+   1,
+   4
+  ],
+  "goals": 17,
+  "inside_box": 0.7,
+  "metrics": [
+   {
+    "key": "goals_pg",
+    "label": "Tore pro Spiel",
+    "value": 1.5455,
+    "fmt": "dec2",
+    "rank": 11
+   },
+   {
+    "key": "xg_pg",
+    "label": "xG pro Spiel",
+    "value": 1.9845,
+    "fmt": "dec2",
+    "rank": 5
+   },
+   {
+    "key": "big_chances_pg",
+    "label": "Großchancen pro Spiel",
+    "value": 3.4545,
+    "fmt": "dec1",
+    "rank": 5
+   },
+   {
+    "key": "xg_per_shot",
+    "label": "xG pro Schuss",
+    "value": 0.1213,
+    "fmt": "dec2",
+    "rank": 4
+   },
+   {
+    "key": "goals_minus_xg",
+    "label": "Tore minus xG",
+    "value": -4.83,
+    "fmt": "signed1",
+    "rank": 17
+   }
+  ]
+ },
+ "conceding": {
+  "situations": {
+   "Spielaufbau": {
+    "goals": 9,
+    "xg": 14.13,
+    "shots": 133,
+    "share": 0.6
+   },
+   "Konter": {
+    "goals": 3,
+    "xg": 4.69,
+    "shots": 23,
+    "share": 0.2
    },
    "Standard": {
     "goals": 3,
     "xg": 5.03,
-    "shots": 47,
+    "shots": 57,
     "share": 0.2
    },
    "Elfmeter": {
@@ -210,120 +249,45 @@
    }
   },
   "bands": [
-   3,
+   1,
    2,
    1,
    4,
-   1,
-   4
-  ],
-  "goals": 15,
-  "inside_box": 0.702,
-  "metrics": [
-   {
-    "key": "goals_pg",
-    "label": "Tore pro Spiel",
-    "value": 1.5,
-    "fmt": "dec2",
-    "rank": 12
-   },
-   {
-    "key": "xg_pg",
-    "label": "xG pro Spiel",
-    "value": 1.963,
-    "fmt": "dec2",
-    "rank": 5
-   },
-   {
-    "key": "big_chances_pg",
-    "label": "Großchancen pro Spiel",
-    "value": 3.5,
-    "fmt": "dec1",
-    "rank": 5
-   },
-   {
-    "key": "xg_per_shot",
-    "label": "xG pro Schuss",
-    "value": 0.1219,
-    "fmt": "dec2",
-    "rank": 4
-   },
-   {
-    "key": "goals_minus_xg",
-    "label": "Tore minus xG",
-    "value": -4.63,
-    "fmt": "signed1",
-    "rank": 17
-   }
-  ]
- },
- "conceding": {
-  "situations": {
-   "Spielaufbau": {
-    "goals": 8,
-    "xg": 13.34,
-    "shots": 122,
-    "share": 0.615
-   },
-   "Konter": {
-    "goals": 3,
-    "xg": 4.58,
-    "shots": 21,
-    "share": 0.231
-   },
-   "Standard": {
-    "goals": 2,
-    "xg": 4.69,
-    "shots": 50,
-    "share": 0.154
-   },
-   "Elfmeter": {
-    "goals": 0,
-    "xg": 0.0,
-    "shots": 0,
-    "share": 0.0
-   }
-  },
-  "bands": [
-   1,
-   2,
-   1,
-   3,
-   3,
+   4,
    5
   ],
-  "goals": 15,
+  "goals": 17,
   "opp_zones": {
-   "left": 35.1,
+   "left": 34.5,
    "center": 31.4,
-   "right": 33.5
+   "right": 34.1
   },
   "metrics": [
    {
     "key": "against_pg",
     "label": "Gegentore pro Spiel",
-    "value": 1.5,
+    "value": 1.5455,
     "fmt": "dec2",
     "rank": 7
    },
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 2.25,
+    "value": 2.1573,
     "fmt": "dec2",
     "rank": 15
    },
    {
     "key": "shots_against_pg",
     "label": "Zugelassene Schüsse pro Spiel",
-    "value": 19.3,
+    "value": 19.3636,
     "fmt": "dec1",
     "rank": 18
    },
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 3.5,
+    "value": 3.2727,
     "fmt": "dec1",
     "rank": 12
    },
@@ -341,39 +305,39 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.452,
+    "value": 0.5455,
     "fmt": "dec2",
-    "rank": 8
+    "rank": 5
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.471,
+    "value": 0.4591,
     "fmt": "dec2",
-    "rank": 11
+    "rank": 10
    },
    {
     "key": "corners_pg",
     "label": "Ecken pro Spiel",
-    "value": 5.8,
+    "value": 5.8182,
     "fmt": "dec1",
     "rank": 4
    }
   ],
-  "goals_for": 3,
-  "goals_against": 2,
-  "corners_against": 6.1
+  "goals_for": 4,
+  "goals_against": 3,
+  "corners_against": 6.27
  },
  "key_players": [
   {
    "id": 840241,
    "name": "Ermedin Demirović",
    "pos": "ST",
-   "minutes": 603,
+   "minutes": 687,
    "goals": 5,
-   "assists": 0,
-   "rating": 6.96,
-   "xg90": 0.72,
+   "assists": 1,
+   "rating": 7.03,
+   "xg90": 0.67,
    "xa90": 0.07,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -384,12 +348,12 @@
    "id": 1340895,
    "name": "Bilal El Khannouss",
    "pos": "AM",
-   "minutes": 497,
+   "minutes": 520,
    "goals": 2,
    "assists": 0,
-   "rating": 6.98,
-   "xg90": 0.2,
-   "xa90": 0.53,
+   "rating": 6.9,
+   "xg90": 0.22,
+   "xa90": 0.5,
    "why": [
     "Gelbe Karten (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
@@ -399,12 +363,12 @@
    "id": 661519,
    "name": "Deniz Undav",
    "pos": "ST",
-   "minutes": 685,
+   "minutes": 770,
    "goals": 0,
-   "assists": 1,
-   "rating": 6.63,
-   "xg90": 0.35,
-   "xa90": 0.24,
+   "assists": 2,
+   "rating": 6.78,
+   "xg90": 0.33,
+   "xa90": 0.29,
    "why": [
     "Gelbe Karten (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
@@ -414,12 +378,12 @@
    "id": 1074968,
    "name": "Jamie Leweling",
    "pos": "RW",
-   "minutes": 482,
+   "minutes": 572,
    "goals": 1,
    "assists": 1,
-   "rating": 6.71,
-   "xg90": 0.36,
-   "xa90": 0.22,
+   "rating": 6.75,
+   "xg90": 0.43,
+   "xa90": 0.19,
    "why": [
     "xG (100. Perzentil)",
     "xG ohne Elfmeter (100. Perzentil)"
@@ -429,10 +393,10 @@
    "id": 892679,
    "name": "Chris Führich",
    "pos": "LW",
-   "minutes": 635,
+   "minutes": 658,
    "goals": 1,
    "assists": 1,
-   "rating": 7.38,
+   "rating": 7.25,
    "xg90": 0.11,
    "xa90": 0.36,
    "why": [
@@ -445,23 +409,29 @@
   "Abwehr": {
    "id": 614384,
    "name": "Maximilian Mittelstädt",
-   "rating": 7.97,
-   "minutes": 733
+   "rating": 8.02,
+   "minutes": 823
   },
   "Mittelfeld": {
-   "id": 1071186,
-   "name": "Angelo Stiller",
-   "rating": 7.07,
-   "minutes": 572
+   "id": 625175,
+   "name": "Grischa Prömel",
+   "rating": 7.04,
+   "minutes": 768
   },
   "Angriff": {
    "id": 892679,
    "name": "Chris Führich",
-   "rating": 7.38,
-   "minutes": 635
+   "rating": 7.25,
+   "minutes": 658
   }
  },
  "load": [
+  {
+   "id": 614384,
+   "name": "Maximilian Mittelstädt",
+   "minutes": 270,
+   "full": true
+  },
   {
    "id": 625175,
    "name": "Grischa Prömel",
@@ -475,12 +445,6 @@
    "full": true
   },
   {
-   "id": 1125187,
-   "name": "Ramon Hendriks",
-   "minutes": 270,
-   "full": true
-  },
-  {
    "id": 1478098,
    "name": "Dennis Seimen",
    "minutes": 270,
@@ -489,37 +453,25 @@
   {
    "id": 661519,
    "name": "Deniz Undav",
-   "minutes": 242,
-   "full": false
+   "minutes": 255,
+   "full": true
   },
   {
-   "id": 892679,
-   "name": "Chris Führich",
-   "minutes": 238,
+   "id": 1125187,
+   "name": "Ramon Hendriks",
+   "minutes": 247,
    "full": false
   },
   {
    "id": 1074968,
    "name": "Jamie Leweling",
-   "minutes": 210,
+   "minutes": 215,
    "full": false
   },
   {
-   "id": 614384,
-   "name": "Maximilian Mittelstädt",
-   "minutes": 205,
-   "full": false
-  },
-  {
-   "id": 1340895,
-   "name": "Bilal El Khannouss",
-   "minutes": 179,
-   "full": false
-  },
-  {
-   "id": 840241,
-   "name": "Ermedin Demirović",
-   "minutes": 157,
+   "id": 892679,
+   "name": "Chris Führich",
+   "minutes": 196,
    "full": false
   },
   {
@@ -529,21 +481,33 @@
    "full": false
   },
   {
-   "id": 1487877,
-   "name": "Finn Jeltsch",
-   "minutes": 140,
+   "id": 840241,
+   "name": "Ermedin Demirović",
+   "minutes": 151,
    "full": false
   },
   {
    "id": 1270002,
    "name": "Luca Jaquez",
-   "minutes": 120,
+   "minutes": 145,
    "full": false
   },
   {
-   "id": 684983,
-   "name": "Atakan Karazor",
-   "minutes": 97,
+   "id": 1340895,
+   "name": "Bilal El Khannouss",
+   "minutes": 117,
+   "full": false
+  },
+  {
+   "id": 1487877,
+   "name": "Finn Jeltsch",
+   "minutes": 115,
+   "full": false
+  },
+  {
+   "id": 869298,
+   "name": "Nikolas Nartey",
+   "minutes": 102,
    "full": false
   }
  ],
@@ -560,24 +524,24 @@
    "points": 12
   },
   "ht_draw": {
-   "games": 4,
-   "points": 1
+   "games": 5,
+   "points": 2
   },
   "ht_trail": {
    "games": 2,
    "points": 0
   },
   "points_from_behind": 0,
-  "points_dropped": 3,
+  "points_dropped": 5,
   "late_for": 4,
   "late_against": 5,
-  "goals_for": 15,
-  "goals_against": 15,
+  "goals_for": 17,
+  "goals_against": 17,
   "for_bands": [
    3,
    2,
-   1,
-   4,
+   2,
+   5,
    1,
    4
   ],
@@ -585,8 +549,8 @@
    1,
    2,
    1,
-   3,
-   3,
+   4,
+   4,
    5
   ]
  },

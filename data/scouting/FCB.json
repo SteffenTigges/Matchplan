@@ -28,7 +28,7 @@
      {
       "key": "won_att3_pg",
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-      "value": 5.8,
+      "value": 6.0,
       "fmt": "dec1",
       "rank": 1
      }
@@ -40,7 +40,7 @@
      {
       "key": "field_tilt",
       "label": "Field Tilt",
-      "value": 0.7217,
+      "value": 0.7221,
       "fmt": "pct",
       "rank": 1
      }
@@ -52,7 +52,7 @@
      {
       "key": "opp_half_share",
       "label": "Anteil Pässe in der gegn. Hälfte",
-      "value": 0.5714,
+      "value": 0.5712,
       "fmt": "pct",
       "rank": 1
      }
@@ -79,7 +79,7 @@
   {
    "key": "xg_pg",
    "label": "xG pro Spiel",
-   "value": 2.9636,
+   "value": 2.9645,
    "fmt": "dec2",
    "rank": 1
   },
@@ -93,7 +93,7 @@
   {
    "key": "box_touches_pg",
    "label": "Ballaktionen im gegn. Strafraum pro Spiel",
-   "value": 45.2727,
+   "value": 45.3636,
    "fmt": "dec1",
    "rank": 1
   }
@@ -116,7 +116,7 @@
   {
    "key": "duel_rate",
    "label": "Zweikampfquote",
-   "value": 0.463,
+   "value": 0.4635,
    "fmt": "pct",
    "rank": 17
   }
@@ -129,7 +129,7 @@
     {
      "key": "won_att3_pg",
      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 5.8,
+     "value": 6.0,
      "fmt": "dec1",
      "rank": 1
     }
@@ -173,7 +173,7 @@
     {
      "key": "won_att3_pg",
      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 5.8,
+     "value": 6.0,
      "fmt": "dec1",
      "rank": 1
     }
@@ -221,21 +221,21 @@
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8962,
+    "value": 0.8961,
     "fmt": "pct",
     "rank": 1
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.5714,
+    "value": 0.5712,
     "fmt": "pct",
     "rank": 1
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.5894,
+    "value": 0.5901,
     "fmt": "pct",
     "rank": 1
    },
@@ -249,7 +249,7 @@
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.7217,
+    "value": 0.7221,
     "fmt": "pct",
     "rank": 1
    }
@@ -264,7 +264,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 22,
-    "xg": 24.34,
+    "xg": 24.35,
     "shots": 181,
     "share": 0.759
    },
@@ -308,7 +308,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 2.9636,
+    "value": 2.9645,
     "fmt": "dec2",
     "rank": 1
    },
@@ -322,16 +322,16 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1358,
+    "value": 0.1359,
     "fmt": "dec2",
     "rank": 2
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -2.6,
+    "value": -2.61,
     "fmt": "signed1",
-    "rank": 14
+    "rank": 13
    }
   ]
  },
@@ -339,7 +339,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 7,
-    "xg": 6.33,
+    "xg": 6.26,
     "shots": 61,
     "share": 0.778
    },
@@ -372,9 +372,9 @@
   ],
   "goals": 10,
   "opp_zones": {
-   "left": 39.6,
+   "left": 39.7,
    "center": 26.6,
-   "right": 33.7
+   "right": 33.6
   },
   "metrics": [
    {
@@ -387,7 +387,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 0.9445,
+    "value": 0.9382,
     "fmt": "dec2",
     "rank": 1
    },
@@ -419,14 +419,14 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.3864,
+    "value": 0.3873,
     "fmt": "dec2",
     "rank": 10
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.2255,
+    "value": 0.2245,
     "fmt": "dec2",
     "rank": 2
    },
@@ -467,7 +467,7 @@
    "assists": 1,
    "rating": 7.4,
    "xg90": 0.67,
-   "xa90": 0.5,
+   "xa90": 0.49,
    "why": [
     "Flankenquote (100. Perzentil)",
     "Gelbe Karten (100. Perzentil)"
@@ -510,7 +510,7 @@
    "minutes": 463,
    "goals": 2,
    "assists": 0,
-   "rating": 7.09,
+   "rating": 7.12,
    "xg90": 0.28,
    "xa90": 0.24,
    "why": [

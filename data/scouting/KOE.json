@@ -69,7 +69,7 @@
   {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
-   "value": 18.3636,
+   "value": 18.2727,
    "fmt": "dec1",
    "rank": 3
   }
@@ -78,7 +78,7 @@
   {
    "key": "won_mid_pg",
    "label": "Ballgewinne im Mittelfeld pro Spiel",
-   "value": 16.55,
+   "value": 16.45,
    "fmt": "dec1",
    "rank": 17
   }
@@ -138,7 +138,7 @@
     {
      "key": "tackles_pg",
      "label": "Tacklings pro Spiel",
-     "value": 18.3636,
+     "value": 18.2727,
      "fmt": "dec1",
      "rank": 3
     }
@@ -150,7 +150,7 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.48,
+    "value": 0.4791,
     "fmt": "pct",
     "rank": 12
    },
@@ -164,9 +164,9 @@
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3871,
+    "value": 0.3869,
     "fmt": "pct",
-    "rank": 8
+    "rank": 9
    },
    {
     "key": "long_ball_accuracy",
@@ -187,12 +187,12 @@
     "label": "Field Tilt",
     "value": 0.5049,
     "fmt": "pct",
-    "rank": 8
+    "rank": 9
    }
   ],
   "zones": {
    "left": 43.5,
-   "center": 25.6,
+   "center": 25.7,
    "right": 30.8
   }
  },
@@ -200,19 +200,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 8,
-    "xg": 8.75,
+    "xg": 9.0,
     "shots": 91,
     "share": 0.533
    },
    "Konter": {
     "goals": 4,
-    "xg": 4.77,
+    "xg": 4.96,
     "shots": 21,
     "share": 0.267
    },
    "Standard": {
     "goals": 3,
-    "xg": 4.2,
+    "xg": 4.25,
     "shots": 49,
     "share": 0.2
    },
@@ -244,7 +244,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.6655,
+    "value": 1.7109,
     "fmt": "dec2",
     "rank": 10
    },
@@ -258,16 +258,16 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1131,
+    "value": 0.1162,
     "fmt": "dec2",
-    "rank": 10
+    "rank": 8
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -2.32,
+    "value": -2.82,
     "fmt": "signed1",
-    "rank": 12
+    "rank": 14
    }
   ]
  },
@@ -275,20 +275,20 @@
   "situations": {
    "Spielaufbau": {
     "goals": 9,
-    "xg": 11.23,
-    "shots": 100,
+    "xg": 11.31,
+    "shots": 101,
     "share": 0.6
    },
    "Konter": {
     "goals": 0,
-    "xg": 1.37,
+    "xg": 1.41,
     "shots": 9,
     "share": 0.0
    },
    "Standard": {
     "goals": 6,
-    "xg": 3.97,
-    "shots": 53,
+    "xg": 3.88,
+    "shots": 52,
     "share": 0.4
    },
    "Elfmeter": {
@@ -323,7 +323,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.5682,
+    "value": 1.5709,
     "fmt": "dec2",
     "rank": 6
    },
@@ -355,16 +355,16 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.3809,
+    "value": 0.3864,
     "fmt": "dec2",
     "rank": 11
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.3718,
+    "value": 0.3664,
     "fmt": "dec2",
-    "rank": 6
+    "rank": 5
    },
    {
     "key": "corners_pg",
@@ -387,7 +387,7 @@
    "goals": 5,
    "assists": 1,
    "rating": 7.19,
-   "xg90": 0.57,
+   "xg90": 0.6,
    "xa90": 0.11,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -418,7 +418,7 @@
    "assists": 1,
    "rating": 6.8,
    "xg90": 0.37,
-   "xa90": 0.15,
+   "xa90": 0.16,
    "why": [
     "Ballverluste im Zweikampf (100. Perzentil)",
     "Gelbe Karten (100. Perzentil)"
@@ -432,7 +432,7 @@
    "goals": 1,
    "assists": 2,
    "rating": 6.98,
-   "xg90": 0.11,
+   "xg90": 0.13,
    "xa90": 0.14,
    "why": [
     "Rote Karten (100. Perzentil)",
