@@ -1,6 +1,6 @@
 {
  "team": "TSG",
- "matches": 10,
+ "matches": 11,
  "fotmob_matches": 10,
  "idea": {
   "formations": [
@@ -36,7 +36,7 @@
      {
       "key": "won_att3_pg",
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-      "value": 5.5,
+      "value": 5.9,
       "fmt": "dec1",
       "rank": 2
      }
@@ -79,32 +79,25 @@
   ]
  },
  "next": {
-  "id": 83248,
-  "home": "TSG",
-  "away": "FCA",
-  "kickoff": "2026-11-29T16:30:00Z",
-  "tip": [
-   3,
-   1
-  ],
-  "probs": [
-   0.6642,
-   0.1619,
-   0.174
-  ]
+  "id": 83258,
+  "home": "SCF",
+  "away": "TSG",
+  "kickoff": "2026-12-05T14:30:00Z",
+  "tip": null,
+  "probs": null
  },
  "strengths": [
   {
    "key": "press_ratio",
    "label": "PPDA (Pässe des Gegners pro Ballgewinn)",
-   "value": 5.8511,
+   "value": 5.5556,
    "fmt": "dec1",
    "rank": 2
   },
   {
    "key": "won_att3_pg",
    "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-   "value": 5.5,
+   "value": 5.9,
    "fmt": "dec1",
    "rank": 2
   },
@@ -148,29 +141,13 @@
  ],
  "matchplan": [
   {
-   "key": "late",
-   "text": "Kassieren spät: in der Schlussphase Druck machen, Wechsel offensiv denken.",
-   "evidence": [
-    {
-     "label": "Gegentore ab der 76. Minute",
-     "value": 6,
-     "fmt": "int"
-    },
-    {
-     "label": "Anteil an allen Gegentoren",
-     "value": 0.3333333333333333,
-     "fmt": "pct"
-    }
-   ]
-  },
-  {
    "key": "press",
    "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
    "evidence": [
     {
      "key": "won_att3_pg",
      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 5.5,
+     "value": 5.9,
      "fmt": "dec1",
      "rank": 2
     }
@@ -195,29 +172,13 @@
  ],
  "findings": [
   {
-   "key": "late",
-   "text": "Kassieren spät: in der Schlussphase Druck machen, Wechsel offensiv denken.",
-   "evidence": [
-    {
-     "label": "Gegentore ab der 76. Minute",
-     "value": 6,
-     "fmt": "int"
-    },
-    {
-     "label": "Anteil an allen Gegentoren",
-     "value": 0.3333333333333333,
-     "fmt": "pct"
-    }
-   ]
-  },
-  {
    "key": "press",
    "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
    "evidence": [
     {
      "key": "won_att3_pg",
      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 5.5,
+     "value": 5.9,
      "fmt": "dec1",
      "rank": 2
     }
@@ -236,6 +197,19 @@
      "label": "Tore nach Kontern",
      "value": 6,
      "fmt": "int"
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: PPDA (Pässe des Gegners pro Ballgewinn) (Platz 2)",
+   "evidence": [
+    {
+     "key": "press_ratio",
+     "label": "PPDA (Pässe des Gegners pro Ballgewinn)",
+     "value": 5.5556,
+     "fmt": "dec1",
+     "rank": 2
     }
    ]
   }
@@ -394,14 +368,14 @@
    }
   },
   "bands": [
-   1,
    2,
-   1,
+   3,
+   3,
    4,
    4,
    6
   ],
-  "goals": 18,
+  "goals": 22,
   "opp_zones": {
    "left": 37.2,
    "center": 29.0,
@@ -698,7 +672,7 @@
    "points": 3
   },
   "ht_trail": {
-   "games": 2,
+   "games": 3,
    "points": 0
   },
   "points_from_behind": 0,
@@ -706,7 +680,7 @@
   "late_for": 3,
   "late_against": 6,
   "goals_for": 16,
-  "goals_against": 18,
+  "goals_against": 22,
   "for_bands": [
    3,
    2,
@@ -716,9 +690,9 @@
    3
   ],
   "against_bands": [
-   1,
    2,
-   1,
+   3,
+   3,
    4,
    4,
    6

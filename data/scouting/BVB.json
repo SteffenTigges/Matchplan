@@ -31,18 +31,6 @@
     ]
    },
    {
-    "text": "Hohes Pressing",
-    "evidence": [
-     {
-      "key": "won_att3_pg",
-      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-      "value": 4.7,
-      "fmt": "dec1",
-      "rank": 3
-     }
-    ]
-   },
-   {
     "text": "Drückt den Gegner in die eigene Hälfte",
     "evidence": [
      {
@@ -138,19 +126,6 @@
      "fmt": "pct"
     }
    ]
-  },
-  {
-   "key": "press",
-   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
-   "evidence": [
-    {
-     "key": "won_att3_pg",
-     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 4.7,
-     "fmt": "dec1",
-     "rank": 3
-    }
-   ]
   }
  ],
  "findings": [
@@ -171,19 +146,6 @@
    ]
   },
   {
-   "key": "press",
-   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
-   "evidence": [
-    {
-     "key": "won_att3_pg",
-     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 4.7,
-     "fmt": "dec1",
-     "rank": 3
-    }
-   ]
-  },
-  {
    "key": "strength",
    "text": "Stark: Gegentore pro Spiel (Platz 1)",
    "evidence": [
@@ -192,6 +154,19 @@
      "label": "Gegentore pro Spiel",
      "value": 0.7,
      "fmt": "dec2",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: Spiele ohne Gegentor (Platz 1)",
+   "evidence": [
+    {
+     "key": "clean_sheets",
+     "label": "Spiele ohne Gegentor",
+     "value": 6,
+     "fmt": "int",
      "rank": 1
     }
    ]

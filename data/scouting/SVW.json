@@ -26,7 +26,7 @@
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
       "value": 4.4,
       "fmt": "dec1",
-      "rank": 5
+      "rank": 4
      }
     ]
    }
@@ -79,8 +79,35 @@
    "rank": 17
   }
  ],
- "matchplan": [],
+ "matchplan": [
+  {
+   "key": "press",
+   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
+   "evidence": [
+    {
+     "key": "won_att3_pg",
+     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+     "value": 4.4,
+     "fmt": "dec1",
+     "rank": 4
+    }
+   ]
+  }
+ ],
  "findings": [
+  {
+   "key": "press",
+   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
+   "evidence": [
+    {
+     "key": "won_att3_pg",
+     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+     "value": 4.4,
+     "fmt": "dec1",
+     "rank": 4
+    }
+   ]
+  },
   {
    "key": "strength",
    "text": "Stark: Tore minus xG (Platz 1)",
@@ -103,19 +130,6 @@
      "label": "Lange Bälle angekommen",
      "value": 0.5273,
      "fmt": "pct",
-     "rank": 2
-    }
-   ]
-  },
-  {
-   "key": "strength",
-   "text": "Stark: Tacklings pro Spiel (Platz 2)",
-   "evidence": [
-    {
-     "key": "tackles_pg",
-     "label": "Tacklings pro Spiel",
-     "value": 20.2727,
-     "fmt": "dec1",
      "rank": 2
     }
    ]
