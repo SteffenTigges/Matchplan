@@ -1,7 +1,7 @@
 {
  "matchday": 11,
  "season": 2026,
- "updated_at": "2026-11-28T23:39:25+00:00",
+ "updated_at": "2026-11-29T17:46:08+00:00",
  "matches": {
   "83253": {
    "home": "SVW",
@@ -3848,6 +3848,10 @@
       }
      ]
     }
+   },
+   "lineup_hits": {
+    "home": 10,
+    "away": 10
    }
   },
   "83248": {
@@ -4410,76 +4414,76 @@
    "home": "BVB",
    "away": "B04",
    "kickoff": "2026-11-29T18:30:00Z",
-   "made_at": "2026-11-28T23:39:25+00:00",
+   "made_at": "2026-11-29T17:46:08+00:00",
    "xg": [
-    1.8,
+    1.82,
     1.27
    ],
    "probs": [
-    0.4899,
-    0.2459,
-    0.2642
+    0.4946,
+    0.2443,
+    0.2611
    ],
    "tip": [
     2,
     1
    ],
-   "tip_prob": 0.0954,
+   "tip_prob": 0.0956,
    "matrix": [
     [
-     0.0537,
-     0.0516,
-     0.0376,
-     0.016,
-     0.0051,
+     0.0527,
+     0.0504,
+     0.0368,
+     0.0156,
+     0.005,
      0.0013
     ],
     [
-     0.0758,
-     0.1135,
-     0.0676,
-     0.0287,
+     0.0751,
+     0.1125,
+     0.067,
+     0.0285,
      0.0091,
      0.0023
     ],
     [
-     0.0749,
-     0.0954,
-     0.0608,
-     0.0258,
+     0.075,
+     0.0956,
+     0.0609,
+     0.0259,
      0.0082,
      0.0021
     ],
     [
-     0.0449,
-     0.0572,
-     0.0364,
-     0.0155,
-     0.0049,
+     0.0455,
+     0.058,
+     0.0369,
+     0.0157,
+     0.005,
      0.0013
     ],
     [
-     0.0202,
-     0.0257,
-     0.0164,
-     0.007,
-     0.0022,
+     0.0207,
+     0.0264,
+     0.0168,
+     0.0071,
+     0.0023,
      0.0006
     ],
     [
-     0.0073,
-     0.0093,
-     0.0059,
-     0.0025,
+     0.0075,
+     0.0096,
+     0.0061,
+     0.0026,
      0.0008,
      0.0002
     ]
    ],
    "markets": {
-    "over25": 0.5929,
-    "btts": 0.6085,
+    "over25": 0.5974,
+    "btts": 0.6109,
     "home_clean_sheet": 0.2796,
-    "away_clean_sheet": 0.1655
+    "away_clean_sheet": 0.1622
    },
    "odds": {
     "home": 0.4471,
@@ -4494,27 +4498,18 @@
       "li_id": "serhou-guirassy_10454",
       "fm_id": 448540,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/serhou-guirassy-dortmund-2627.jpg",
-      "minutes": 45,
-      "lam": 0.3207,
-      "p": 0.2744
+      "minutes": 80,
+      "lam": 0.5766,
+      "p": 0.4382
      },
      {
       "name": "Beier",
       "li_id": "maximilian-beier_20804",
       "fm_id": 1047667,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/maximilian-beier-dortmund-2627.jpg",
-      "minutes": 45,
-      "lam": 0.247,
-      "p": 0.2189
-     },
-     {
-      "name": "Silva",
-      "li_id": "fabio-silva_22570",
-      "fm_id": 1050158,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/fabio-silva-dortmund-2627.jpg",
-      "minutes": 35.0,
-      "lam": 0.2272,
-      "p": 0.2032
+      "minutes": 80,
+      "lam": 0.4441,
+      "p": 0.3586
      },
      {
       "name": "Karetsas",
@@ -4522,8 +4517,8 @@
       "fm_id": 1536436,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/konstantinos-karetsas-dortmund-2627.jpg",
       "minutes": 80,
-      "lam": 0.2044,
-      "p": 0.1849
+      "lam": 0.2067,
+      "p": 0.1867
      },
      {
       "name": "F. Nmecha",
@@ -4531,8 +4526,8 @@
       "fm_id": 966019,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/felix-nmecha-dortmund-2627.jpg",
       "minutes": 80,
-      "lam": 0.1508,
-      "p": 0.14
+      "lam": 0.1525,
+      "p": 0.1415
      },
      {
       "name": "N. Schlotterbeck",
@@ -4540,8 +4535,17 @@
       "fm_id": 1002058,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/nico-schlotterbeck-dortmund-2627.jpg",
       "minutes": 80,
-      "lam": 0.0819,
-      "p": 0.0786
+      "lam": 0.0828,
+      "p": 0.0795
+     },
+     {
+      "name": "Jobe",
+      "li_id": "jobe-bellingham_38153",
+      "fm_id": 1287373,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/jobe-bellingham-dortmund-2627.jpg",
+      "minutes": 80,
+      "lam": 0.0805,
+      "p": 0.0773
      },
      {
       "name": "Veerman",
@@ -4549,17 +4553,8 @@
       "fm_id": 792429,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/joey-veerman-dortmund-2627.jpg",
       "minutes": 80,
-      "lam": 0.0544,
-      "p": 0.053
-     },
-     {
-      "name": "Sabitzer",
-      "li_id": "marcel-sabitzer_2020",
-      "fm_id": 215151,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/marcel-sabitzer-dortmund-2627.jpg",
-      "minutes": 35.0,
-      "lam": 0.0543,
-      "p": 0.0528
+      "lam": 0.055,
+      "p": 0.0535
      },
      {
       "name": "Svensson",
@@ -4567,17 +4562,8 @@
       "fm_id": 1209228,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/daniel-svensson-dortmund-2627.jpg",
       "minutes": 80,
-      "lam": 0.0497,
-      "p": 0.0485
-     },
-     {
-      "name": "Jobe",
-      "li_id": "jobe-bellingham_38153",
-      "fm_id": 1287373,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/jobe-bellingham-dortmund-2627.jpg",
-      "minutes": 45,
-      "lam": 0.0448,
-      "p": 0.0438
+      "lam": 0.0503,
+      "p": 0.0491
      },
      {
       "name": "Anton",
@@ -4585,8 +4571,8 @@
       "fm_id": 664970,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/waldemar-anton-dortmund-2627.jpg",
       "minutes": 80,
-      "lam": 0.0078,
-      "p": 0.0077
+      "lam": 0.0079,
+      "p": 0.0078
      },
      {
       "name": "Gadou",
@@ -4595,16 +4581,7 @@
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/joane-gadou-dortmund-2627.jpg",
       "minutes": 80,
       "lam": 0.0067,
-      "p": 0.0066
-     },
-     {
-      "name": "Ryerson",
-      "li_id": "julian-ryerson_18478",
-      "fm_id": 659272,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/julian-ryerson-dortmund-2627.jpg",
-      "minutes": 35.0,
-      "lam": 0.0027,
-      "p": 0.0027
+      "p": 0.0067
      },
      {
       "name": "Kobel",
@@ -4624,7 +4601,7 @@
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/patrik-schick-leverkusen-2627.jpg",
       "minutes": 80,
       "lam": 0.4142,
-      "p": 0.3391
+      "p": 0.3392
      },
      {
       "name": "Moreira",
@@ -4633,7 +4610,7 @@
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/alfonso-moreira-leverkusen-2627.jpg",
       "minutes": 80,
       "lam": 0.1756,
-      "p": 0.161
+      "p": 0.1611
      },
      {
       "name": "Maza",
@@ -4643,6 +4620,15 @@
       "minutes": 80,
       "lam": 0.1405,
       "p": 0.1311
+     },
+     {
+      "name": "Tella",
+      "li_id": "nathan-tella_36300",
+      "fm_id": 877700,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/nathan-tella-leverkusen-2627.jpg",
+      "minutes": 80,
+      "lam": 0.0879,
+      "p": 0.0842
      },
      {
       "name": "Fernández",
@@ -4663,15 +4649,6 @@
       "p": 0.0651
      },
      {
-      "name": "Tella",
-      "li_id": "nathan-tella_36300",
-      "fm_id": 877700,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/nathan-tella-leverkusen-2627.jpg",
-      "minutes": 45,
-      "lam": 0.0494,
-      "p": 0.0482
-     },
-     {
       "name": "Medina",
       "li_id": "facundo-medina_36418",
       "fm_id": 812652,
@@ -4681,15 +4658,6 @@
       "p": 0.0468
      },
      {
-      "name": "Diaby",
-      "li_id": "moussa-diaby_20616",
-      "fm_id": 923498,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/moussa-diaby-leverkusen-2627.jpg",
-      "minutes": 17.5,
-      "lam": 0.0308,
-      "p": 0.0303
-     },
-     {
       "name": "M. Gutiérrez",
       "li_id": "miguel-gutierrez_24219",
       "fm_id": 942379,
@@ -4697,15 +4665,6 @@
       "minutes": 80,
       "lam": 0.0301,
       "p": 0.0297
-     },
-     {
-      "name": "Tillman",
-      "li_id": "malik-tillman_23862",
-      "fm_id": 1126058,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/malik-tillman-leverkusen-2627.jpg",
-      "minutes": 17.5,
-      "lam": 0.025,
-      "p": 0.0247
      },
      {
       "name": "Aleix García",
@@ -4841,11 +4800,11 @@
    },
    "why": {
     "attack": [
-     0.875,
-     1.155
+     0.874,
+     1.154
     ],
     "defence": [
-     0.851,
+     0.85,
      0.967
     ],
     "xgf": [
@@ -4865,8 +4824,8 @@
      1.8
     ],
     "means": [
-     2.146,
-     1.312
+     2.144,
+     1.32
     ],
     "rho": -0.07,
     "absence_factor": [
@@ -4875,8 +4834,8 @@
       1.004
      ],
      [
-      0.9841,
-      1.0025
+      0.9803,
+      1.0159
      ]
     ],
     "absences": {
@@ -4910,9 +4869,21 @@
        "fm_id": null,
        "xg_share": 0.0,
        "minutes_share": 0.0
+      },
+      {
+       "name": "Alexander Meyer",
+       "fm_id": null,
+       "xg_share": 0.0,
+       "minutes_share": 0.0
       }
      ],
      "away": [
+      {
+       "name": "Robert Andrich",
+       "fm_id": 411851,
+       "xg_share": 0.008,
+       "minutes_share": 0.222
+      },
       {
        "name": "Martin Terrier",
        "fm_id": 770136,

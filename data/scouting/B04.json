@@ -33,6 +33,18 @@
       "rank": 2
      }
     ]
+   },
+   {
+    "text": "Spielt viel in der gegnerischen Hälfte",
+    "evidence": [
+     {
+      "key": "opp_half_share",
+      "label": "Anteil Pässe in der gegn. Hälfte",
+      "value": 0.422,
+      "fmt": "pct",
+      "rank": 5
+     }
+    ]
    }
   ]
  },
@@ -46,9 +58,9 @@
    1
   ],
   "probs": [
-   0.4899,
-   0.2459,
-   0.2642
+   0.4946,
+   0.2443,
+   0.2611
   ]
  },
  "strengths": [
@@ -60,9 +72,9 @@
    "rank": 2
   },
   {
-   "key": "box_touches_pg",
-   "label": "Ballaktionen im gegn. Strafraum pro Spiel",
-   "value": 35.3,
+   "key": "big_chances_pg",
+   "label": "Großchancen pro Spiel",
+   "value": 4.4,
    "fmt": "dec1",
    "rank": 2
   },
@@ -74,10 +86,10 @@
    "rank": 2
   },
   {
-   "key": "passes_pg",
-   "label": "Pässe pro Spiel",
-   "value": 564.9,
-   "fmt": "int",
+   "key": "shots_pg",
+   "label": "Schüsse pro Spiel",
+   "value": 18.5,
+   "fmt": "dec1",
    "rank": 2
   }
  ],
@@ -94,7 +106,7 @@
    "label": "Abgefangene Bälle pro Spiel",
    "value": 8.3,
    "fmt": "dec1",
-   "rank": 16
+   "rank": 17
   },
   {
    "key": "yellow_pg",
@@ -194,7 +206,7 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.422,
     "fmt": "pct",
-    "rank": 6
+    "rank": 5
    },
    {
     "key": "long_ball_accuracy",
@@ -281,7 +293,7 @@
     "label": "Großchancen pro Spiel",
     "value": 4.4,
     "fmt": "dec1",
-    "rank": 3
+    "rank": 2
    },
    {
     "key": "xg_per_shot",
@@ -590,6 +602,11 @@
   }
  ],
  "absences": [
+  {
+   "name": "Robert Andrich",
+   "kind": "Verletzung",
+   "note": "Robert Andrich Muskelverletzung Wade"
+  },
   {
    "name": "Martin Terrier",
    "kind": "Verletzung",
