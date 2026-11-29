@@ -26,7 +26,7 @@
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
       "value": 4.4,
       "fmt": "dec1",
-      "rank": 4
+      "rank": 5
      }
     ]
    }
@@ -37,8 +37,15 @@
   "home": "SGE",
   "away": "SVW",
   "kickoff": "2026-12-05T17:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4838,
+   0.2385,
+   0.2777
+  ]
  },
  "strengths": [
   {
@@ -76,38 +83,11 @@
    "label": "xG nach Standards pro Spiel",
    "value": 0.2945,
    "fmt": "dec2",
-   "rank": 17
+   "rank": 18
   }
  ],
- "matchplan": [
-  {
-   "key": "press",
-   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
-   "evidence": [
-    {
-     "key": "won_att3_pg",
-     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 4.4,
-     "fmt": "dec1",
-     "rank": 4
-    }
-   ]
-  }
- ],
+ "matchplan": [],
  "findings": [
-  {
-   "key": "press",
-   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
-   "evidence": [
-    {
-     "key": "won_att3_pg",
-     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 4.4,
-     "fmt": "dec1",
-     "rank": 4
-    }
-   ]
-  },
   {
    "key": "strength",
    "text": "Stark: Tore minus xG (Platz 1)",
@@ -130,6 +110,19 @@
      "label": "Lange Bälle angekommen",
      "value": 0.5273,
      "fmt": "pct",
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: Tacklings pro Spiel (Platz 2)",
+   "evidence": [
+    {
+     "key": "tackles_pg",
+     "label": "Tacklings pro Spiel",
+     "value": 20.2727,
+     "fmt": "dec1",
      "rank": 2
     }
    ]
@@ -156,7 +149,7 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.3686,
     "fmt": "pct",
-    "rank": 10
+    "rank": 11
    },
    {
     "key": "long_ball_accuracy",
@@ -315,7 +308,7 @@
     "label": "Zugelassene xG pro Spiel",
     "value": 1.62,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 8
    },
    {
     "key": "shots_against_pg",
@@ -329,7 +322,7 @@
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 2.2727,
     "fmt": "dec1",
-    "rank": 4
+    "rank": 3
    },
    {
     "key": "clean_sheets",
@@ -347,7 +340,7 @@
     "label": "xG nach Standards pro Spiel",
     "value": 0.2945,
     "fmt": "dec2",
-    "rank": 17
+    "rank": 18
    },
    {
     "key": "xga_setplay_pg",
@@ -551,38 +544,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Salim Musah",
-   "kind": "Verletzung",
-   "note": "Salim Musah"
-  },
-  {
-   "name": "Felix Agu",
-   "kind": "Aufbautraining",
-   "note": "Felix Agu"
-  },
-  {
-   "name": "Jens Stage",
-   "kind": "Aufbautraining",
-   "note": "Jens Stage"
-  },
-  {
-   "name": "Keke Topp",
-   "kind": "Aufbautraining",
-   "note": "Keke Topp"
-  },
-  {
-   "name": "Moussa Ndiaye",
-   "kind": "Aufbautraining",
-   "note": "Moussa Ndiaye"
-  },
-  {
-   "name": "Marco Grüll",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Marco Grüll"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,

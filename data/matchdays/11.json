@@ -387,10 +387,38 @@
    "kickoff": "2026-11-29T18:30:00Z",
    "home": "BVB",
    "away": "B04",
-   "finished": false,
-   "score": null,
-   "halftime": null,
-   "goals": []
+   "finished": true,
+   "score": [
+    1,
+    2
+   ],
+   "halftime": [
+    1,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 8,
+     "team": "BVB",
+     "scorer": "F. Nmecha",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 69,
+     "team": "B04",
+     "scorer": "P. Schick",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 80,
+     "team": "B04",
+     "scorer": "E. Fernández",
+     "penalty": false,
+     "own_goal": false
+    }
+   ]
   }
  ]
 }

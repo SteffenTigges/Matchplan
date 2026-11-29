@@ -24,8 +24,15 @@
   "home": "SVE",
   "away": "VFB",
   "kickoff": "2026-12-06T16:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4622,
+   0.2303,
+   0.3074
+  ]
  },
  "strengths": [
   {
@@ -40,7 +47,7 @@
    "label": "Gegentore minus zugelassene xG",
    "value": -6.59,
    "fmt": "signed1",
-   "rank": 2
+   "rank": 3
   }
  ],
  "weaknesses": [
@@ -83,14 +90,14 @@
   },
   {
    "key": "strength",
-   "text": "Stark: Gegentore minus zugelassene xG (Platz 2)",
+   "text": "Stark: Gegentore minus zugelassene xG (Platz 3)",
    "evidence": [
     {
      "key": "against_minus_xga",
      "label": "Gegentore minus zugelassene xG",
      "value": -6.59,
      "fmt": "signed1",
-     "rank": 2
+     "rank": 3
     }
    ]
   }
@@ -116,7 +123,7 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.4207,
     "fmt": "pct",
-    "rank": 7
+    "rank": 6
    },
    {
     "key": "long_ball_accuracy",
@@ -189,7 +196,7 @@
     "label": "Tore pro Spiel",
     "value": 1.5455,
     "fmt": "dec2",
-    "rank": 11
+    "rank": 10
    },
    {
     "key": "xg_pg",
@@ -203,7 +210,7 @@
     "label": "Großchancen pro Spiel",
     "value": 3.3636,
     "fmt": "dec1",
-    "rank": 6
+    "rank": 5
    },
    {
     "key": "xg_per_shot",
@@ -314,7 +321,7 @@
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.4527,
     "fmt": "dec2",
-    "rank": 10
+    "rank": 11
    },
    {
     "key": "corners_pg",
@@ -511,13 +518,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Justin Diehl",
-   "kind": "Nicht im Kader",
-   "note": "Justin Diehl Nicht berücksichtigt"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 4,

@@ -18,7 +18,7 @@
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
       "value": 4.4,
       "fmt": "dec1",
-      "rank": 4
+      "rank": 5
      }
     ]
    }
@@ -29,8 +29,15 @@
   "home": "SCF",
   "away": "TSG",
   "kickoff": "2026-12-05T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.5471,
+   0.2366,
+   0.2164
+  ]
  },
  "strengths": [
   {
@@ -79,19 +86,6 @@
      "fmt": "pct"
     }
    ]
-  },
-  {
-   "key": "press",
-   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
-   "evidence": [
-    {
-     "key": "won_att3_pg",
-     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 4.4,
-     "fmt": "dec1",
-     "rank": 4
-    }
-   ]
   }
  ],
  "findings": [
@@ -112,19 +106,6 @@
    ]
   },
   {
-   "key": "press",
-   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
-   "evidence": [
-    {
-     "key": "won_att3_pg",
-     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 4.4,
-     "fmt": "dec1",
-     "rank": 4
-    }
-   ]
-  },
-  {
    "key": "strength",
    "text": "Stark: Zweikampfquote (Platz 1)",
    "evidence": [
@@ -134,6 +115,19 @@
      "value": 0.536,
      "fmt": "pct",
      "rank": 1
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: Zugelassene xG pro Spiel (Platz 2)",
+   "evidence": [
+    {
+     "key": "xga_pg",
+     "label": "Zugelassene xG pro Spiel",
+     "value": 1.1864,
+     "fmt": "dec2",
+     "rank": 2
     }
    ]
   }
@@ -554,13 +548,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Florent Muslija",
-   "kind": "Verletzung",
-   "note": "Florent Muslija Kreuzbandriss"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 4,

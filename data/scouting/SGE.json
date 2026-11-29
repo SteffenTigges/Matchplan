@@ -35,8 +35,15 @@
   "home": "SGE",
   "away": "SVW",
   "kickoff": "2026-12-05T17:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4838,
+   0.2385,
+   0.2777
+  ]
  },
  "strengths": [
   {
@@ -226,7 +233,7 @@
     "label": "Tore pro Spiel",
     "value": 1.6364,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "xg_pg",
@@ -358,7 +365,7 @@
     "label": "Ecken pro Spiel",
     "value": 5.6364,
     "fmt": "dec1",
-    "rank": 6
+    "rank": 5
    }
   ],
   "goals_for": 6,
@@ -548,13 +555,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Jessic Ngankam",
-   "kind": "Aufbautraining",
-   "note": "Jessic Ngankam Adduktorenzerrung"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 5,

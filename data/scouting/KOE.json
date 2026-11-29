@@ -55,8 +55,15 @@
   "home": "FCA",
   "away": "KOE",
   "kickoff": "2026-12-05T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.5355,
+   0.216,
+   0.2484
+  ]
  },
  "strengths": [
   {
@@ -64,7 +71,7 @@
    "label": "Fouls pro Spiel",
    "value": 9.5455,
    "fmt": "dec1",
-   "rank": 2
+   "rank": 1
   },
   {
    "key": "tackles_pg",
@@ -81,6 +88,13 @@
    "value": 16.45,
    "fmt": "dec1",
    "rank": 17
+  },
+  {
+   "key": "yellow_pg",
+   "label": "Gelbe Karten pro Spiel",
+   "value": 2.2727,
+   "fmt": "dec2",
+   "rank": 16
   }
  ],
  "matchplan": [
@@ -120,14 +134,14 @@
   },
   {
    "key": "strength",
-   "text": "Stark: Fouls pro Spiel (Platz 2)",
+   "text": "Stark: Fouls pro Spiel (Platz 1)",
    "evidence": [
     {
      "key": "fouls_pg",
      "label": "Fouls pro Spiel",
      "value": 9.5455,
      "fmt": "dec1",
-     "rank": 2
+     "rank": 1
     }
    ]
   },
@@ -239,7 +253,7 @@
     "label": "Tore pro Spiel",
     "value": 1.4545,
     "fmt": "dec2",
-    "rank": 13
+    "rank": 12
    },
    {
     "key": "xg_pg",
@@ -371,7 +385,7 @@
     "label": "Ecken pro Spiel",
     "value": 5.0,
     "fmt": "dec1",
-    "rank": 10
+    "rank": 11
    }
   ],
   "goals_for": 3,
@@ -561,43 +575,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Timo Hübers",
-   "kind": "Verletzung",
-   "note": "Timo Hübers Knieverletzung"
-  },
-  {
-   "name": "Ellyes Skhiri",
-   "kind": "Verletzung",
-   "note": "Ellyes Skhiri"
-  },
-  {
-   "name": "Alessio Castro-Montes",
-   "kind": "Verletzung",
-   "note": "Alessio Castro-Montes"
-  },
-  {
-   "name": "Imad Rondić",
-   "kind": "Verletzung",
-   "note": "Imad Rondić Muskelverletzung Oberschenkel"
-  },
-  {
-   "name": "Thijs Dallinga",
-   "kind": "Verletzung",
-   "note": "Thijs Dallinga"
-  },
-  {
-   "name": "Rav van den Berg",
-   "kind": "Verletzung",
-   "note": "Rav van den Berg Muskelverletzung"
-  },
-  {
-   "name": "Luka Lochoshvili",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Luka Lochoshvili"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,

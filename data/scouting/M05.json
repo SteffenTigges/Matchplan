@@ -33,8 +33,15 @@
   "home": "RBL",
   "away": "M05",
   "kickoff": "2026-12-05T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   3,
+   1
+  ],
+  "probs": [
+   0.7883,
+   0.1256,
+   0.0861
+  ]
  },
  "strengths": [
   {
@@ -89,9 +96,9 @@
    "rank": 16
   },
   {
-   "key": "against_minus_xga",
-   "label": "Gegentore minus zugelassene xG",
-   "value": 3.18,
+   "key": "points_minus_xpoints",
+   "label": "Punkte minus xPunkte",
+   "value": -3.8208,
    "fmt": "signed1",
    "rank": 16
   }
@@ -260,7 +267,7 @@
     "label": "Großchancen pro Spiel",
     "value": 3.3636,
     "fmt": "dec1",
-    "rank": 6
+    "rank": 5
    },
    {
     "key": "xg_per_shot",
@@ -274,7 +281,7 @@
     "label": "Tore minus xG",
     "value": 0.75,
     "fmt": "signed1",
-    "rank": 7
+    "rank": 8
    }
   ]
  },
@@ -325,7 +332,7 @@
     "label": "Gegentore pro Spiel",
     "value": 2.0909,
     "fmt": "dec2",
-    "rank": 13
+    "rank": 14
    },
    {
     "key": "xga_pg",
@@ -378,7 +385,7 @@
     "label": "Ecken pro Spiel",
     "value": 5.3636,
     "fmt": "dec1",
-    "rank": 7
+    "rank": 6
    }
   ],
   "goals_for": 7,
@@ -568,18 +575,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Dominik Kohr",
-   "kind": "Verletzung",
-   "note": "Dominik Kohr"
-  },
-  {
-   "name": "Phillipp Mwene",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Phillipp Mwene Sprunggelenksprobleme"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 3,

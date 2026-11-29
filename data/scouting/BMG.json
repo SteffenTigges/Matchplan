@@ -37,8 +37,15 @@
   "home": "B04",
   "away": "BMG",
   "kickoff": "2026-12-05T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.6676,
+   0.1769,
+   0.1555
+  ]
  },
  "strengths": [],
  "weaknesses": [
@@ -280,7 +287,7 @@
     "label": "Großchancen pro Spiel",
     "value": 2.4545,
     "fmt": "dec1",
-    "rank": 14
+    "rank": 13
    },
    {
     "key": "xg_per_shot",
@@ -359,7 +366,7 @@
     "label": "Zugelassene Schüsse pro Spiel",
     "value": 17.1818,
     "fmt": "dec1",
-    "rank": 13
+    "rank": 14
    },
    {
     "key": "big_chances_against_pg",
@@ -373,7 +380,7 @@
     "label": "Spiele ohne Gegentor",
     "value": 1,
     "fmt": "int",
-    "rank": 15
+    "rank": 16
    }
   ]
  },
@@ -398,7 +405,7 @@
     "label": "Ecken pro Spiel",
     "value": 5.3636,
     "fmt": "dec1",
-    "rank": 7
+    "rank": 6
    }
   ],
   "goals_for": 2,
@@ -588,33 +595,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Enzo Leopold",
-   "kind": "Verletzung",
-   "note": "Enzo Leopold"
-  },
-  {
-   "name": "Lukas Ullrich",
-   "kind": "Verletzung",
-   "note": "Lukas Ullrich Schlüsselbeinbruch"
-  },
-  {
-   "name": "Daiki Hashioka",
-   "kind": "Aufbautraining",
-   "note": "Daiki Hashioka"
-  },
-  {
-   "name": "Jan Leszczyński",
-   "kind": "Aufbautraining",
-   "note": "Jan Leszczyński"
-  },
-  {
-   "name": "Robin Hack",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Robin Hack"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 1,

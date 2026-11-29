@@ -45,8 +45,15 @@
   "home": "S04",
   "away": "BVB",
   "kickoff": "2026-12-06T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.3773,
+   0.2558,
+   0.3669
+  ]
  },
  "strengths": [
   {
@@ -385,7 +392,7 @@
     "label": "Zugelassene xG pro Spiel",
     "value": 2.3845,
     "fmt": "dec2",
-    "rank": 17
+    "rank": 18
    },
    {
     "key": "shots_against_pg",
@@ -621,58 +628,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Maximilian Wöber",
-   "kind": "Verletzung",
-   "note": "Maximilian Wöber"
-  },
-  {
-   "name": "Bryan Lasme",
-   "kind": "Verletzung",
-   "note": "Bryan Lasme"
-  },
-  {
-   "name": "Justin Heekeren",
-   "kind": "Verletzung",
-   "note": "Justin Heekeren Kreuzbandverletzung"
-  },
-  {
-   "name": "Emil Højlund",
-   "kind": "Verletzung",
-   "note": "Emil Højlund Achillessehnenverletzung"
-  },
-  {
-   "name": "Johannes Siebeking",
-   "kind": "Verletzung",
-   "note": "Johannes Siebeking Bauchmuskelverletzung"
-  },
-  {
-   "name": "Timo Becker",
-   "kind": "Aufbautraining",
-   "note": "Timo Becker"
-  },
-  {
-   "name": "Ron Schallenberg",
-   "kind": "Aufbautraining",
-   "note": "Ron Schallenberg"
-  },
-  {
-   "name": "Luca Vozar",
-   "kind": "Aufbautraining",
-   "note": "Luca Vozar"
-  },
-  {
-   "name": "Anton Donkor",
-   "kind": "Nicht im Kader",
-   "note": "Anton Donkor Nicht berücksichtigt"
-  },
-  {
-   "name": "Max Grüger",
-   "kind": "Nicht im Kader",
-   "note": "Max Grüger Nicht berücksichtigt"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 1,

@@ -38,7 +38,7 @@
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
       "value": 4.5,
       "fmt": "dec1",
-      "rank": 3
+      "rank": 4
      }
     ]
    },
@@ -53,6 +53,18 @@
       "rank": 3
      }
     ]
+   },
+   {
+    "text": "Spielt viel in der gegnerischen Hälfte",
+    "evidence": [
+     {
+      "key": "opp_half_share",
+      "label": "Anteil Pässe in der gegn. Hälfte",
+      "value": 0.4214,
+      "fmt": "pct",
+      "rank": 5
+     }
+    ]
    }
   ]
  },
@@ -61,8 +73,15 @@
   "home": "RBL",
   "away": "M05",
   "kickoff": "2026-12-05T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   3,
+   1
+  ],
+  "probs": [
+   0.7883,
+   0.1256,
+   0.0861
+  ]
  },
  "strengths": [
   {
@@ -113,7 +132,7 @@
      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
      "value": 4.5,
      "fmt": "dec1",
-     "rank": 3
+     "rank": 4
     }
    ]
   },
@@ -141,7 +160,7 @@
      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
      "value": 4.5,
      "fmt": "dec1",
-     "rank": 3
+     "rank": 4
     }
    ]
   },
@@ -193,7 +212,7 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.4214,
     "fmt": "pct",
-    "rank": 6
+    "rank": 5
    },
    {
     "key": "long_ball_accuracy",
@@ -588,23 +607,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Assan Ouédraogo",
-   "kind": "Aufbautraining",
-   "note": "Assan Ouédraogo"
-  },
-  {
-   "name": "Marc Guiu",
-   "kind": "Aufbautraining",
-   "note": "Marc Guiu"
-  },
-  {
-   "name": "Castello Lukeba",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Castello Lukeba"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 4,
