@@ -4,13 +4,13 @@
  "home": "TSG",
  "away": "FCA",
  "kickoff": "2026-11-29T16:30:00Z",
- "updated_at": "2026-11-29T18:30:21+00:00",
+ "updated_at": "2026-11-29T18:31:22+00:00",
  "status": {
   "started": true,
-  "finished": false,
+  "finished": true,
   "cancelled": false,
-  "minute": "84'",
-  "reason": null,
+  "minute": null,
+  "reason": "FT",
   "score": [
    0,
    4
@@ -18,110 +18,81 @@
  },
  "events": [
   {
-   "min": 83,
-   "plus": null,
-   "home": true,
-   "type": "sub",
-   "in": "Cajetan Lenz",
-   "in_id": 1793498,
-   "out": "Leon Avdullahu",
-   "out_id": 1478148
-  },
-  {
-   "min": 75,
+   "min": 12,
    "plus": null,
    "home": false,
-   "type": "sub",
-   "in": "Loris Husic",
-   "in_id": 1894328,
-   "out": "Hennes Behrens",
-   "out_id": 1678681
+   "type": "goal",
+   "player": "Yannik Keitel",
+   "player_id": 844431,
+   "assist": "Fabian Rieder",
+   "score": [
+    0,
+    1
+   ],
+   "own_goal": false,
+   "penalty": false
   },
   {
-   "min": 71,
-   "plus": null,
-   "home": true,
-   "type": "sub",
-   "in": "Max Moerstedt",
-   "in_id": 1486537,
-   "out": "Andrej Kramarić",
-   "out_id": 173461
-  },
-  {
-   "min": 61,
-   "plus": null,
-   "home": true,
-   "type": "sub",
-   "in": "Adam Hložek",
-   "in_id": 969870,
-   "out": "Tim Lemperle",
-   "out_id": 1124825
-  },
-  {
-   "min": 61,
-   "plus": null,
-   "home": true,
-   "type": "sub",
-   "in": "Fisnik Asllani",
-   "in_id": 1219540,
-   "out": "Patrick Wimmer",
-   "out_id": 1073498
-  },
-  {
-   "min": 57,
-   "plus": null,
-   "home": false,
-   "type": "sub",
-   "in": "Arijon Ibrahimović",
-   "in_id": 1327150,
-   "out": "Alexis Claude-Maurice",
-   "out_id": 689065
-  },
-  {
-   "min": 57,
-   "plus": null,
-   "home": false,
-   "type": "sub",
-   "in": "Rodrigo Ribeiro",
-   "in_id": 1343749,
-   "out": "Michael Gregoritsch",
-   "out_id": 198316
-  },
-  {
-   "min": 56,
+   "min": 18,
    "plus": null,
    "home": false,
    "type": "card",
    "card": "yellow",
-   "player": "Hennes Behrens",
-   "player_id": 1678681
+   "player": "Juma Bah",
+   "player_id": 1539619
   },
   {
-   "min": 46,
-   "plus": null,
-   "home": false,
-   "type": "sub",
-   "in": "Tim Schnitzer",
-   "in_id": 1875448,
-   "out": "Juma Bah",
-   "out_id": 1539619
-  },
-  {
-   "min": 46,
+   "min": 20,
    "plus": null,
    "home": true,
-   "type": "sub",
-   "in": "Bernardo",
-   "in_id": 637716,
-   "out": "Bambasé Conté",
-   "out_id": 1338957
+   "type": "card",
+   "card": "red",
+   "player": "Mats Rots",
+   "player_id": 1445416
+  },
+  {
+   "min": 23,
+   "plus": null,
+   "home": false,
+   "type": "goal",
+   "player": "Fabian Rieder",
+   "player_id": 1161211,
+   "assist": null,
+   "score": [
+    0,
+    2
+   ],
+   "own_goal": false,
+   "penalty": false
+  },
+  {
+   "min": 28,
+   "plus": null,
+   "home": true,
+   "type": "var",
+   "text": "Andrej Kramarić"
+  },
+  {
+   "min": 34,
+   "plus": null,
+   "home": false,
+   "type": "goal",
+   "player": "Marius Wolf",
+   "player_id": 556029,
+   "assist": null,
+   "score": [
+    0,
+    3
+   ],
+   "own_goal": false,
+   "penalty": false
   },
   {
    "min": 45,
    "plus": null,
    "home": null,
-   "type": "half",
-   "text": "HT"
+   "type": "added",
+   "text": "+ 7 minutes added"
   },
   {
    "min": 45,
@@ -142,88 +113,141 @@
    "min": 45,
    "plus": null,
    "home": null,
-   "type": "added",
-   "text": "+ 7 minutes added"
+   "type": "half",
+   "text": "HT"
   },
   {
-   "min": 34,
-   "plus": null,
-   "home": false,
-   "type": "goal",
-   "player": "Marius Wolf",
-   "player_id": 556029,
-   "assist": null,
-   "score": [
-    0,
-    3
-   ],
-   "own_goal": false,
-   "penalty": false
-  },
-  {
-   "min": 28,
+   "min": 46,
    "plus": null,
    "home": true,
-   "type": "var",
-   "text": "Andrej Kramarić"
+   "type": "sub",
+   "in": "Bernardo",
+   "in_id": 637716,
+   "out": "Bambasé Conté",
+   "out_id": 1338957
   },
   {
-   "min": 23,
+   "min": 46,
    "plus": null,
    "home": false,
-   "type": "goal",
-   "player": "Fabian Rieder",
-   "player_id": 1161211,
-   "assist": null,
-   "score": [
-    0,
-    2
-   ],
-   "own_goal": false,
-   "penalty": false
+   "type": "sub",
+   "in": "Tim Schnitzer",
+   "in_id": 1875448,
+   "out": "Juma Bah",
+   "out_id": 1539619
   },
   {
-   "min": 20,
-   "plus": null,
-   "home": true,
-   "type": "card",
-   "card": "red",
-   "player": "Mats Rots",
-   "player_id": 1445416
-  },
-  {
-   "min": 18,
+   "min": 56,
    "plus": null,
    "home": false,
    "type": "card",
    "card": "yellow",
-   "player": "Juma Bah",
-   "player_id": 1539619
+   "player": "Hennes Behrens",
+   "player_id": 1678681
   },
   {
-   "min": 12,
+   "min": 57,
    "plus": null,
    "home": false,
-   "type": "goal",
-   "player": "Yannik Keitel",
-   "player_id": 844431,
-   "assist": "Fabian Rieder",
-   "score": [
-    0,
-    1
-   ],
-   "own_goal": false,
-   "penalty": false
+   "type": "sub",
+   "in": "Rodrigo Ribeiro",
+   "in_id": 1343749,
+   "out": "Michael Gregoritsch",
+   "out_id": 198316
+  },
+  {
+   "min": 57,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Arijon Ibrahimović",
+   "in_id": 1327150,
+   "out": "Alexis Claude-Maurice",
+   "out_id": 689065
+  },
+  {
+   "min": 61,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Fisnik Asllani",
+   "in_id": 1219540,
+   "out": "Patrick Wimmer",
+   "out_id": 1073498
+  },
+  {
+   "min": 61,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Adam Hložek",
+   "in_id": 969870,
+   "out": "Tim Lemperle",
+   "out_id": 1124825
+  },
+  {
+   "min": 71,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Max Moerstedt",
+   "in_id": 1486537,
+   "out": "Andrej Kramarić",
+   "out_id": 173461
+  },
+  {
+   "min": 75,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Loris Husic",
+   "in_id": 1894328,
+   "out": "Hennes Behrens",
+   "out_id": 1678681
+  },
+  {
+   "min": 83,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Cajetan Lenz",
+   "in_id": 1793498,
+   "out": "Leon Avdullahu",
+   "out_id": 1478148
+  },
+  {
+   "min": 84,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Seol Young-Woo",
+   "in_id": 1132818,
+   "out": "Calvin Brackelmann",
+   "out_id": 1300329
+  },
+  {
+   "min": 90,
+   "plus": null,
+   "home": null,
+   "type": "added",
+   "text": "+ 1 minute added"
+  },
+  {
+   "min": 90,
+   "plus": null,
+   "home": null,
+   "type": "half",
+   "text": "FT"
   }
  ],
  "stats": {
   "BallPossesion": [
-   48,
-   52
+   47,
+   53
   ],
   "expected_goals": [
    1.22,
-   2.05
+   2.0
   ],
   "total_shots": [
    13,
@@ -235,7 +259,7 @@
   ],
   "touches_opp_box": [
    30,
-   30
+   32
   ],
   "big_chance": [
    2,
@@ -247,12 +271,12 @@
   ],
   "accurate_passes": [
    {
-    "n": 329,
+    "n": 359,
     "pct": 82
    },
    {
-    "n": 364,
-    "pct": 83
+    "n": 413,
+    "pct": 84
    }
   ],
   "yellow_cards": [
@@ -273,7 +297,7 @@
   ],
   "expected_goals_open_play": [
    0.54,
-   1.55
+   1.5
   ],
   "expected_goals_set_play": [
    0.67,
@@ -281,34 +305,34 @@
   ],
   "expected_goals_on_target": [
    0.68,
-   0.89
+   1.1
   ],
   "passes": [
-   399,
-   436
+   436,
+   490
   ],
   "own_half_passes": [
-   149,
-   204
+   171,
+   230
   ],
   "opposition_half_passes": [
-   180,
-   160
+   188,
+   183
   ],
   "long_balls_accurate": [
    {
-    "n": 21,
-    "pct": 49
+    "n": 22,
+    "pct": 46
    },
    {
-    "n": 16,
+    "n": 17,
     "pct": 46
    }
   ],
   "accurate_crosses": [
    {
     "n": 5,
-    "pct": 26
+    "pct": 25
    },
    {
     "n": 4,
@@ -316,15 +340,15 @@
    }
   ],
   "Offsides": [
-   1,
+   3,
    2
   ],
   "tackles": [
-   14,
-   19
+   16,
+   21
   ],
   "interceptions": [
-   10,
+   11,
    3
   ],
   "shot_blocks": [
@@ -332,45 +356,45 @@
    4
   ],
   "clearances": [
-   20,
-   39
+   21,
+   43
   ],
   "keeper_saves": [
    3,
    4
   ],
   "duel_won": [
-   54,
-   55
+   58,
+   59
   ],
   "ground_duels_won": [
    {
-    "n": 38,
-    "pct": 46
+    "n": 41,
+    "pct": 47
    },
    {
-    "n": 41,
+    "n": 45,
     "pct": 51
    }
   ],
   "aerials_won": [
    {
-    "n": 16,
-    "pct": 53
+    "n": 17,
+    "pct": 55
    },
    {
     "n": 14,
-    "pct": 47
+    "pct": 45
    }
   ],
   "dribbles_succeeded": [
    {
     "n": 13,
-    "pct": 54
+    "pct": 52
    },
    {
-    "n": 13,
-    "pct": 48
+    "n": 14,
+    "pct": 47
    }
   ],
   "red_cards": [
@@ -378,8 +402,8 @@
    0
   ],
   "fouls": [
-   9,
-   11
+   10,
+   12
   ]
  },
  "momentum": [
@@ -597,15 +621,15 @@
   ],
   [
    52,
-   -11
+   -5
   ],
   [
    53,
-   -11
+   -5
   ],
   [
    54,
-   0
+   5
   ],
   [
    55,
@@ -721,39 +745,43 @@
   ],
   [
    83,
-   null
+   -8
   ],
   [
    84,
-   null
+   11
   ],
   [
    85,
-   null
+   -65
   ],
   [
    86,
-   null
+   -76
   ],
   [
    87,
-   null
+   -76
   ],
   [
    88,
-   null
+   -19
   ],
   [
    89,
-   null
+   -8
   ],
   [
    90,
-   null
+   -16
+  ],
+  [
+   90.5,
+   -3
   ],
   [
    90.75,
-   null
+   0
   ]
  ],
  "shots": [
@@ -984,7 +1012,7 @@
    "min": 55,
    "x": 98.3421052628,
    "y": 29.715714284,
-   "xg": 0.12186335027217865,
+   "xg": 0.09084028750658035,
    "xgot": 0,
    "situation": "FromCorner",
    "type": "RightFoot",
@@ -1075,8 +1103,8 @@
    "min": 63,
    "x": 93.5,
    "y": 23.5788535077,
-   "xg": 0.16054487228393555,
-   "xgot": 0.07050026953220367,
+   "xg": 0.10742282122373581,
+   "xgot": 0.2892856001853943,
    "situation": "RegularPlay",
    "type": "RightFoot",
    "result": "saved",
@@ -1125,9 +1153,9 @@
    "team": "FCA",
    "player": "Rodrigo Ribeiro",
    "min": 73,
-   "x": 82.37233009760001,
-   "y": 38.452380954,
-   "xg": 0.04751639813184738,
+   "x": 83.49854368960001,
+   "y": 37.66,
+   "xg": 0.04953519254922867,
    "xgot": 0,
    "situation": "RegularPlay",
    "type": "RightFoot",
@@ -1177,12 +1205,12 @@
  "zones": {
   "home": {
    "left": 37,
-   "center": 30,
-   "right": 33
+   "center": 29,
+   "right": 34
   },
   "away": {
-   "left": 26,
-   "center": 39,
+   "left": 27,
+   "center": 38,
    "right": 35
   }
  },
@@ -1214,7 +1242,7 @@
      "id": 727817,
      "name": "Koki Machida",
      "pos_id": 35,
-     "rating": 5.7,
+     "rating": 5.8,
      "captain": false,
      "x": 0.5,
      "y": 0.292
@@ -1232,7 +1260,7 @@
      "id": 1353000,
      "name": "Adam Daghim",
      "pos_id": 62,
-     "rating": 5.9,
+     "rating": 6,
      "captain": false,
      "x": 0.125,
      "y": 0.485
@@ -1250,7 +1278,7 @@
      "id": 1027194,
      "name": "Alexander Prass",
      "pos_id": 66,
-     "rating": 7,
+     "rating": 7.4,
      "captain": false,
      "x": 0.625,
      "y": 0.485
@@ -1277,7 +1305,7 @@
      "id": 1338957,
      "name": "Bambasé Conté",
      "pos_id": 86,
-     "rating": 6.1,
+     "rating": 6.2,
      "captain": false,
      "x": 0.7,
      "y": 0.678
@@ -1296,13 +1324,13 @@
   "away": {
    "team": "FCA",
    "formation": "3-4-2-1",
-   "rating": 7.5,
+   "rating": 7.4,
    "players": [
     {
      "id": 926445,
      "name": "Finn Dahmen",
      "pos_id": 11,
-     "rating": 7.6,
+     "rating": 7.7,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -1320,7 +1348,7 @@
      "id": 844431,
      "name": "Yannik Keitel",
      "pos_id": 35,
-     "rating": 8.2,
+     "rating": 8.3,
      "captain": false,
      "x": 0.5,
      "y": 0.292
@@ -1347,7 +1375,7 @@
      "id": 1185609,
      "name": "Robin Fellhauer",
      "pos_id": 64,
-     "rating": 6.7,
+     "rating": 6.8,
      "captain": false,
      "x": 0.375,
      "y": 0.485
@@ -1406,7 +1434,8 @@
    "team": "TSG",
    "name": "Andrej Kramarić",
    "keeper": false,
-   "rating": 6.25,
+   "rating": 6.27,
+   "minutes": 71,
    "goals": 0,
    "assists": 0,
    "xg": 0.27,
@@ -1429,10 +1458,11 @@
    "name": "Oliver Baumann",
    "keeper": true,
    "rating": 4.3,
+   "minutes": 90,
    "recoveries": 5,
-   "touches": 34,
+   "touches": 35,
    "tackles": 0,
-   "final_third_passes": 8,
+   "final_third_passes": 9,
    "interceptions": 0
   },
   {
@@ -1440,7 +1470,8 @@
    "team": "FCA",
    "name": "Michael Gregoritsch",
    "keeper": false,
-   "rating": 6.59,
+   "rating": 6.58,
+   "minutes": 57,
    "goals": 0,
    "assists": 0,
    "xg": 0.11,
@@ -1461,17 +1492,18 @@
    "team": "TSG",
    "name": "Vladimír Coufal",
    "keeper": false,
-   "rating": 6.38,
+   "rating": 6.44,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
-   "xa": 0.23,
+   "xa": 0.25,
    "key_passes": 4,
-   "touches": 79,
+   "touches": 87,
    "touches_box": 0,
    "final_third_passes": 14,
    "tackles": 3,
    "interceptions": 1,
-   "recoveries": 7,
+   "recoveries": 8,
    "duels_won": 4,
    "duels_lost": 5
   },
@@ -1480,14 +1512,15 @@
    "team": "FCA",
    "name": "Marius Wolf",
    "keeper": false,
-   "rating": 8.67,
+   "rating": 8.68,
+   "minutes": 90,
    "goals": 1,
    "assists": 0,
    "xg": 0.17,
    "xa": 0.14,
    "shots": 1,
    "key_passes": 2,
-   "touches": 73,
+   "touches": 78,
    "touches_box": 5,
    "dribbles": 3,
    "final_third_passes": 6,
@@ -1509,13 +1542,15 @@
    "name": "Bernardo",
    "keeper": false,
    "rating": 7.05,
+   "minutes": 45,
    "goals": 0,
    "assists": 0,
    "xg": 0.03,
    "shots": 1,
    "key_passes": 0,
-   "touches": 17,
+   "touches": 25,
    "touches_box": 1,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 1,
    "recoveries": 1,
@@ -1527,7 +1562,8 @@
    "team": "FCA",
    "name": "Alexis Claude-Maurice",
    "keeper": false,
-   "rating": 8.44,
+   "rating": 8.43,
+   "minutes": 57,
    "goals": 0,
    "assists": 1,
    "xa": 0.36,
@@ -1547,40 +1583,43 @@
    "team": "TSG",
    "name": "Koki Machida",
    "keeper": false,
-   "rating": 5.72,
+   "rating": 5.83,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
+   "xa": 0.01,
    "key_passes": 0,
-   "touches": 58,
+   "touches": 65,
    "touches_box": 2,
    "dribbles": 1,
    "final_third_passes": 4,
    "tackles": 0,
-   "interceptions": 1,
-   "recoveries": 1,
+   "interceptions": 2,
+   "recoveries": 2,
    "duels_won": 9,
-   "duels_lost": 2
+   "duels_lost": 3
   },
   {
    "id": 844431,
    "team": "FCA",
    "name": "Yannik Keitel",
    "keeper": false,
-   "rating": 8.23,
+   "rating": 8.29,
+   "minutes": 90,
    "goals": 1,
    "assists": 0,
    "xg": 0.03,
    "xa": 0.01,
    "shots": 1,
    "key_passes": 1,
-   "touches": 64,
+   "touches": 71,
    "touches_box": 2,
    "dribbles": 0,
-   "final_third_passes": 4,
-   "tackles": 0,
+   "final_third_passes": 5,
+   "tackles": 1,
    "interceptions": 0,
    "recoveries": 3,
-   "duels_won": 3,
+   "duels_won": 4,
    "duels_lost": 2
   },
   {
@@ -1588,11 +1627,12 @@
    "team": "FCA",
    "name": "Finn Dahmen",
    "keeper": true,
-   "rating": 7.63,
+   "rating": 7.69,
+   "minutes": 90,
    "recoveries": 6,
-   "touches": 44,
+   "touches": 50,
    "tackles": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "interceptions": 0
   },
   {
@@ -1600,16 +1640,18 @@
    "team": "TSG",
    "name": "Adam Hložek",
    "keeper": false,
-   "rating": 6.06,
+   "rating": 6.17,
+   "minutes": 29,
    "goals": 0,
    "assists": 0,
+   "xa": 0.01,
    "key_passes": 0,
-   "touches": 8,
+   "touches": 11,
    "touches_box": 1,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0,
+   "recoveries": 1,
    "duels_won": 1,
    "duels_lost": 1
   },
@@ -1618,21 +1660,22 @@
    "team": "TSG",
    "name": "Alexander Prass",
    "keeper": false,
-   "rating": 7.01,
+   "rating": 7.35,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xg": 0.07,
    "xa": 0.38,
    "shots": 2,
    "key_passes": 3,
-   "touches": 64,
+   "touches": 70,
    "touches_box": 4,
    "dribbles": 3,
    "final_third_passes": 4,
-   "tackles": 3,
+   "tackles": 4,
    "interceptions": 2,
-   "recoveries": 5,
-   "duels_won": 7,
+   "recoveries": 8,
+   "duels_won": 8,
    "duels_lost": 9
   },
   {
@@ -1640,7 +1683,8 @@
    "team": "TSG",
    "name": "Patrick Wimmer",
    "keeper": false,
-   "rating": 6.78,
+   "rating": 6.79,
+   "minutes": 61,
    "goals": 0,
    "assists": 0,
    "xg": 0.24,
@@ -1662,7 +1706,8 @@
    "team": "TSG",
    "name": "Tim Lemperle",
    "keeper": false,
-   "rating": 6.18,
+   "rating": 6.19,
+   "minutes": 61,
    "goals": 0,
    "assists": 0,
    "xg": 0.05,
@@ -1683,27 +1728,40 @@
    "id": 1132818,
    "team": "FCA",
    "name": "Seol Young-Woo",
-   "keeper": false
+   "keeper": false,
+   "rating": 6.26,
+   "minutes": 6,
+   "goals": 0,
+   "assists": 0,
+   "key_passes": 0,
+   "touches": 11,
+   "touches_box": 0,
+   "final_third_passes": 1,
+   "tackles": 1,
+   "interceptions": 0,
+   "recoveries": 0,
+   "duels_won": 1
   },
   {
    "id": 1161211,
    "team": "FCA",
    "name": "Fabian Rieder",
    "keeper": false,
-   "rating": 9.05,
+   "rating": 9.08,
+   "minutes": 90,
    "goals": 1,
    "assists": 1,
    "xg": 0.07,
-   "xa": 0.33,
+   "xa": 0.34,
    "shots": 2,
    "key_passes": 2,
-   "touches": 83,
+   "touches": 92,
    "touches_box": 2,
    "dribbles": 2,
-   "final_third_passes": 5,
+   "final_third_passes": 6,
    "tackles": 4,
    "interceptions": 0,
-   "recoveries": 10,
+   "recoveries": 11,
    "duels_won": 8,
    "duels_lost": 6
   },
@@ -1718,17 +1776,18 @@
    "team": "FCA",
    "name": "Robin Fellhauer",
    "keeper": false,
-   "rating": 6.69,
+   "rating": 6.78,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
-   "xg": 0.16,
+   "xg": 0.11,
    "xa": 0.02,
    "shots": 1,
    "key_passes": 0,
-   "touches": 37,
+   "touches": 42,
    "touches_box": 1,
    "dribbles": 0,
-   "final_third_passes": 4,
+   "final_third_passes": 5,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 6,
@@ -1740,11 +1799,12 @@
    "team": "TSG",
    "name": "Fisnik Asllani",
    "keeper": false,
-   "rating": 5.98,
+   "rating": 6.05,
+   "minutes": 29,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 12,
+   "touches": 13,
    "touches_box": 1,
    "final_third_passes": 1,
    "tackles": 1,
@@ -1764,7 +1824,8 @@
    "team": "FCA",
    "name": "Calvin Brackelmann",
    "keeper": false,
-   "rating": 7.57,
+   "rating": 7.55,
+   "minutes": 84,
    "goals": 0,
    "assists": 0,
    "xg": 0.03,
@@ -1786,48 +1847,51 @@
    "name": "Anton Kade",
    "keeper": false,
    "rating": 7.41,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xg": 0.84,
-   "xa": 0.07,
+   "xa": 0.1,
    "shots": 5,
    "key_passes": 1,
-   "touches": 30,
+   "touches": 34,
    "touches_box": 7,
    "dribbles": 1,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 1,
    "duels_won": 4,
-   "duels_lost": 11
+   "duels_lost": 12
   },
   {
    "id": 1327150,
    "team": "FCA",
    "name": "Arijon Ibrahimović",
    "keeper": false,
-   "rating": 6.86,
+   "rating": 6.84,
+   "minutes": 33,
    "goals": 0,
    "assists": 0,
    "xg": 0.17,
-   "xa": 0.61,
+   "xa": 0.66,
    "shots": 3,
    "key_passes": 2,
-   "touches": 24,
-   "touches_box": 4,
+   "touches": 35,
+   "touches_box": 5,
    "dribbles": 2,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 1,
+   "recoveries": 2,
    "duels_won": 2,
-   "duels_lost": 1
+   "duels_lost": 3
   },
   {
    "id": 1338957,
    "team": "TSG",
    "name": "Bambasé Conté",
    "keeper": false,
-   "rating": 6.14,
+   "rating": 6.15,
+   "minutes": 45,
    "goals": 0,
    "assists": 0,
    "xg": 0.38,
@@ -1849,20 +1913,21 @@
    "team": "FCA",
    "name": "Rodrigo Ribeiro",
    "keeper": false,
-   "rating": 6.79,
+   "rating": 7.12,
+   "minutes": 33,
    "goals": 0,
    "assists": 0,
    "xg": 0.11,
-   "xa": 0.18,
+   "xa": 0.25,
    "shots": 2,
    "key_passes": 2,
-   "touches": 12,
-   "touches_box": 2,
-   "dribbles": 1,
+   "touches": 18,
+   "touches_box": 3,
+   "dribbles": 2,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 2,
-   "duels_won": 2,
+   "duels_won": 4,
    "duels_lost": 3
   },
   {
@@ -1870,29 +1935,31 @@
    "team": "TSG",
    "name": "Adam Daghim",
    "keeper": false,
-   "rating": 5.86,
+   "rating": 6.04,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xg": 0.17,
    "xa": 0.16,
    "shots": 2,
    "key_passes": 1,
-   "touches": 50,
+   "touches": 56,
    "touches_box": 4,
    "dribbles": 3,
    "final_third_passes": 3,
-   "tackles": 0,
+   "tackles": 1,
    "interceptions": 1,
-   "recoveries": 3,
-   "duels_won": 9,
-   "duels_lost": 12
+   "recoveries": 4,
+   "duels_won": 11,
+   "duels_lost": 13
   },
   {
    "id": 1445416,
    "team": "TSG",
    "name": "Mats Rots",
    "keeper": false,
-   "rating": 4.83,
+   "rating": 4.84,
+   "minutes": 20,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
@@ -1923,7 +1990,8 @@
    "team": "TSG",
    "name": "Leon Avdullahu",
    "keeper": false,
-   "rating": 6.79,
+   "rating": 6.81,
+   "minutes": 83,
    "goals": 0,
    "assists": 0,
    "xa": 0.19,
@@ -1943,15 +2011,18 @@
    "team": "TSG",
    "name": "Max Moerstedt",
    "keeper": false,
-   "rating": 5.96,
+   "rating": 6.05,
+   "minutes": 19,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 4,
+   "touches": 6,
    "touches_box": 0,
+   "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0,
+   "duels_won": 1,
    "duels_lost": 1
   },
   {
@@ -1960,6 +2031,7 @@
    "name": "Juma Bah",
    "keeper": false,
    "rating": 7.8,
+   "minutes": 45,
    "goals": 1,
    "assists": 0,
    "xg": 0.35,
@@ -1986,7 +2058,8 @@
    "team": "FCA",
    "name": "Hennes Behrens",
    "keeper": false,
-   "rating": 7.41,
+   "rating": 7.4,
+   "minutes": 75,
    "goals": 0,
    "assists": 0,
    "xa": 0.06,
@@ -2010,46 +2083,60 @@
    "id": 1793498,
    "team": "TSG",
    "name": "Cajetan Lenz",
-   "keeper": false
+   "keeper": false,
+   "rating": 5.92,
+   "minutes": 7,
+   "goals": 0,
+   "assists": 0,
+   "key_passes": 0,
+   "touches": 7,
+   "touches_box": 0,
+   "final_third_passes": 1,
+   "tackles": 0,
+   "interceptions": 0,
+   "recoveries": 0,
+   "duels_lost": 1
   },
   {
    "id": 1875448,
    "team": "FCA",
    "name": "Tim Schnitzer",
    "keeper": false,
-   "rating": 6.92,
+   "rating": 6.91,
+   "minutes": 45,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
    "xa": 0.01,
    "shots": 1,
    "key_passes": 0,
-   "touches": 38,
+   "touches": 44,
    "touches_box": 0,
    "dribbles": 1,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 2,
    "duels_won": 3,
-   "duels_lost": 1
+   "duels_lost": 2
   },
   {
    "id": 1894328,
    "team": "FCA",
    "name": "Loris Husic",
    "keeper": false,
-   "rating": 6.03,
+   "rating": 6.17,
+   "minutes": 15,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 8,
+   "touches": 11,
    "touches_box": 0,
    "dribbles": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0,
+   "recoveries": 2,
    "duels_won": 1,
    "duels_lost": 2
   },
