@@ -4,13 +4,13 @@
  "home": "BVB",
  "away": "B04",
  "kickoff": "2026-11-29T18:30:00Z",
- "updated_at": "2026-11-29T20:33:42+00:00",
+ "updated_at": "2026-11-29T20:34:44+00:00",
  "status": {
   "started": true,
-  "finished": false,
+  "finished": true,
   "cancelled": false,
-  "minute": "93'",
-  "reason": null,
+  "minute": null,
+  "reason": "FT",
   "score": [
    1,
    2
@@ -18,86 +18,90 @@
  },
  "events": [
   {
-   "min": 90,
+   "min": 8,
    "plus": null,
-   "home": null,
-   "type": "added",
-   "text": "+ 3 minutes added"
-  },
-  {
-   "min": 88,
-   "plus": null,
-   "home": false,
-   "type": "sub",
-   "in": "Guéla Doué",
-   "in_id": 1395704,
-   "out": "Ibrahim Maza",
-   "out_id": 1457626
-  },
-  {
-   "min": 88,
-   "plus": null,
-   "home": false,
-   "type": "sub",
-   "in": "Christian Kofane",
-   "in_id": 1705081,
-   "out": "Patrik Schick",
-   "out_id": 540097
-  },
-  {
-   "min": 80,
-   "plus": null,
-   "home": false,
+   "home": true,
    "type": "goal",
-   "player": "Equi Fernández",
-   "player_id": 1199959,
-   "assist": null,
+   "player": "Felix Nmecha",
+   "player_id": 966019,
+   "assist": "Konstantinos Karetsas",
    "score": [
     1,
-    2
+    0
    ],
    "own_goal": false,
    "penalty": false
   },
   {
-   "min": 76,
+   "min": 9,
+   "plus": null,
+   "home": false,
+   "type": "card",
+   "card": "yellow",
+   "player": "Aleix García",
+   "player_id": 642551
+  },
+  {
+   "min": 12,
+   "plus": null,
+   "home": true,
+   "type": "card",
+   "card": "yellow",
+   "player": "Waldemar Anton",
+   "player_id": 664970
+  },
+  {
+   "min": 39,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Fábio Silva",
+   "in_id": 1050158,
+   "out": "Konstantinos Karetsas",
+   "out_id": 1536436
+  },
+  {
+   "min": 45,
+   "plus": null,
+   "home": null,
+   "type": "added",
+   "text": "+ 4 minutes added"
+  },
+  {
+   "min": 45,
+   "plus": 4,
+   "home": true,
+   "type": "card",
+   "card": "yellow",
+   "player": "Felix Nmecha",
+   "player_id": 966019
+  },
+  {
+   "min": 45,
+   "plus": null,
+   "home": null,
+   "type": "half",
+   "text": "HT"
+  },
+  {
+   "min": 61,
    "plus": null,
    "home": false,
    "type": "sub",
-   "in": "Malik Tillman",
-   "in_id": 1126058,
-   "out": "Afonso Moreira",
-   "out_id": 1367047
+   "in": "Moussa Diaby",
+   "in_id": 923498,
+   "out": "Nathan Tella",
+   "out_id": 877700
   },
   {
-   "min": 70,
+   "min": 62,
    "plus": null,
    "home": true,
    "type": "sub",
-   "in": "Carney Chukwuemeka",
-   "in_id": 1089685,
-   "out": "Maximilian Beier",
-   "out_id": 1047667
-  },
-  {
-   "min": 70,
-   "plus": null,
-   "home": true,
-   "type": "sub",
-   "in": "Ethan Nwaneri",
-   "in_id": 1254234,
-   "out": "Jobe Bellingham",
-   "out_id": 1287373
-  },
-  {
-   "min": 70,
-   "plus": null,
-   "home": true,
-   "type": "sub",
-   "in": "Ramy Bensebaini",
-   "in_id": 559065,
-   "out": "Waldemar Anton",
-   "out_id": 664970
+   "in": "Julian Ryerson",
+   "in_id": 659272,
+   "out": "Serhou Guirassy",
+   "out_id": 448540
   },
   {
    "min": 69,
@@ -115,103 +119,106 @@
    "penalty": false
   },
   {
-   "min": 62,
+   "min": 70,
    "plus": null,
    "home": true,
    "type": "sub",
-   "in": "Julian Ryerson",
-   "in_id": 659272,
-   "out": "Serhou Guirassy",
-   "out_id": 448540
+   "in": "Ramy Bensebaini",
+   "in_id": 559065,
+   "out": "Waldemar Anton",
+   "out_id": 664970
   },
   {
-   "min": 61,
+   "min": 70,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Ethan Nwaneri",
+   "in_id": 1254234,
+   "out": "Jobe Bellingham",
+   "out_id": 1287373
+  },
+  {
+   "min": 70,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Carney Chukwuemeka",
+   "in_id": 1089685,
+   "out": "Maximilian Beier",
+   "out_id": 1047667
+  },
+  {
+   "min": 76,
    "plus": null,
    "home": false,
    "type": "sub",
-   "in": "Moussa Diaby",
-   "in_id": 923498,
-   "out": "Nathan Tella",
-   "out_id": 877700
+   "in": "Malik Tillman",
+   "in_id": 1126058,
+   "out": "Afonso Moreira",
+   "out_id": 1367047
   },
   {
-   "min": 45,
-   "plus": null,
-   "home": null,
-   "type": "half",
-   "text": "HT"
-  },
-  {
-   "min": 45,
-   "plus": 4,
-   "home": true,
-   "type": "card",
-   "card": "yellow",
-   "player": "Felix Nmecha",
-   "player_id": 966019
-  },
-  {
-   "min": 45,
-   "plus": null,
-   "home": null,
-   "type": "added",
-   "text": "+ 4 minutes added"
-  },
-  {
-   "min": 39,
-   "plus": null,
-   "home": true,
-   "type": "sub",
-   "in": "Fábio Silva",
-   "in_id": 1050158,
-   "out": "Konstantinos Karetsas",
-   "out_id": 1536436
-  },
-  {
-   "min": 12,
-   "plus": null,
-   "home": true,
-   "type": "card",
-   "card": "yellow",
-   "player": "Waldemar Anton",
-   "player_id": 664970
-  },
-  {
-   "min": 9,
+   "min": 80,
    "plus": null,
    "home": false,
-   "type": "card",
-   "card": "yellow",
-   "player": "Aleix García",
-   "player_id": 642551
-  },
-  {
-   "min": 8,
-   "plus": null,
-   "home": true,
    "type": "goal",
-   "player": "Felix Nmecha",
-   "player_id": 966019,
-   "assist": "Konstantinos Karetsas",
+   "player": "Equi Fernández",
+   "player_id": 1199959,
+   "assist": null,
    "score": [
     1,
-    0
+    2
    ],
    "own_goal": false,
    "penalty": false
+  },
+  {
+   "min": 88,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Christian Kofane",
+   "in_id": 1705081,
+   "out": "Patrik Schick",
+   "out_id": 540097
+  },
+  {
+   "min": 88,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Guéla Doué",
+   "in_id": 1395704,
+   "out": "Ibrahim Maza",
+   "out_id": 1457626
+  },
+  {
+   "min": 90,
+   "plus": null,
+   "home": null,
+   "type": "added",
+   "text": "+ 3 minutes added"
+  },
+  {
+   "min": 90,
+   "plus": null,
+   "home": null,
+   "type": "half",
+   "text": "FT"
   }
  ],
  "stats": {
   "BallPossesion": [
-   48,
-   52
+   49,
+   51
   ],
   "expected_goals": [
-   0.93,
+   0.99,
    2.69
   ],
   "total_shots": [
-   12,
+   13,
    25
   ],
   "ShotsOnTarget": [
@@ -219,7 +226,7 @@
    7
   ],
   "touches_opp_box": [
-   24,
+   25,
    37
   ],
   "big_chance": [
@@ -232,11 +239,11 @@
   ],
   "accurate_passes": [
    {
-    "n": 394,
-    "pct": 84
+    "n": 403,
+    "pct": 83
    },
    {
-    "n": 426,
+    "n": 427,
     "pct": 85
    }
   ],
@@ -245,7 +252,7 @@
    1
   ],
   "corners": [
-   1,
+   2,
    5
   ],
   "blocked_shots": [
@@ -261,7 +268,7 @@
    2.28
   ],
   "expected_goals_set_play": [
-   0.03,
+   0.1,
    0.41
   ],
   "expected_goals_on_target": [
@@ -269,31 +276,31 @@
    3.3
   ],
   "passes": [
-   471,
-   501
+   485,
+   502
   ],
   "own_half_passes": [
-   143,
+   147,
    258
   ],
   "opposition_half_passes": [
-   251,
-   168
+   256,
+   169
   ],
   "long_balls_accurate": [
    {
     "n": 24,
-    "pct": 52
+    "pct": 50
    },
    {
-    "n": 30,
+    "n": 31,
     "pct": 63
    }
   ],
   "accurate_crosses": [
    {
     "n": 4,
-    "pct": 36
+    "pct": 33
    },
    {
     "n": 6,
@@ -305,7 +312,7 @@
    2
   ],
   "tackles": [
-   20,
+   21,
    13
   ],
   "interceptions": [
@@ -318,34 +325,34 @@
   ],
   "clearances": [
    35,
-   22
+   25
   ],
   "keeper_saves": [
    5,
    3
   ],
   "duel_won": [
-   48,
-   43
+   50,
+   45
   ],
   "ground_duels_won": [
    {
-    "n": 36,
+    "n": 37,
     "pct": 55
    },
    {
-    "n": 29,
+    "n": 30,
     "pct": 45
    }
   ],
   "aerials_won": [
    {
-    "n": 12,
-    "pct": 48
+    "n": 13,
+    "pct": 46
    },
    {
-    "n": 14,
-    "pct": 52
+    "n": 15,
+    "pct": 54
    }
   ],
   "dribbles_succeeded": [
@@ -354,8 +361,8 @@
     "pct": 60
    },
    {
-    "n": 5,
-    "pct": 33
+    "n": 6,
+    "pct": 35
    }
   ],
   "red_cards": [
@@ -738,7 +745,7 @@
   ],
   [
    90.5,
-   100
+   58
   ],
   [
    90.75,
@@ -1226,6 +1233,19 @@
    "type": "Header",
    "result": "blocked",
    "own_goal": false
+  },
+  {
+   "team": "BVB",
+   "player": "Carney Chukwuemeka",
+   "min": 90,
+   "x": 87.1044117644,
+   "y": 32.551249999999996,
+   "xg": 0.06818953156471252,
+   "xgot": 0,
+   "situation": "FromCorner",
+   "type": "RightFoot",
+   "result": "miss",
+   "own_goal": false
   }
  ],
  "zones": {
@@ -1235,9 +1255,9 @@
    "right": 25
   },
   "away": {
-   "left": 33,
+   "left": 34,
    "center": 32,
-   "right": 35
+   "right": 34
   }
  },
  "lineups": {
@@ -1250,7 +1270,7 @@
      "id": 764018,
      "name": "Gregor Kobel",
      "pos_id": 11,
-     "rating": 7.9,
+     "rating": 7.8,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -1259,7 +1279,7 @@
      "id": 1479742,
      "name": "Joane Gadou",
      "pos_id": 33,
-     "rating": 6.4,
+     "rating": 6.5,
      "captain": false,
      "x": 0.21,
      "y": 0.292
@@ -1277,7 +1297,7 @@
      "id": 1002058,
      "name": "Nico Schlotterbeck",
      "pos_id": 37,
-     "rating": 6.7,
+     "rating": 6.6,
      "captain": true,
      "x": 0.79,
      "y": 0.292
@@ -1286,7 +1306,7 @@
      "id": 792429,
      "name": "Joey Veerman",
      "pos_id": 65,
-     "rating": 7.3,
+     "rating": 7.5,
      "captain": false,
      "x": 0.5,
      "y": 0.485
@@ -1350,13 +1370,13 @@
   "away": {
    "team": "B04",
    "formation": "4-2-3-1",
-   "rating": 7.2,
+   "rating": 7.3,
    "players": [
     {
      "id": 330643,
      "name": "Mark Flekken",
      "pos_id": 11,
-     "rating": 7,
+     "rating": 7.1,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -1374,7 +1394,7 @@
      "id": 789914,
      "name": "Edmond Tapsoba",
      "pos_id": 34,
-     "rating": 7.2,
+     "rating": 7.3,
      "captain": true,
      "x": 0.375,
      "y": 0.292
@@ -1383,7 +1403,7 @@
      "id": 812652,
      "name": "Facundo Medina",
      "pos_id": 36,
-     "rating": 7,
+     "rating": 7.2,
      "captain": false,
      "x": 0.625,
      "y": 0.292
@@ -1472,9 +1492,10 @@
    "team": "B04",
    "name": "Mark Flekken",
    "keeper": true,
-   "rating": 7,
+   "rating": 7.08,
+   "minutes": 90,
    "recoveries": 11,
-   "touches": 44,
+   "touches": 45,
    "tackles": 0,
    "final_third_passes": 6,
    "interceptions": 0
@@ -1497,6 +1518,7 @@
    "name": "Serhou Guirassy",
    "keeper": false,
    "rating": 6.13,
+   "minutes": 62,
    "goals": 0,
    "assists": 0,
    "xg": 0.11,
@@ -1517,6 +1539,7 @@
    "name": "Patrik Schick",
    "keeper": false,
    "rating": 8.03,
+   "minutes": 88,
    "goals": 1,
    "assists": 0,
    "xg": 0.62,
@@ -1537,18 +1560,19 @@
    "team": "BVB",
    "name": "Ramy Bensebaini",
    "keeper": false,
-   "rating": 6.28,
+   "rating": 6.4,
+   "minutes": 20,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
    "key_passes": 0,
-   "touches": 29,
+   "touches": 33,
    "touches_box": 0,
-   "final_third_passes": 7,
+   "final_third_passes": 8,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0,
-   "duels_won": 1,
+   "duels_won": 2,
    "duels_lost": 2
   },
   {
@@ -1557,11 +1581,12 @@
    "name": "Aleix García",
    "keeper": false,
    "rating": 8.36,
+   "minutes": 90,
    "goals": 0,
    "assists": 1,
    "xa": 0.19,
    "key_passes": 3,
-   "touches": 93,
+   "touches": 94,
    "touches_box": 0,
    "dribbles": 0,
    "final_third_passes": 7,
@@ -1577,6 +1602,7 @@
    "name": "Julian Ryerson",
    "keeper": false,
    "rating": 5.9,
+   "minutes": 28,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
@@ -1596,6 +1622,7 @@
    "name": "Waldemar Anton",
    "keeper": false,
    "rating": 5.95,
+   "minutes": 70,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
@@ -1614,11 +1641,12 @@
    "team": "BVB",
    "name": "Gregor Kobel",
    "keeper": true,
-   "rating": 7.86,
+   "rating": 7.83,
+   "minutes": 90,
    "recoveries": 9,
-   "touches": 40,
+   "touches": 42,
    "tackles": 0,
-   "final_third_passes": 5,
+   "final_third_passes": 7,
    "interceptions": 0
   },
   {
@@ -1626,12 +1654,13 @@
    "team": "B04",
    "name": "Edmond Tapsoba",
    "keeper": false,
-   "rating": 7.23,
+   "rating": 7.28,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
    "key_passes": 0,
-   "touches": 79,
+   "touches": 80,
    "touches_box": 0,
    "final_third_passes": 6,
    "tackles": 2,
@@ -1645,17 +1674,18 @@
    "team": "BVB",
    "name": "Joey Veerman",
    "keeper": false,
-   "rating": 7.31,
+   "rating": 7.48,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xa": 0.36,
    "key_passes": 3,
-   "touches": 82,
+   "touches": 86,
    "touches_box": 0,
    "final_third_passes": 7,
    "tackles": 0,
    "interceptions": 1,
-   "recoveries": 7,
+   "recoveries": 9,
    "duels_lost": 3
   },
   {
@@ -1663,18 +1693,20 @@
    "team": "B04",
    "name": "Facundo Medina",
    "keeper": false,
-   "rating": 7.02,
+   "rating": 7.2,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
    "touches": 77,
    "touches_box": 0,
+   "dribbles": 1,
    "final_third_passes": 6,
    "tackles": 4,
    "interceptions": 2,
    "recoveries": 4,
-   "duels_won": 5,
+   "duels_won": 6,
    "duels_lost": 8
   },
   {
@@ -1683,6 +1715,7 @@
    "name": "Nathan Tella",
    "keeper": false,
    "rating": 7.26,
+   "minutes": 61,
    "goals": 0,
    "assists": 0,
    "xg": 1.15,
@@ -1705,6 +1738,7 @@
    "name": "Moussa Diaby",
    "keeper": false,
    "rating": 6.35,
+   "minutes": 29,
    "goals": 0,
    "assists": 0,
    "xg": 0.18,
@@ -1726,13 +1760,14 @@
    "name": "Miguel Gutiérrez",
    "keeper": false,
    "rating": 7.89,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
    "xa": 0.02,
    "shots": 1,
    "key_passes": 0,
-   "touches": 94,
+   "touches": 93,
    "touches_box": 0,
    "dribbles": 1,
    "final_third_passes": 6,
@@ -1747,14 +1782,15 @@
    "team": "BVB",
    "name": "Felix Nmecha",
    "keeper": false,
-   "rating": 8.45,
+   "rating": 8.46,
+   "minutes": 90,
    "goals": 1,
    "assists": 0,
    "xg": 0.45,
    "xa": 0.16,
    "shots": 3,
    "key_passes": 1,
-   "touches": 66,
+   "touches": 67,
    "touches_box": 3,
    "dribbles": 3,
    "final_third_passes": 7,
@@ -1769,21 +1805,22 @@
    "team": "BVB",
    "name": "Nico Schlotterbeck",
    "keeper": false,
-   "rating": 6.73,
+   "rating": 6.63,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xg": 0.1,
    "xa": 0.03,
    "shots": 1,
    "key_passes": 0,
-   "touches": 89,
-   "touches_box": 2,
+   "touches": 91,
+   "touches_box": 3,
    "final_third_passes": 13,
    "tackles": 3,
    "interceptions": 1,
    "recoveries": 5,
    "duels_won": 5,
-   "duels_lost": 4
+   "duels_lost": 5
   },
   {
    "id": 1047667,
@@ -1791,6 +1828,7 @@
    "name": "Maximilian Beier",
    "keeper": false,
    "rating": 6.47,
+   "minutes": 70,
    "goals": 0,
    "assists": 0,
    "xa": 0.11,
@@ -1810,34 +1848,36 @@
    "team": "BVB",
    "name": "Fábio Silva",
    "keeper": false,
-   "rating": 6.73,
+   "rating": 6.53,
+   "minutes": 51,
    "goals": 0,
    "assists": 0,
    "xa": 0.03,
    "key_passes": 2,
-   "touches": 33,
+   "touches": 35,
    "touches_box": 0,
    "dribbles": 1,
    "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 3,
+   "recoveries": 2,
    "duels_won": 6,
-   "duels_lost": 4
+   "duels_lost": 6
   },
   {
    "id": 1089685,
    "team": "BVB",
    "name": "Carney Chukwuemeka",
    "keeper": false,
-   "rating": 6.87,
+   "rating": 6.88,
+   "minutes": 20,
    "goals": 0,
    "assists": 0,
-   "xg": 0.13,
+   "xg": 0.2,
    "xa": 0.05,
-   "shots": 2,
+   "shots": 3,
    "key_passes": 1,
-   "touches": 21,
+   "touches": 22,
    "touches_box": 5,
    "dribbles": 1,
    "final_third_passes": 1,
@@ -1853,6 +1893,7 @@
    "name": "Jarell Quansah",
    "keeper": false,
    "rating": 7.67,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xg": 0.03,
@@ -1880,19 +1921,20 @@
    "team": "B04",
    "name": "Malik Tillman",
    "keeper": false,
-   "rating": 6.38,
+   "rating": 6.52,
+   "minutes": 14,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
    "shots": 1,
    "key_passes": 1,
-   "touches": 5,
+   "touches": 6,
    "touches_box": 1,
    "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_won": 1
+   "duels_won": 2
   },
   {
    "id": 1199959,
@@ -1900,6 +1942,7 @@
    "name": "Equi Fernández",
    "keeper": false,
    "rating": 6.46,
+   "minutes": 90,
    "goals": 1,
    "assists": 0,
    "xg": 0.52,
@@ -1920,7 +1963,8 @@
    "team": "BVB",
    "name": "Daniel Svensson",
    "keeper": false,
-   "rating": 6.04,
+   "rating": 5.98,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xg": 0.09,
@@ -1932,7 +1976,7 @@
    "final_third_passes": 2,
    "tackles": 3,
    "interceptions": 1,
-   "recoveries": 2,
+   "recoveries": 1,
    "duels_won": 4,
    "duels_lost": 5
   },
@@ -1941,14 +1985,15 @@
    "team": "BVB",
    "name": "Ethan Nwaneri",
    "keeper": false,
-   "rating": 6.71,
+   "rating": 6.62,
+   "minutes": 20,
    "goals": 0,
    "assists": 0,
    "xg": 0.03,
    "xa": 0.22,
    "shots": 1,
    "key_passes": 1,
-   "touches": 17,
+   "touches": 19,
    "touches_box": 3,
    "dribbles": 1,
    "final_third_passes": 1,
@@ -1964,6 +2009,7 @@
    "name": "Jobe Bellingham",
    "keeper": false,
    "rating": 7.21,
+   "minutes": 70,
    "goals": 0,
    "assists": 0,
    "xa": 0.06,
@@ -1983,6 +2029,7 @@
    "name": "Afonso Moreira",
    "keeper": false,
    "rating": 7.52,
+   "minutes": 76,
    "goals": 0,
    "assists": 0,
    "xg": 0.03,
@@ -2010,11 +2057,11 @@
    "team": "B04",
    "name": "Guéla Doué",
    "keeper": false,
-   "rating": 6.2,
+   "minutes": 2,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 3,
+   "touches": 6,
    "touches_box": 0,
    "tackles": 1,
    "interceptions": 0,
@@ -2027,6 +2074,7 @@
    "name": "Ibrahim Maza",
    "keeper": false,
    "rating": 7.59,
+   "minutes": 88,
    "goals": 0,
    "assists": 0,
    "xg": 0.24,
@@ -2048,18 +2096,19 @@
    "team": "BVB",
    "name": "Joane Gadou",
    "keeper": false,
-   "rating": 6.38,
+   "rating": 6.54,
+   "minutes": 90,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
    "key_passes": 0,
-   "touches": 50,
+   "touches": 51,
    "touches_box": 0,
    "final_third_passes": 5,
-   "tackles": 2,
+   "tackles": 3,
    "interceptions": 0,
    "recoveries": 5,
-   "duels_won": 2,
+   "duels_won": 3,
    "duels_lost": 1
   },
   {
@@ -2068,6 +2117,7 @@
    "name": "Konstantinos Karetsas",
    "keeper": false,
    "rating": 7.37,
+   "minutes": 39,
    "goals": 0,
    "assists": 1,
    "xg": 0.02,
@@ -2101,14 +2151,17 @@
    "team": "B04",
    "name": "Christian Kofane",
    "keeper": false,
+   "minutes": 2,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 1,
+   "touches": 3,
    "touches_box": 0,
+   "dribbles": 0,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0
+   "recoveries": 0,
+   "duels_lost": 1
   },
   {
    "id": 1793199,
