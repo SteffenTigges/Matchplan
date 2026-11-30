@@ -50,9 +50,9 @@
    1
   ],
   "probs": [
-   0.3773,
-   0.2558,
-   0.3669
+   0.3809,
+   0.2549,
+   0.3643
   ]
  },
  "strengths": [
@@ -64,17 +64,17 @@
    "rank": 1
   },
   {
-   "key": "against_minus_xga",
-   "label": "Gegentore minus zugelassene xG",
-   "value": -7.23,
-   "fmt": "signed1",
-   "rank": 1
-  },
-  {
    "key": "inside_box_share",
    "label": "Anteil Schüsse aus dem Strafraum",
    "value": 0.7344,
    "fmt": "pct",
+   "rank": 2
+  },
+  {
+   "key": "against_minus_xga",
+   "label": "Gegentore minus zugelassene xG",
+   "value": -7.23,
+   "fmt": "signed1",
    "rank": 2
   },
   {
@@ -146,17 +146,6 @@
    ]
   },
   {
-   "key": "side",
-   "text": "Gegner kommen am häufigsten über links durch: dort angreifen (ihre rechte Abwehrseite).",
-   "evidence": [
-    {
-     "label": "Angriffe der Gegner über links",
-     "value": 0.408,
-     "fmt": "pct"
-    }
-   ]
-  },
-  {
    "key": "aerial",
    "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
    "evidence": [
@@ -165,7 +154,18 @@
      "label": "Luftzweikämpfe gewonnen",
      "value": 0.484,
      "fmt": "pct",
-     "rank": 13
+     "rank": 14
+    }
+   ]
+  },
+  {
+   "key": "side",
+   "text": "Gegner kommen am häufigsten über links durch: dort angreifen (ihre rechte Abwehrseite).",
+   "evidence": [
+    {
+     "label": "Angriffe der Gegner über links",
+     "value": 0.408,
+     "fmt": "pct"
     }
    ]
   }
@@ -201,13 +201,15 @@
    ]
   },
   {
-   "key": "side",
-   "text": "Gegner kommen am häufigsten über links durch: dort angreifen (ihre rechte Abwehrseite).",
+   "key": "aerial",
+   "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
    "evidence": [
     {
-     "label": "Angriffe der Gegner über links",
-     "value": 0.408,
-     "fmt": "pct"
+     "key": "aerial_rate",
+     "label": "Luftzweikämpfe gewonnen",
+     "value": 0.484,
+     "fmt": "pct",
+     "rank": 14
     }
    ]
   }

@@ -28,7 +28,7 @@
      {
       "key": "field_tilt",
       "label": "Field Tilt",
-      "value": 0.6522,
+      "value": 0.6517,
       "fmt": "pct",
       "rank": 2
      }
@@ -46,9 +46,9 @@
    1
   ],
   "probs": [
-   0.6676,
-   0.1769,
-   0.1555
+   0.671,
+   0.1753,
+   0.1537
   ]
  },
  "strengths": [
@@ -67,17 +67,17 @@
    "rank": 2
   },
   {
-   "key": "field_tilt",
-   "label": "Field Tilt",
-   "value": 0.6522,
-   "fmt": "pct",
+   "key": "box_touches_pg",
+   "label": "Ballaktionen im gegn. Strafraum pro Spiel",
+   "value": 35.5455,
+   "fmt": "dec1",
    "rank": 2
   },
   {
-   "key": "shots_pg",
-   "label": "Schüsse pro Spiel",
-   "value": 19.0909,
-   "fmt": "dec1",
+   "key": "field_tilt",
+   "label": "Field Tilt",
+   "value": 0.6517,
+   "fmt": "pct",
    "rank": 2
   }
  ],
@@ -92,7 +92,7 @@
   {
    "key": "interceptions_pg",
    "label": "Abgefangene Bälle pro Spiel",
-   "value": 8.2727,
+   "value": 8.3636,
    "fmt": "dec1",
    "rank": 17
   }
@@ -105,9 +105,9 @@
     {
      "key": "aerial_rate",
      "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4831,
+     "value": 0.4852,
      "fmt": "pct",
-     "rank": 14
+     "rank": 13
     }
    ]
   },
@@ -133,9 +133,9 @@
     {
      "key": "aerial_rate",
      "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4831,
+     "value": 0.4852,
      "fmt": "pct",
-     "rank": 14
+     "rank": 13
     }
    ]
   },
@@ -178,35 +178,35 @@
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8704,
+    "value": 0.8701,
     "fmt": "pct",
     "rank": 2
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.4151,
+    "value": 0.4154,
     "fmt": "pct",
     "rank": 7
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.5199,
+    "value": 0.5185,
     "fmt": "pct",
     "rank": 4
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2605,
+    "value": 0.2623,
     "fmt": "pct",
     "rank": 7
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.6522,
+    "value": 0.6517,
     "fmt": "pct",
     "rank": 2
    }
@@ -221,19 +221,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 20,
-    "xg": 17.76,
+    "xg": 17.86,
     "shots": 137,
     "share": 0.769
    },
    "Konter": {
     "goals": 1,
-    "xg": 1.79,
+    "xg": 1.82,
     "shots": 16,
     "share": 0.038
    },
    "Standard": {
     "goals": 5,
-    "xg": 5.56,
+    "xg": 5.6,
     "shots": 57,
     "share": 0.192
    },
@@ -253,7 +253,7 @@
    7
   ],
   "goals": 26,
-  "inside_box": 0.71,
+  "inside_box": 0.714,
   "metrics": [
    {
     "key": "goals_pg",
@@ -265,7 +265,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 2.2655,
+    "value": 2.2836,
     "fmt": "dec2",
     "rank": 3
    },
@@ -279,14 +279,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1187,
+    "value": 0.1196,
     "fmt": "dec2",
     "rank": 6
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 1.08,
+    "value": 0.88,
     "fmt": "signed1",
     "rank": 7
    }
@@ -296,7 +296,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 10,
-    "xg": 9.12,
+    "xg": 9.14,
     "shots": 90,
     "share": 0.556
    },
@@ -308,7 +308,7 @@
    },
    "Standard": {
     "goals": 4,
-    "xg": 5.36,
+    "xg": 5.35,
     "shots": 34,
     "share": 0.222
    },
@@ -344,7 +344,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.5682,
+    "value": 1.5709,
     "fmt": "dec2",
     "rank": 5
    },
@@ -376,7 +376,7 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.5082,
+    "value": 0.5127,
     "fmt": "dec2",
     "rank": 6
    },
@@ -423,7 +423,7 @@
    "goals": 3,
    "assists": 3,
    "rating": 7.61,
-   "xg90": 0.27,
+   "xg90": 0.28,
    "xa90": 0.36,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -467,7 +467,7 @@
    "minutes": 983,
    "goals": 1,
    "assists": 4,
-   "rating": 7.45,
+   "rating": 7.46,
    "xg90": 0.06,
    "xa90": 0.31,
    "why": [
@@ -492,7 +492,7 @@
   "Abwehr": {
    "id": 942379,
    "name": "Miguel Gutiérrez",
-   "rating": 7.45,
+   "rating": 7.46,
    "minutes": 983
   }
  },
