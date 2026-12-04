@@ -9,7 +9,7 @@
  "foot": "rechts",
  "country": "Portugal",
  "shirt": 1,
- "market_value": 996725,
+ "market_value": 1009530,
  "contract_end": "2028-06-30",
  "positions": [
   {
@@ -24,8 +24,8 @@
    "key": "saves",
    "title": "Paraden",
    "value": 41,
-   "per90": 4.1000000000000005,
-   "pct": 66.66666666666666,
+   "per90": 3.7272727272727275,
+   "pct": 50,
    "fmt": "number"
   },
   {
@@ -42,8 +42,8 @@
    "key": "goals_conceded",
    "title": "Gegentore",
    "value": 24,
-   "per90": 2.4000000000000004,
-   "pct": 12.5,
+   "per90": 2.1818181818181817,
+   "pct": 16.666666666666664,
    "fmt": "number"
   },
   {
@@ -51,17 +51,17 @@
    "key": "goals_prevented",
    "title": "Verhinderte Tore",
    "value": -2.1,
-   "per90": -0.21019000000000007,
-   "pct": 16.666666666666664,
+   "per90": -0.19108181818181824,
+   "pct": 20.833333333333336,
    "fmt": "fraction"
   },
   {
    "group": "Torwartspiel",
    "key": "clean_sheet_team_title",
    "title": "Spiele ohne Gegentor",
-   "value": 1,
-   "per90": 0.1,
-   "pct": 16.666666666666664,
+   "value": 2,
+   "per90": 0.18181818181818182,
+   "pct": 29.166666666666668,
    "fmt": "number"
   },
   {
@@ -69,7 +69,7 @@
    "key": "error_led_to_goal",
    "title": "Error led to goal",
    "value": 1,
-   "per90": 0.1,
+   "per90": 0.09090909090909091,
    "pct": 29.166666666666668,
    "fmt": "number"
   },
@@ -78,7 +78,7 @@
    "key": "keeper_sweeper",
    "title": "Acted as sweeper",
    "value": 5,
-   "per90": 0.5,
+   "per90": 0.4545454545454546,
    "pct": 33.33333333333333,
    "fmt": "number"
   },
@@ -87,7 +87,7 @@
    "key": "keeper_high_claim",
    "title": "High claims",
    "value": 2,
-   "per90": 0.2,
+   "per90": 0.18181818181818182,
    "pct": 4.166666666666666,
    "fmt": "number"
   },
@@ -95,17 +95,17 @@
    "group": "Distribution",
    "key": "successful_passes",
    "title": "Angekommene Pässe",
-   "value": 310,
-   "per90": 31,
-   "pct": 79.16666666666666,
+   "value": 323,
+   "per90": 29.363636363636363,
+   "pct": 70.83333333333334,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "successful_passes_accuracy",
    "title": "Passquote",
-   "value": 69.4,
-   "per90": 69.35123042505593,
+   "value": 69.6,
+   "per90": 69.61206896551724,
    "pct": 58.333333333333336,
    "fmt": "percent"
   },
@@ -114,7 +114,7 @@
    "key": "long_balls_accurate",
    "title": "Lange Bälle angekommen",
    "value": 104,
-   "per90": 10.4,
+   "per90": 9.454545454545455,
    "pct": 91.66666666666666,
    "fmt": "number"
   },
@@ -122,9 +122,9 @@
    "group": "Distribution",
    "key": "long_ball_succeeeded_accuracy",
    "title": "Quote lange Bälle",
-   "value": 43.9,
-   "per90": 43.881856540084385,
-   "pct": 75,
+   "value": 43.2,
+   "per90": 43.15352697095436,
+   "pct": 70.83333333333334,
    "fmt": "percent"
   },
   {
@@ -132,7 +132,7 @@
    "key": "chances_created",
    "title": "Torchancen vorbereitet",
    "value": 1,
-   "per90": 0.1,
+   "per90": 0.09090909090909091,
    "pct": 58.333333333333336,
    "fmt": "number"
   },
@@ -141,7 +141,7 @@
    "key": "expected_assists",
    "title": "xA",
    "value": 0.04,
-   "per90": 0.004342135,
+   "per90": 0.003947957272727272,
    "pct": 62.5,
    "fmt": "fraction"
   },
@@ -170,50 +170,50 @@
    {
     "key": "keeper_sweeper_actions",
     "title": "Sweeper actions",
-    "value": 0.59
+    "value": 0.53
    },
    {
     "key": "goals_conceded",
     "title": "Goals conceded",
-    "value": 0.06
+    "value": 0.07
    },
    {
     "key": "save_percentage",
     "title": "Save percentage",
-    "value": 0.16
+    "value": 0.19
    },
    {
     "key": "keeper_high_claim",
     "title": "High claims",
-    "value": 0.02
+    "value": 0.01
    },
    {
     "key": "clean_sheet",
     "title": "Clean sheets",
-    "value": 0.07
+    "value": 0.16
    },
    {
     "key": "long_ball_succeeeded_accuracy",
     "title": "Long ball percentage",
-    "value": 0.7
+    "value": 0.67
    }
   ]
  },
  "seasons": [
   {
    "season": "2026/2027",
-   "apps": 10,
+   "apps": 11,
    "goals": 0,
    "assists": 0,
-   "rating": 6.67,
+   "rating": 6.66,
    "competitions": [
     {
      "league": "Bundesliga",
      "league_id": 54,
-     "apps": 10,
+     "apps": 11,
      "goals": 0,
      "assists": 0,
-     "rating": 6.67
+     "rating": 6.66
     }
    ]
   },
@@ -567,7 +567,7 @@
     "team": "Hamburger SV",
     "start": "2019-07-01",
     "end": null,
-    "apps": 200,
+    "apps": 201,
     "goals": 0,
     "kind": null
    },
@@ -642,5 +642,5 @@
   }
  ],
  "v": 2,
- "fetched_at": "2026-11-26T15:25:22+00:00"
+ "fetched_at": "2026-12-04T06:02:43+00:00"
 }
