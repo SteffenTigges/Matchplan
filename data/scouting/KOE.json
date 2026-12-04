@@ -60,9 +60,9 @@
    1
   ],
   "probs": [
-   0.5646,
-   0.2061,
-   0.2292
+   0.5642,
+   0.2078,
+   0.228
   ]
  },
  "strengths": [
@@ -71,7 +71,7 @@
    "label": "Fouls pro Spiel",
    "value": 9.5455,
    "fmt": "dec1",
-   "rank": 1
+   "rank": 2
   },
   {
    "key": "tackles_pg",
@@ -134,14 +134,14 @@
   },
   {
    "key": "strength",
-   "text": "Stark: Fouls pro Spiel (Platz 1)",
+   "text": "Stark: Fouls pro Spiel (Platz 2)",
    "evidence": [
     {
      "key": "fouls_pg",
      "label": "Fouls pro Spiel",
      "value": 9.5455,
      "fmt": "dec1",
-     "rank": 1
+     "rank": 2
     }
    ]
   },
@@ -281,7 +281,7 @@
     "label": "Tore minus xG",
     "value": -2.82,
     "fmt": "signed1",
-    "rank": 14
+    "rank": 13
    }
   ]
  },
@@ -434,8 +434,8 @@
    "xg90": 0.37,
    "xa90": 0.16,
    "why": [
-    "Ballverluste im Zweikampf (100. Perzentil)",
-    "Gelbe Karten (100. Perzentil)"
+    "Schüsse aufs Tor (100. Perzentil)",
+    "Flankenquote (100. Perzentil)"
    ]
   },
   {
