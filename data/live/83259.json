@@ -4,19 +4,44 @@
  "home": "SGE",
  "away": "SVW",
  "kickoff": "2026-12-05T17:30:00Z",
- "updated_at": "2026-12-05T19:02:00+00:00",
+ "updated_at": "2026-12-05T19:03:03+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "61'",
+  "minute": "71'",
   "reason": null,
   "score": [
-   1,
+   2,
    1
   ]
  },
  "events": [
+  {
+   "min": 64,
+   "plus": null,
+   "home": true,
+   "type": "goal",
+   "player": "Farès Chaïbi",
+   "player_id": 1345875,
+   "assist": "Younes Ebnoutalib",
+   "score": [
+    2,
+    1
+   ],
+   "own_goal": false,
+   "penalty": false
+  },
+  {
+   "min": 62,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Senne Lynen",
+   "in_id": 919742,
+   "out": "Chuki",
+   "out_id": 1315344
+  },
   {
    "min": 46,
    "plus": null,
@@ -102,41 +127,41 @@
  ],
  "stats": {
   "BallPossesion": [
-   67,
-   33
+   65,
+   35
   ],
   "expected_goals": [
-   0.83,
+   1.22,
    0.7
   ],
   "total_shots": [
-   16,
+   20,
    8
   ],
   "ShotsOnTarget": [
-   2,
+   4,
    3
   ],
   "touches_opp_box": [
-   33,
+   37,
    7
   ],
   "big_chance": [
-   0,
+   1,
    1
   ],
   "big_chance_missed_title": [
-   0,
+   1,
    0
   ],
   "accurate_passes": [
    {
-    "n": 339,
+    "n": 377,
     "pct": 83
    },
    {
-    "n": 139,
-    "pct": 69
+    "n": 172,
+    "pct": 70
    }
   ],
   "yellow_cards": [
@@ -144,55 +169,55 @@
    1
   ],
   "corners": [
-   9,
+   11,
    1
   ],
   "blocked_shots": [
-   9,
+   10,
    0
   ],
   "shots_inside_box": [
-   10,
+   13,
    4
   ],
   "expected_goals_open_play": [
-   0.4,
+   0.63,
    0.42
   ],
   "expected_goals_set_play": [
-   0.43,
+   0.59,
    0.28
   ],
   "expected_goals_on_target": [
-   0.1,
+   0.58,
    0.77
   ],
   "passes": [
-   410,
-   202
+   456,
+   246
   ],
   "own_half_passes": [
-   101,
-   89
+   113,
+   113
   ],
   "opposition_half_passes": [
-   238,
-   50
+   264,
+   59
   ],
   "long_balls_accurate": [
    {
-    "n": 13,
+    "n": 14,
     "pct": 42
    },
    {
-    "n": 16,
-    "pct": 48
+    "n": 20,
+    "pct": 50
    }
   ],
   "accurate_crosses": [
    {
-    "n": 8,
-    "pct": 33
+    "n": 9,
+    "pct": 35
    },
    {
     "n": 2,
@@ -204,57 +229,57 @@
    1
   ],
   "tackles": [
-   11,
-   19
+   14,
+   20
   ],
   "interceptions": [
    7,
-   8
+   10
   ],
   "shot_blocks": [
    0,
-   8
+   9
   ],
   "clearances": [
-   8,
-   31
+   10,
+   34
   ],
   "keeper_saves": [
    2,
-   2
+   3
   ],
   "duel_won": [
-   27,
-   39
+   34,
+   44
   ],
   "ground_duels_won": [
    {
-    "n": 17,
-    "pct": 40
+    "n": 22,
+    "pct": 44
    },
    {
-    "n": 26,
-    "pct": 60
+    "n": 28,
+    "pct": 57
    }
   ],
   "aerials_won": [
    {
-    "n": 10,
+    "n": 12,
     "pct": 43
    },
    {
-    "n": 13,
+    "n": 16,
     "pct": 57
    }
   ],
   "dribbles_succeeded": [
    {
-    "n": 2,
-    "pct": 17
+    "n": 4,
+    "pct": 27
    },
    {
-    "n": 1,
-    "pct": 13
+    "n": 2,
+    "pct": 22
    }
   ],
   "red_cards": [
@@ -513,47 +538,47 @@
   ],
   [
    60,
-   null
+   41
   ],
   [
    61,
-   null
+   35
   ],
   [
    62,
-   null
+   33
   ],
   [
    63,
-   null
+   35
   ],
   [
    64,
-   null
+   30
   ],
   [
    65,
-   null
+   14
   ],
   [
    66,
-   null
+   22
   ],
   [
    67,
-   null
+   0
   ],
   [
    68,
-   null
+   -5
   ],
   [
    69,
-   null
+   60
   ],
   [
    70,
-   null
+   65
   ],
   [
    71,
@@ -688,7 +713,7 @@
    "y": 38.452380954,
    "xg": 0.0812097042798996,
    "xgot": 0.2564375698566437,
-   "situation": "RegularPlay",
+   "situation": "FastBreak",
    "type": "Header",
    "result": "saved",
    "own_goal": false
@@ -965,31 +990,96 @@
    "type": "RightFoot",
    "result": "blocked",
    "own_goal": false
+  },
+  {
+   "team": "SGE",
+   "player": "Jeremiaha Maluze",
+   "min": 63,
+   "x": 94.8684210512,
+   "y": 37.684,
+   "xg": 0.02007490210235119,
+   "xgot": 0,
+   "situation": "FromCorner",
+   "type": "Header",
+   "result": "miss",
+   "own_goal": false
+  },
+  {
+   "team": "SGE",
+   "player": "Farès Chaïbi",
+   "min": 64,
+   "x": 86.13823529359999,
+   "y": 22.878216564699997,
+   "xg": 0.07022330909967422,
+   "xgot": 0.3280203342437744,
+   "situation": "FastBreak",
+   "type": "RightFoot",
+   "result": "goal",
+   "own_goal": false
+  },
+  {
+   "team": "SGE",
+   "player": "Younes Ebnoutalib",
+   "min": 69,
+   "x": 94.9649122793,
+   "y": 27.110238095,
+   "xg": 0.16118352115154266,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "blocked",
+   "own_goal": false
+  },
+  {
+   "team": "SGE",
+   "player": "Ansgar Knauff",
+   "min": 69,
+   "x": 99.01754385950001,
+   "y": 23.2985987305,
+   "xg": 0.14296124875545502,
+   "xgot": 0.14389309287071228,
+   "situation": "FromCorner",
+   "type": "RightFoot",
+   "result": "saved",
+   "own_goal": false
+  },
+  {
+   "team": "SVW",
+   "player": "Ludovit Reis",
+   "min": 70,
+   "x": 85.4941176464,
+   "y": 34.1525,
+   "xg": 0.0411,
+   "xgot": null,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "post",
+   "own_goal": false
   }
  ],
  "zones": {
   "home": {
-   "left": 27,
-   "center": 26,
-   "right": 47
+   "left": 25,
+   "center": 25,
+   "right": 50
   },
   "away": {
-   "left": 34,
-   "center": 37,
-   "right": 29
+   "left": 39,
+   "center": 34,
+   "right": 27
   }
  },
  "lineups": {
   "home": {
    "team": "SGE",
    "formation": "4-4-2",
-   "rating": 6.5,
+   "rating": 7.1,
    "players": [
     {
      "id": 1281100,
      "name": "Noah Atubolu",
      "pos_id": 11,
-     "rating": 6.2,
+     "rating": 6.5,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -998,7 +1088,7 @@
      "id": 1175708,
      "name": "Ansgar Knauff",
      "pos_id": 32,
-     "rating": 7.3,
+     "rating": 8,
      "captain": false,
      "x": 0.125,
      "y": 0.357
@@ -1007,7 +1097,7 @@
      "id": 628201,
      "name": "Robin Koch",
      "pos_id": 34,
-     "rating": 6.8,
+     "rating": 6.9,
      "captain": true,
      "x": 0.375,
      "y": 0.357
@@ -1016,7 +1106,7 @@
      "id": 1073941,
      "name": "Lilian Brassier",
      "pos_id": 36,
-     "rating": 7,
+     "rating": 7.4,
      "captain": false,
      "x": 0.625,
      "y": 0.357
@@ -1025,7 +1115,7 @@
      "id": 1421821,
      "name": "Elias Baum",
      "pos_id": 38,
-     "rating": 6.3,
+     "rating": 6.6,
      "captain": false,
      "x": 0.875,
      "y": 0.357
@@ -1034,7 +1124,7 @@
      "id": 1345875,
      "name": "Farès Chaïbi",
      "pos_id": 72,
-     "rating": 7.4,
+     "rating": 8.7,
      "captain": false,
      "x": 0.125,
      "y": 0.613
@@ -1043,7 +1133,7 @@
      "id": 177714,
      "name": "Mario Götze",
      "pos_id": 74,
-     "rating": 6,
+     "rating": 6.7,
      "captain": false,
      "x": 0.375,
      "y": 0.613
@@ -1052,7 +1142,7 @@
      "id": 1126768,
      "name": "Raphael Onyedika",
      "pos_id": 76,
-     "rating": 7,
+     "rating": 7.6,
      "captain": false,
      "x": 0.625,
      "y": 0.613
@@ -1061,7 +1151,7 @@
      "id": 1367924,
      "name": "Can Uzun",
      "pos_id": 78,
-     "rating": 5.5,
+     "rating": 6,
      "captain": false,
      "x": 0.875,
      "y": 0.613
@@ -1070,7 +1160,7 @@
      "id": 1447050,
      "name": "Younes Ebnoutalib",
      "pos_id": 104,
-     "rating": 6.3,
+     "rating": 8,
      "captain": false,
      "x": 0.3,
      "y": 0.87
@@ -1079,7 +1169,7 @@
      "id": 947901,
      "name": "Jonathan Burkardt",
      "pos_id": 106,
-     "rating": 5.9,
+     "rating": 6.1,
      "captain": false,
      "x": 0.7,
      "y": 0.87
@@ -1089,13 +1179,13 @@
   "away": {
    "team": "SVW",
    "formation": "4-2-3-1",
-   "rating": 6.7,
+   "rating": 6.4,
    "players": [
     {
      "id": 982692,
      "name": "Karl Hein",
      "pos_id": 11,
-     "rating": 6.4,
+     "rating": 6.2,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -1104,7 +1194,7 @@
      "id": 1714103,
      "name": "Mick Schmetgens",
      "pos_id": 32,
-     "rating": 7.8,
+     "rating": 7.4,
      "captain": false,
      "x": 0.125,
      "y": 0.292
@@ -1113,7 +1203,7 @@
      "id": 765998,
      "name": "Amos Pieper",
      "pos_id": 34,
-     "rating": 6.8,
+     "rating": 6.3,
      "captain": false,
      "x": 0.375,
      "y": 0.292
@@ -1122,7 +1212,7 @@
      "id": 767789,
      "name": "Marco Friedl",
      "pos_id": 36,
-     "rating": 5.5,
+     "rating": 5.1,
      "captain": true,
      "x": 0.625,
      "y": 0.292
@@ -1131,7 +1221,7 @@
      "id": 969856,
      "name": "Olivier Deman",
      "pos_id": 38,
-     "rating": 6.5,
+     "rating": 6.1,
      "captain": false,
      "x": 0.875,
      "y": 0.292
@@ -1140,7 +1230,7 @@
      "id": 869326,
      "name": "Ludovit Reis",
      "pos_id": 64,
-     "rating": 6.9,
+     "rating": 6.7,
      "captain": false,
      "x": 0.3,
      "y": 0.485
@@ -1149,7 +1239,7 @@
      "id": 1111980,
      "name": "Youri Regeer",
      "pos_id": 66,
-     "rating": 6.3,
+     "rating": 6.1,
      "captain": false,
      "x": 0.7,
      "y": 0.485
@@ -1158,7 +1248,7 @@
      "id": 1146376,
      "name": "Eren Dinkçi",
      "pos_id": 83,
-     "rating": 6.7,
+     "rating": 6.9,
      "captain": false,
      "x": 0.162,
      "y": 0.678
@@ -1167,7 +1257,7 @@
      "id": 1315344,
      "name": "Chuki",
      "pos_id": 85,
-     "rating": 7.3,
+     "rating": 7.2,
      "captain": false,
      "x": 0.5,
      "y": 0.678
@@ -1176,7 +1266,7 @@
      "id": 298823,
      "name": "Mitchell Weiser",
      "pos_id": 87,
-     "rating": 6.5,
+     "rating": 6.3,
      "captain": false,
      "x": 0.837,
      "y": 0.678
@@ -1185,7 +1275,7 @@
      "id": 276791,
      "name": "Niclas Füllkrug",
      "pos_id": 115,
-     "rating": 7.1,
+     "rating": 6.9,
      "captain": false,
      "x": 0.5,
      "y": 0.87
@@ -1205,18 +1295,18 @@
    "team": "SGE",
    "name": "Mario Götze",
    "keeper": false,
-   "rating": 5.98,
+   "rating": 6.68,
    "goals": 0,
    "assists": 0,
-   "xa": 0.06,
-   "key_passes": 1,
-   "touches": 54,
+   "xa": 0.07,
+   "key_passes": 2,
+   "touches": 60,
    "touches_box": 1,
    "dribbles": 0,
    "final_third_passes": 10,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 4,
+   "recoveries": 5,
    "duels_lost": 6
   },
   {
@@ -1224,29 +1314,29 @@
    "team": "SVW",
    "name": "Niclas Füllkrug",
    "keeper": false,
-   "rating": 7.06,
+   "rating": 6.91,
    "goals": 0,
    "assists": 0,
    "xg": 0.1,
    "xa": 0.02,
    "shots": 1,
    "key_passes": 1,
-   "touches": 32,
+   "touches": 43,
    "touches_box": 1,
    "dribbles": 1,
    "final_third_passes": 1,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 3,
-   "duels_won": 5,
-   "duels_lost": 2
+   "duels_won": 6,
+   "duels_lost": 3
   },
   {
    "id": 298823,
    "team": "SVW",
    "name": "Mitchell Weiser",
    "keeper": false,
-   "rating": 6.45,
+   "rating": 6.32,
    "goals": 0,
    "assists": 0,
    "xg": 0.08,
@@ -1274,7 +1364,7 @@
    "team": "SGE",
    "name": "Robin Koch",
    "keeper": false,
-   "rating": 6.78,
+   "rating": 6.88,
    "goals": 0,
    "assists": 0,
    "xg": 0.11,
@@ -1300,11 +1390,11 @@
    "team": "SVW",
    "name": "Amos Pieper",
    "keeper": false,
-   "rating": 6.78,
+   "rating": 6.33,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 28,
+   "touches": 31,
    "touches_box": 0,
    "tackles": 2,
    "interceptions": 1,
@@ -1316,30 +1406,32 @@
    "team": "SVW",
    "name": "Marco Friedl",
    "keeper": false,
-   "rating": 5.51,
+   "rating": 5.05,
    "goals": 0,
    "assists": 0,
    "key_passes": 1,
-   "touches": 25,
+   "touches": 30,
    "touches_box": 0,
    "dribbles": 0,
    "final_third_passes": 2,
    "tackles": 0,
-   "interceptions": 2,
+   "interceptions": 3,
    "recoveries": 2,
-   "duels_lost": 1
+   "duels_won": 1,
+   "duels_lost": 3
   },
   {
    "id": 869326,
    "team": "SVW",
    "name": "Ludovit Reis",
    "keeper": false,
-   "rating": 6.89,
+   "rating": 6.69,
    "goals": 0,
    "assists": 0,
+   "xg": 0.04,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 34,
+   "touches": 36,
    "touches_box": 0,
    "final_third_passes": 1,
    "tackles": 8,
@@ -1352,56 +1444,65 @@
    "id": 919742,
    "team": "SVW",
    "name": "Senne Lynen",
-   "keeper": false
+   "keeper": false,
+   "rating": 6,
+   "goals": 0,
+   "assists": 0,
+   "key_passes": 0,
+   "touches": 3,
+   "touches_box": 0,
+   "tackles": 0,
+   "interceptions": 0,
+   "recoveries": 0
   },
   {
    "id": 947901,
    "team": "SGE",
    "name": "Jonathan Burkardt",
    "keeper": false,
-   "rating": 5.87,
+   "rating": 6.14,
    "goals": 0,
    "assists": 0,
    "xa": 0.03,
    "key_passes": 0,
-   "touches": 27,
+   "touches": 28,
    "touches_box": 4,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 1,
    "duels_won": 1,
-   "duels_lost": 6
+   "duels_lost": 7
   },
   {
    "id": 969856,
    "team": "SVW",
    "name": "Olivier Deman",
    "keeper": false,
-   "rating": 6.46,
+   "rating": 6.08,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 43,
+   "touches": 52,
    "touches_box": 0,
-   "dribbles": 0,
-   "final_third_passes": 5,
+   "dribbles": 1,
+   "final_third_passes": 6,
    "tackles": 1,
    "interceptions": 2,
    "recoveries": 2,
-   "duels_won": 2,
-   "duels_lost": 4
+   "duels_won": 4,
+   "duels_lost": 5
   },
   {
    "id": 982692,
    "team": "SVW",
    "name": "Karl Hein",
    "keeper": true,
-   "rating": 6.42,
-   "recoveries": 7,
-   "touches": 26,
+   "rating": 6.18,
+   "recoveries": 10,
+   "touches": 35,
    "tackles": 0,
-   "final_third_passes": 3,
+   "final_third_passes": 5,
    "interceptions": 0
   },
   {
@@ -1409,39 +1510,39 @@
    "team": "SVW",
    "name": "Marco Grüll",
    "keeper": false,
-   "rating": 6.33,
+   "rating": 6.34,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 10,
+   "touches": 17,
    "touches_box": 0,
    "dribbles": 0,
    "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 1,
+   "recoveries": 4,
    "duels_won": 2,
-   "duels_lost": 1
+   "duels_lost": 2
   },
   {
    "id": 1073941,
    "team": "SGE",
    "name": "Lilian Brassier",
    "keeper": false,
-   "rating": 7.04,
+   "rating": 7.38,
    "goals": 0,
    "assists": 0,
    "xg": 0.22,
    "xa": 0.08,
    "shots": 3,
    "key_passes": 0,
-   "touches": 69,
+   "touches": 72,
    "touches_box": 8,
    "dribbles": 1,
    "final_third_passes": 17,
    "tackles": 1,
    "interceptions": 0,
-   "recoveries": 3,
+   "recoveries": 4,
    "duels_won": 5,
    "duels_lost": 1
   },
@@ -1450,14 +1551,14 @@
    "team": "SVW",
    "name": "Youri Regeer",
    "keeper": false,
-   "rating": 6.27,
+   "rating": 6.09,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
    "key_passes": 1,
-   "touches": 32,
+   "touches": 40,
    "touches_box": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 2,
    "interceptions": 0,
    "recoveries": 3,
@@ -1469,17 +1570,17 @@
    "team": "SGE",
    "name": "Raphael Onyedika",
    "keeper": false,
-   "rating": 6.99,
+   "rating": 7.58,
    "goals": 0,
    "assists": 0,
    "xg": 0.26,
-   "xa": 0.04,
+   "xa": 0.08,
    "shots": 5,
-   "key_passes": 0,
-   "touches": 49,
+   "key_passes": 1,
+   "touches": 54,
    "touches_box": 2,
    "dribbles": 1,
-   "final_third_passes": 5,
+   "final_third_passes": 6,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 3,
@@ -1491,41 +1592,41 @@
    "team": "SVW",
    "name": "Eren Dinkçi",
    "keeper": false,
-   "rating": 6.68,
+   "rating": 6.86,
    "goals": 0,
    "assists": 0,
    "xg": 0.18,
    "xa": 0.02,
    "shots": 2,
    "key_passes": 0,
-   "touches": 23,
+   "touches": 28,
    "touches_box": 1,
    "final_third_passes": 1,
-   "tackles": 3,
-   "interceptions": 1,
-   "recoveries": 2,
-   "duels_won": 4
+   "tackles": 4,
+   "interceptions": 2,
+   "recoveries": 3,
+   "duels_won": 5
   },
   {
    "id": 1175708,
    "team": "SGE",
    "name": "Ansgar Knauff",
    "keeper": false,
-   "rating": 7.33,
+   "rating": 7.97,
    "goals": 0,
    "assists": 0,
-   "xg": 0.03,
-   "xa": 0.05,
-   "shots": 1,
+   "xg": 0.18,
+   "xa": 0.06,
+   "shots": 2,
    "key_passes": 0,
-   "touches": 71,
-   "touches_box": 4,
+   "touches": 84,
+   "touches_box": 5,
    "final_third_passes": 3,
-   "tackles": 5,
+   "tackles": 7,
    "interceptions": 4,
-   "recoveries": 1,
-   "duels_won": 7,
-   "duels_lost": 1
+   "recoveries": 2,
+   "duels_won": 10,
+   "duels_lost": 3
   },
   {
    "id": 1176780,
@@ -1544,9 +1645,9 @@
    "team": "SGE",
    "name": "Noah Atubolu",
    "keeper": true,
-   "rating": 6.16,
+   "rating": 6.5,
    "recoveries": 8,
-   "touches": 26,
+   "touches": 27,
    "tackles": 0,
    "final_third_passes": 1,
    "interceptions": 0
@@ -1562,7 +1663,7 @@
    "team": "SVW",
    "name": "Chuki",
    "keeper": false,
-   "rating": 7.29,
+   "rating": 7.2,
    "goals": 0,
    "assists": 1,
    "xg": 0.06,
@@ -1583,19 +1684,19 @@
    "team": "SGE",
    "name": "Farès Chaïbi",
    "keeper": false,
-   "rating": 7.42,
-   "goals": 0,
+   "rating": 8.7,
+   "goals": 1,
    "assists": 0,
-   "xg": 0.04,
-   "xa": 0.3,
-   "shots": 1,
-   "key_passes": 5,
-   "touches": 57,
+   "xg": 0.11,
+   "xa": 0.33,
+   "shots": 2,
+   "key_passes": 6,
+   "touches": 66,
    "touches_box": 3,
    "final_third_passes": 5,
    "tackles": 2,
    "interceptions": 1,
-   "recoveries": 4,
+   "recoveries": 5,
    "duels_won": 4,
    "duels_lost": 3
   },
@@ -1604,20 +1705,20 @@
    "team": "SGE",
    "name": "Can Uzun",
    "keeper": false,
-   "rating": 5.5,
+   "rating": 6.03,
    "goals": 0,
    "assists": 0,
    "xg": 0.14,
-   "xa": 0.09,
+   "xa": 0.11,
    "shots": 3,
    "key_passes": 0,
-   "touches": 56,
+   "touches": 63,
    "touches_box": 4,
    "dribbles": 0,
-   "final_third_passes": 7,
+   "final_third_passes": 8,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 3,
+   "recoveries": 4,
    "duels_lost": 9
   },
   {
@@ -1637,41 +1738,42 @@
    "team": "SGE",
    "name": "Elias Baum",
    "keeper": false,
-   "rating": 6.31,
+   "rating": 6.62,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
    "xa": 0.07,
    "shots": 1,
    "key_passes": 0,
-   "touches": 41,
+   "touches": 47,
    "touches_box": 1,
    "dribbles": 0,
-   "final_third_passes": 2,
-   "tackles": 0,
+   "final_third_passes": 3,
+   "tackles": 1,
    "interceptions": 0,
    "recoveries": 3,
-   "duels_won": 1,
-   "duels_lost": 5
+   "duels_won": 2,
+   "duels_lost": 6
   },
   {
    "id": 1447050,
    "team": "SGE",
    "name": "Younes Ebnoutalib",
    "keeper": false,
-   "rating": 6.34,
+   "rating": 7.95,
    "goals": 0,
-   "assists": 0,
-   "xg": 0.02,
-   "xa": 0.08,
-   "shots": 1,
-   "key_passes": 1,
-   "touches": 16,
-   "touches_box": 4,
-   "dribbles": 0,
+   "assists": 1,
+   "xg": 0.18,
+   "xa": 0.09,
+   "shots": 2,
+   "key_passes": 2,
+   "touches": 26,
+   "touches_box": 6,
+   "dribbles": 2,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 2,
+   "recoveries": 5,
+   "duels_won": 2,
    "duels_lost": 2
   },
   {
@@ -1691,19 +1793,21 @@
    "team": "SGE",
    "name": "Jeremiaha Maluze",
    "keeper": false,
-   "rating": 6.47,
+   "rating": 6.63,
    "goals": 0,
    "assists": 0,
-   "xa": 0.03,
+   "xg": 0.02,
+   "xa": 0.04,
+   "shots": 1,
    "key_passes": 0,
-   "touches": 53,
-   "touches_box": 1,
-   "final_third_passes": 10,
+   "touches": 60,
+   "touches_box": 2,
+   "final_third_passes": 11,
    "tackles": 1,
    "interceptions": 1,
    "recoveries": 2,
-   "duels_won": 4,
-   "duels_lost": 5
+   "duels_won": 5,
+   "duels_lost": 6
   },
   {
    "id": 1680173,
@@ -1722,21 +1826,21 @@
    "team": "SVW",
    "name": "Mick Schmetgens",
    "keeper": false,
-   "rating": 7.83,
+   "rating": 7.4,
    "goals": 1,
    "assists": 0,
    "xg": 0.28,
    "xa": 0.01,
    "shots": 2,
    "key_passes": 0,
-   "touches": 48,
+   "touches": 54,
    "touches_box": 1,
-   "final_third_passes": 3,
+   "final_third_passes": 4,
    "tackles": 2,
    "interceptions": 0,
    "recoveries": 2,
    "duels_won": 5,
-   "duels_lost": 1
+   "duels_lost": 2
   },
   {
    "id": 1810868,
