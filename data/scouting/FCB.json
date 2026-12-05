@@ -28,7 +28,7 @@
      {
       "key": "won_att3_pg",
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-      "value": 6.0,
+      "value": 5.9,
       "fmt": "dec1",
       "rank": 1
      }
@@ -40,7 +40,7 @@
      {
       "key": "field_tilt",
       "label": "Field Tilt",
-      "value": 0.7029,
+      "value": 0.702,
       "fmt": "pct",
       "rank": 1
      }
@@ -52,7 +52,7 @@
      {
       "key": "opp_half_share",
       "label": "Anteil Pässe in der gegn. Hälfte",
-      "value": 0.5696,
+      "value": 0.57,
       "fmt": "pct",
       "rank": 1
      }
@@ -79,14 +79,14 @@
   {
    "key": "xg_pg",
    "label": "xG pro Spiel",
-   "value": 2.9325,
+   "value": 2.9583,
    "fmt": "dec2",
    "rank": 1
   },
   {
    "key": "big_chances_pg",
    "label": "Großchancen pro Spiel",
-   "value": 5.0,
+   "value": 5.0833,
    "fmt": "dec1",
    "rank": 1
   },
@@ -102,7 +102,7 @@
   {
    "key": "interceptions_pg",
    "label": "Abgefangene Bälle pro Spiel",
-   "value": 7.6667,
+   "value": 7.8333,
    "fmt": "dec1",
    "rank": 18
   },
@@ -116,7 +116,7 @@
   {
    "key": "duel_rate",
    "label": "Zweikampfquote",
-   "value": 0.4641,
+   "value": 0.4651,
    "fmt": "pct",
    "rank": 17
   }
@@ -129,7 +129,7 @@
     {
      "key": "won_att3_pg",
      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 6.0,
+     "value": 5.9,
      "fmt": "dec1",
      "rank": 1
     }
@@ -184,7 +184,7 @@
     {
      "key": "won_att3_pg",
      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 6.0,
+     "value": 5.9,
      "fmt": "dec1",
      "rank": 1
     }
@@ -232,21 +232,21 @@
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8966,
+    "value": 0.8967,
     "fmt": "pct",
     "rank": 1
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.5696,
+    "value": 0.57,
     "fmt": "pct",
     "rank": 1
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.5911,
+    "value": 0.5892,
     "fmt": "pct",
     "rank": 1
    },
@@ -260,7 +260,7 @@
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.7029,
+    "value": 0.702,
     "fmt": "pct",
     "rank": 1
    }
@@ -275,7 +275,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 23,
-    "xg": 26.57,
+    "xg": 26.84,
     "shots": 199,
     "share": 0.767
    },
@@ -287,7 +287,7 @@
    },
    "Standard": {
     "goals": 4,
-    "xg": 4.44,
+    "xg": 4.48,
     "shots": 43,
     "share": 0.133
    },
@@ -319,28 +319,28 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 2.9325,
+    "value": 2.9583,
     "fmt": "dec2",
     "rank": 1
    },
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 5.0,
+    "value": 5.0833,
     "fmt": "dec1",
     "rank": 1
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1338,
+    "value": 0.135,
     "fmt": "dec2",
     "rank": 2
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -4.19,
+    "value": -4.5,
     "fmt": "signed1",
     "rank": 15
    }
@@ -350,19 +350,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 7,
-    "xg": 7.85,
+    "xg": 7.7,
     "shots": 68,
     "share": 0.778
    },
    "Konter": {
     "goals": 1,
-    "xg": 2.13,
+    "xg": 2.07,
     "shots": 12,
     "share": 0.111
    },
    "Standard": {
     "goals": 1,
-    "xg": 3.09,
+    "xg": 3.1,
     "shots": 39,
     "share": 0.111
    },
@@ -398,7 +398,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.0742,
+    "value": 1.0575,
     "fmt": "dec2",
     "rank": 1
    },
@@ -412,7 +412,7 @@
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 1.4167,
+    "value": 1.5,
     "fmt": "dec1",
     "rank": 1
    },
@@ -430,7 +430,7 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.37,
+    "value": 0.3725,
     "fmt": "dec2",
     "rank": 11
    },
@@ -476,9 +476,9 @@
    "minutes": 881,
    "goals": 7,
    "assists": 3,
-   "rating": 8.32,
-   "xg90": 0.61,
-   "xa90": 0.55,
+   "rating": 8.31,
+   "xg90": 0.62,
+   "xa90": 0.56,
    "why": [
     "xA (100. Perzentil)",
     "Angekommene Pässe (100. Perzentil)"
@@ -507,11 +507,11 @@
    "goals": 2,
    "assists": 1,
    "rating": 7.21,
-   "xg90": 0.38,
+   "xg90": 0.41,
    "xa90": 0.27,
    "why": [
-    "Quote lange Bälle (100. Perzentil)",
-    "Gelbe Karten (100. Perzentil)"
+    "Gelbe Karten (100. Perzentil)",
+    "Rote Karten (100. Perzentil)"
    ]
   },
   {
@@ -522,7 +522,7 @@
    "goals": 2,
    "assists": 2,
    "rating": 7.15,
-   "xg90": 0.3,
+   "xg90": 0.32,
    "xa90": 0.26,
    "why": [
     "xGOT (100. Perzentil)",
@@ -534,7 +534,7 @@
   "Angriff": {
    "id": 1029063,
    "name": "Michael Olise",
-   "rating": 8.32,
+   "rating": 8.31,
    "minutes": 881
   },
   "Mittelfeld": {

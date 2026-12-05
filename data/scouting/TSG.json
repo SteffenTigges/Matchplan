@@ -42,7 +42,7 @@
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
       "value": 5.9,
       "fmt": "dec1",
-      "rank": 2
+      "rank": 1
      }
     ]
    },
@@ -93,22 +93,22 @@
   ],
   "probs": [
    0.6041,
-   0.2177,
+   0.2178,
    0.1781
   ]
  },
  "strengths": [
   {
-   "key": "press_ratio",
-   "label": "PPDA (Pässe des Gegners pro Ballgewinn)",
-   "value": 5.8179,
-   "fmt": "dec1",
-   "rank": 2
-  },
-  {
    "key": "won_att3_pg",
    "label": "Ballgewinne im Angriffsdrittel pro Spiel",
    "value": 5.9,
+   "fmt": "dec1",
+   "rank": 1
+  },
+  {
+   "key": "press_ratio",
+   "label": "PPDA (Pässe des Gegners pro Ballgewinn)",
+   "value": 5.8179,
    "fmt": "dec1",
    "rank": 2
   },
@@ -167,7 +167,7 @@
      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
      "value": 5.9,
      "fmt": "dec1",
-     "rank": 2
+     "rank": 1
     }
    ]
   },
@@ -198,7 +198,7 @@
      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
      "value": 5.9,
      "fmt": "dec1",
-     "rank": 2
+     "rank": 1
     }
    ]
   },
@@ -220,14 +220,14 @@
   },
   {
    "key": "strength",
-   "text": "Stark: PPDA (Pässe des Gegners pro Ballgewinn) (Platz 2)",
+   "text": "Stark: Ballgewinne im Angriffsdrittel pro Spiel (Platz 1)",
    "evidence": [
     {
-     "key": "press_ratio",
-     "label": "PPDA (Pässe des Gegners pro Ballgewinn)",
-     "value": 5.8179,
+     "key": "won_att3_pg",
+     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+     "value": 5.9,
      "fmt": "dec1",
-     "rank": 2
+     "rank": 1
     }
    ]
   }
