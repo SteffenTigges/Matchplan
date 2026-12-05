@@ -1,7 +1,7 @@
 {
  "team": "KOE",
- "matches": 11,
- "fotmob_matches": 11,
+ "matches": 12,
+ "fotmob_matches": 12,
  "idea": {
   "formations": [
    {
@@ -10,6 +10,10 @@
    },
    {
     "formation": "4-3-3",
+    "games": 2
+   },
+   {
+    "formation": "4-4-2",
     "games": 2
    },
    {
@@ -29,15 +33,23 @@
     "games": 1
    },
    {
-    "formation": "4-4-2",
-    "games": 1
-   },
-   {
     "formation": "5-3-2",
     "games": 1
    }
   ],
   "tags": [
+   {
+    "text": "Hohes Pressing",
+    "evidence": [
+     {
+      "key": "won_att3_pg",
+      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+      "value": 4.3,
+      "fmt": "dec1",
+      "rank": 5
+     }
+    ]
+   },
    {
     "text": "Gefährlich im Konter",
     "evidence": [
@@ -51,32 +63,32 @@
   ]
  },
  "next": {
-  "id": 83260,
-  "home": "FCA",
-  "away": "KOE",
-  "kickoff": "2026-12-05T14:30:00Z",
-  "tip": [
-   2,
-   1
-  ],
-  "probs": [
-   0.5642,
-   0.2079,
-   0.228
-  ]
+  "id": 83270,
+  "home": "KOE",
+  "away": "RBL",
+  "kickoff": "2026-12-12T14:30:00Z",
+  "tip": null,
+  "probs": null
  },
  "strengths": [
   {
-   "key": "fouls_pg",
-   "label": "Fouls pro Spiel",
-   "value": 9.5455,
-   "fmt": "dec1",
-   "rank": 2
+   "key": "inside_box_share",
+   "label": "Anteil Schüsse aus dem Strafraum",
+   "value": 0.7219,
+   "fmt": "pct",
+   "rank": 3
   },
   {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
-   "value": 18.2727,
+   "value": 18.25,
+   "fmt": "dec1",
+   "rank": 3
+  },
+  {
+   "key": "fouls_pg",
+   "label": "Fouls pro Spiel",
+   "value": 9.5,
    "fmt": "dec1",
    "rank": 3
   }
@@ -85,15 +97,22 @@
   {
    "key": "won_mid_pg",
    "label": "Ballgewinne im Mittelfeld pro Spiel",
-   "value": 16.45,
+   "value": 16.92,
    "fmt": "dec1",
    "rank": 17
   },
   {
    "key": "yellow_pg",
    "label": "Gelbe Karten pro Spiel",
-   "value": 2.2727,
+   "value": 2.25,
    "fmt": "dec2",
+   "rank": 16
+  },
+  {
+   "key": "points_minus_xpoints",
+   "label": "Punkte minus xPunkte",
+   "value": -4.8821,
+   "fmt": "signed1",
    "rank": 16
   }
  ],
@@ -134,14 +153,14 @@
   },
   {
    "key": "strength",
-   "text": "Stark: Fouls pro Spiel (Platz 2)",
+   "text": "Stark: Anteil Schüsse aus dem Strafraum (Platz 3)",
    "evidence": [
     {
-     "key": "fouls_pg",
-     "label": "Fouls pro Spiel",
-     "value": 9.5455,
-     "fmt": "dec1",
-     "rank": 2
+     "key": "inside_box_share",
+     "label": "Anteil Schüsse aus dem Strafraum",
+     "value": 0.7219,
+     "fmt": "pct",
+     "rank": 3
     }
    ]
   },
@@ -152,7 +171,7 @@
     {
      "key": "tackles_pg",
      "label": "Tacklings pro Spiel",
-     "value": 18.2727,
+     "value": 18.25,
      "fmt": "dec1",
      "rank": 3
     }
@@ -164,64 +183,64 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.4791,
+    "value": 0.485,
     "fmt": "pct",
-    "rank": 12
+    "rank": 10
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.838,
+    "value": 0.8357,
     "fmt": "pct",
     "rank": 5
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3869,
-    "fmt": "pct",
-    "rank": 9
-   },
-   {
-    "key": "long_ball_accuracy",
-    "label": "Lange Bälle angekommen",
-    "value": 0.4414,
-    "fmt": "pct",
-    "rank": 8
-   },
-   {
-    "key": "cross_accuracy",
-    "label": "Flankenquote",
-    "value": 0.2484,
+    "value": 0.3746,
     "fmt": "pct",
     "rank": 10
    },
    {
+    "key": "long_ball_accuracy",
+    "label": "Lange Bälle angekommen",
+    "value": 0.4362,
+    "fmt": "pct",
+    "rank": 10
+   },
+   {
+    "key": "cross_accuracy",
+    "label": "Flankenquote",
+    "value": 0.2444,
+    "fmt": "pct",
+    "rank": 11
+   },
+   {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.5049,
+    "value": 0.5022,
     "fmt": "pct",
-    "rank": 8
+    "rank": 9
    }
   ],
   "zones": {
-   "left": 43.5,
-   "center": 25.7,
-   "right": 30.8
+   "left": 43.1,
+   "center": 26.2,
+   "right": 30.7
   }
  },
  "scoring": {
   "situations": {
    "Spielaufbau": {
     "goals": 8,
-    "xg": 9.0,
-    "shots": 91,
+    "xg": 9.38,
+    "shots": 95,
     "share": 0.533
    },
    "Konter": {
     "goals": 4,
-    "xg": 4.96,
-    "shots": 21,
+    "xg": 5.61,
+    "shots": 24,
     "share": 0.267
    },
    "Standard": {
@@ -246,42 +265,42 @@
    5
   ],
   "goals": 16,
-  "inside_box": 0.71,
+  "inside_box": 0.722,
   "metrics": [
    {
     "key": "goals_pg",
     "label": "Tore pro Spiel",
-    "value": 1.4545,
+    "value": 1.3333,
     "fmt": "dec2",
-    "rank": 12
+    "rank": 13
    },
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.7109,
+    "value": 1.655,
     "fmt": "dec2",
-    "rank": 10
+    "rank": 11
    },
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 2.8182,
+    "value": 2.6667,
     "fmt": "dec1",
     "rank": 12
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1162,
+    "value": 0.1175,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -2.82,
+    "value": -3.86,
     "fmt": "signed1",
-    "rank": 13
+    "rank": 14
    }
   ]
  },
@@ -289,20 +308,20 @@
   "situations": {
    "Spielaufbau": {
     "goals": 9,
-    "xg": 11.31,
-    "shots": 101,
+    "xg": 11.97,
+    "shots": 113,
     "share": 0.6
    },
    "Konter": {
     "goals": 0,
-    "xg": 1.41,
-    "shots": 9,
+    "xg": 1.5,
+    "shots": 10,
     "share": 0.0
    },
    "Standard": {
     "goals": 6,
-    "xg": 3.88,
-    "shots": 52,
+    "xg": 4.25,
+    "shots": 56,
     "share": 0.4
    },
    "Elfmeter": {
@@ -317,41 +336,41 @@
    1,
    4,
    2,
-   2,
-   4
+   3,
+   5
   ],
-  "goals": 15,
+  "goals": 17,
   "opp_zones": {
-   "left": 36.2,
-   "center": 27.0,
-   "right": 36.8
+   "left": 35.8,
+   "center": 26.8,
+   "right": 37.4
   },
   "metrics": [
    {
     "key": "against_pg",
     "label": "Gegentore pro Spiel",
-    "value": 1.3636,
+    "value": 1.4167,
     "fmt": "dec2",
     "rank": 4
    },
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.5709,
+    "value": 1.5333,
     "fmt": "dec2",
-    "rank": 5
+    "rank": 6
    },
    {
     "key": "shots_against_pg",
     "label": "Zugelassene Schüsse pro Spiel",
-    "value": 14.8182,
+    "value": 15.0,
     "fmt": "dec1",
     "rank": 6
    },
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 2.4545,
+    "value": 2.3333,
     "fmt": "dec1",
     "rank": 5
    },
@@ -360,7 +379,7 @@
     "label": "Spiele ohne Gegentor",
     "value": 2,
     "fmt": "int",
-    "rank": 10
+    "rank": 11
    }
   ]
  },
@@ -369,40 +388,40 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.3864,
+    "value": 0.3542,
     "fmt": "dec2",
-    "rank": 10
+    "rank": 12
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.3664,
+    "value": 0.3667,
     "fmt": "dec2",
     "rank": 5
    },
    {
     "key": "corners_pg",
     "label": "Ecken pro Spiel",
-    "value": 5.0,
+    "value": 4.75,
     "fmt": "dec1",
-    "rank": 11
+    "rank": 12
    }
   ],
   "goals_for": 3,
   "goals_against": 6,
-  "corners_against": 6.0
+  "corners_against": 6.08
  },
  "key_players": [
   {
    "id": 1613676,
    "name": "Saïd El Mala",
    "pos": "ST",
-   "minutes": 756,
+   "minutes": 846,
    "goals": 5,
    "assists": 1,
-   "rating": 7.2,
-   "xg90": 0.6,
-   "xa90": 0.11,
+   "rating": 7.17,
+   "xg90": 0.61,
+   "xa90": 0.1,
    "why": [
     "Ballaktionen im gegn. Strafraum (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
@@ -412,12 +431,12 @@
    "id": 626890,
    "name": "Marius Bülter",
    "pos": "ST",
-   "minutes": 624,
+   "minutes": 691,
    "goals": 3,
    "assists": 0,
-   "rating": 7.15,
-   "xg90": 0.43,
-   "xa90": 0.11,
+   "rating": 7.09,
+   "xg90": 0.4,
+   "xa90": 0.12,
    "why": [
     "Gefoult worden (100. Perzentil)",
     "Klärungen (100. Perzentil)"
@@ -427,11 +446,11 @@
    "id": 1407250,
    "name": "Mikey Moore",
    "pos": "LW",
-   "minutes": 651,
+   "minutes": 718,
    "goals": 1,
    "assists": 1,
-   "rating": 6.79,
-   "xg90": 0.37,
+   "rating": 6.72,
+   "xg90": 0.35,
    "xa90": 0.16,
    "why": [
     "Schüsse aufs Tor (100. Perzentil)",
@@ -442,10 +461,10 @@
    "id": 930035,
    "name": "Linton Maina",
    "pos": "AM",
-   "minutes": 806,
+   "minutes": 829,
    "goals": 1,
    "assists": 2,
-   "rating": 6.97,
+   "rating": 6.89,
    "xg90": 0.13,
    "xa90": 0.14,
    "why": [
@@ -457,12 +476,12 @@
    "id": 622091,
    "name": "Borna Sosa",
    "pos": "LWB",
-   "minutes": 656,
+   "minutes": 746,
    "goals": 0,
    "assists": 2,
-   "rating": 7.6,
-   "xg90": 0.02,
-   "xa90": 0.2,
+   "rating": 7.44,
+   "xg90": 0.01,
+   "xa90": 0.19,
    "why": [
     "Rote Karten (100. Perzentil)",
     "Zweikampfquote (94. Perzentil)"
@@ -473,20 +492,20 @@
   "Angriff": {
    "id": 1613676,
    "name": "Saïd El Mala",
-   "rating": 7.2,
-   "minutes": 756
+   "rating": 7.17,
+   "minutes": 846
   },
   "Abwehr": {
    "id": 622091,
    "name": "Borna Sosa",
-   "rating": 7.6,
-   "minutes": 656
+   "rating": 7.44,
+   "minutes": 746
   },
   "Mittelfeld": {
    "id": 992060,
    "name": "Tom Krauß",
-   "rating": 7.35,
-   "minutes": 895
+   "rating": 7.25,
+   "minutes": 909
   }
  },
  "load": [
@@ -503,21 +522,9 @@
    "full": true
   },
   {
-   "id": 1003254,
-   "name": "Joël Schmied",
-   "minutes": 270,
-   "full": true
-  },
-  {
    "id": 1463271,
    "name": "Jahmai Simpson-Pusey",
    "minutes": 270,
-   "full": true
-  },
-  {
-   "id": 1527363,
-   "name": "Paul Okon-Engstler",
-   "minutes": 257,
    "full": true
   },
   {
@@ -527,10 +534,10 @@
    "full": true
   },
   {
-   "id": 930035,
-   "name": "Linton Maina",
-   "minutes": 242,
-   "full": false
+   "id": 1527363,
+   "name": "Paul Okon-Engstler",
+   "minutes": 250,
+   "full": true
   },
   {
    "id": 936140,
@@ -539,39 +546,51 @@
    "full": false
   },
   {
-   "id": 992060,
-   "name": "Tom Krauß",
-   "minutes": 242,
-   "full": false
-  },
-  {
    "id": 1407250,
    "name": "Mikey Moore",
-   "minutes": 238,
-   "full": false
-  },
-  {
-   "id": 626890,
-   "name": "Marius Bülter",
-   "minutes": 149,
+   "minutes": 221,
    "full": false
   },
   {
    "id": 784175,
    "name": "Luka Lochoshvili",
-   "minutes": 102,
+   "minutes": 192,
+   "full": false
+  },
+  {
+   "id": 930035,
+   "name": "Linton Maina",
+   "minutes": 190,
+   "full": false
+  },
+  {
+   "id": 992060,
+   "name": "Tom Krauß",
+   "minutes": 182,
+   "full": false
+  },
+  {
+   "id": 1003254,
+   "name": "Joël Schmied",
+   "minutes": 180,
+   "full": false
+  },
+  {
+   "id": 626890,
+   "name": "Marius Bülter",
+   "minutes": 141,
    "full": false
   },
   {
    "id": 1000428,
    "name": "Ísak Jóhannesson",
-   "minutes": 54,
+   "minutes": 128,
    "full": false
   },
   {
-   "id": 1665352,
-   "name": "Reigan Heskey",
-   "minutes": 32,
+   "id": 1119643,
+   "name": "Jan Thielmann",
+   "minutes": 106,
    "full": false
   }
  ],
@@ -618,7 +637,7 @@
    "points": 4
   },
   "ht_draw": {
-   "games": 4,
+   "games": 5,
    "points": 5
   },
   "ht_trail": {
@@ -628,9 +647,9 @@
   "points_from_behind": 4,
   "points_dropped": 4,
   "late_for": 5,
-  "late_against": 4,
+  "late_against": 5,
   "goals_for": 16,
-  "goals_against": 15,
+  "goals_against": 17,
   "for_bands": [
    3,
    2,
@@ -644,8 +663,8 @@
    1,
    4,
    2,
-   2,
-   4
+   3,
+   5
   ]
  },
  "season": 2026

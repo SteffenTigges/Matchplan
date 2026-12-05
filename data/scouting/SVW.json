@@ -17,20 +17,7 @@
     "games": 1
    }
   ],
-  "tags": [
-   {
-    "text": "Hohes Pressing",
-    "evidence": [
-     {
-      "key": "won_att3_pg",
-      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-      "value": 4.4,
-      "fmt": "dec1",
-      "rank": 5
-     }
-    ]
-   }
-  ]
+  "tags": []
  },
  "next": {
   "id": 83259,
@@ -84,6 +71,13 @@
    "value": 0.2945,
    "fmt": "dec2",
    "rank": 18
+  },
+  {
+   "key": "xg_per_shot",
+   "label": "xG pro Schuss",
+   "value": 0.1021,
+   "fmt": "dec2",
+   "rank": 16
   }
  ],
  "matchplan": [],
@@ -149,7 +143,7 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.3686,
     "fmt": "pct",
-    "rank": 11
+    "rank": 12
    },
    {
     "key": "long_ball_accuracy",
@@ -229,7 +223,7 @@
     "label": "xG pro Spiel",
     "value": 1.6609,
     "fmt": "dec2",
-    "rank": 12
+    "rank": 10
    },
    {
     "key": "big_chances_pg",
@@ -243,7 +237,7 @@
     "label": "xG pro Schuss",
     "value": 0.1021,
     "fmt": "dec2",
-    "rank": 15
+    "rank": 16
    },
    {
     "key": "goals_minus_xg",
@@ -301,7 +295,7 @@
     "label": "Gegentore pro Spiel",
     "value": 1.6364,
     "fmt": "dec2",
-    "rank": 8
+    "rank": 9
    },
    {
     "key": "xga_pg",
@@ -322,14 +316,14 @@
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 2.2727,
     "fmt": "dec1",
-    "rank": 3
+    "rank": 4
    },
    {
     "key": "clean_sheets",
     "label": "Spiele ohne Gegentor",
     "value": 2,
     "fmt": "int",
-    "rank": 10
+    "rank": 11
    }
   ]
  },

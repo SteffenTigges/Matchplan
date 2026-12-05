@@ -44,9 +44,9 @@
    1
   ],
   "probs": [
-   0.4487,
-   0.2325,
-   0.3188
+   0.4432,
+   0.2336,
+   0.3232
   ]
  },
  "strengths": [],
@@ -98,19 +98,6 @@
    ]
   },
   {
-   "key": "setpieces",
-   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
-   "evidence": [
-    {
-     "key": "xga_setplay_pg",
-     "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.5182,
-     "fmt": "dec2",
-     "rank": 15
-    }
-   ]
-  },
-  {
    "key": "aerial",
    "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
    "evidence": [
@@ -119,6 +106,19 @@
      "label": "Luftzweikämpfe gewonnen",
      "value": 0.4704,
      "fmt": "pct",
+     "rank": 16
+    }
+   ]
+  },
+  {
+   "key": "setpieces",
+   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
+   "evidence": [
+    {
+     "key": "xga_setplay_pg",
+     "label": "Zugelassene xG nach Standards pro Spiel",
+     "value": 0.5182,
+     "fmt": "dec2",
      "rank": 15
     }
    ]
@@ -142,19 +142,6 @@
    ]
   },
   {
-   "key": "setpieces",
-   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
-   "evidence": [
-    {
-     "key": "xga_setplay_pg",
-     "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.5182,
-     "fmt": "dec2",
-     "rank": 15
-    }
-   ]
-  },
-  {
    "key": "aerial",
    "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
    "evidence": [
@@ -163,6 +150,19 @@
      "label": "Luftzweikämpfe gewonnen",
      "value": 0.4704,
      "fmt": "pct",
+     "rank": 16
+    }
+   ]
+  },
+  {
+   "key": "setpieces",
+   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
+   "evidence": [
+    {
+     "key": "xga_setplay_pg",
+     "label": "Zugelassene xG nach Standards pro Spiel",
+     "value": 0.5182,
+     "fmt": "dec2",
      "rank": 15
     }
    ]
@@ -276,21 +276,21 @@
     "label": "Großchancen pro Spiel",
     "value": 2.0909,
     "fmt": "dec1",
-    "rank": 15
+    "rank": 16
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
     "value": 0.1172,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 9
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
     "value": 1.18,
     "fmt": "signed1",
-    "rank": 6
+    "rank": 7
    }
   ]
  },
@@ -341,7 +341,7 @@
     "label": "Gegentore pro Spiel",
     "value": 2.1818,
     "fmt": "dec2",
-    "rank": 15
+    "rank": 16
    },
    {
     "key": "xga_pg",
@@ -362,7 +362,7 @@
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 2.7273,
     "fmt": "dec1",
-    "rank": 7
+    "rank": 8
    },
    {
     "key": "clean_sheets",
@@ -394,7 +394,7 @@
     "label": "Ecken pro Spiel",
     "value": 4.9091,
     "fmt": "dec1",
-    "rank": 12
+    "rank": 11
    }
   ],
   "goals_for": 6,

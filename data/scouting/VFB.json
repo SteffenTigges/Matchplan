@@ -29,9 +29,9 @@
    1
   ],
   "probs": [
-   0.4487,
-   0.2325,
-   0.3188
+   0.4432,
+   0.2336,
+   0.3232
   ]
  },
  "strengths": [
@@ -70,11 +70,38 @@
    "label": "Tore minus xG",
    "value": -4.84,
    "fmt": "signed1",
-   "rank": 17
+   "rank": 16
   }
  ],
- "matchplan": [],
+ "matchplan": [
+  {
+   "key": "setpieces",
+   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
+   "evidence": [
+    {
+     "key": "xga_setplay_pg",
+     "label": "Zugelassene xG nach Standards pro Spiel",
+     "value": 0.4527,
+     "fmt": "dec2",
+     "rank": 13
+    }
+   ]
+  }
+ ],
  "findings": [
+  {
+   "key": "setpieces",
+   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
+   "evidence": [
+    {
+     "key": "xga_setplay_pg",
+     "label": "Zugelassene xG nach Standards pro Spiel",
+     "value": 0.4527,
+     "fmt": "dec2",
+     "rank": 13
+    }
+   ]
+  },
   {
    "key": "strength",
    "text": "Stark: Flankenquote (Platz 2)",
@@ -123,14 +150,14 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.4207,
     "fmt": "pct",
-    "rank": 6
+    "rank": 7
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
     "value": 0.441,
     "fmt": "pct",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "cross_accuracy",
@@ -144,7 +171,7 @@
     "label": "Field Tilt",
     "value": 0.4392,
     "fmt": "pct",
-    "rank": 14
+    "rank": 13
    }
   ],
   "zones": {
@@ -210,21 +237,21 @@
     "label": "Großchancen pro Spiel",
     "value": 3.3636,
     "fmt": "dec1",
-    "rank": 5
+    "rank": 6
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
     "value": 0.1213,
     "fmt": "dec2",
-    "rank": 4
+    "rank": 5
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
     "value": -4.84,
     "fmt": "signed1",
-    "rank": 17
+    "rank": 16
    }
   ]
  },
@@ -275,14 +302,14 @@
     "label": "Gegentore pro Spiel",
     "value": 1.5455,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 6
    },
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
     "value": 2.1445,
     "fmt": "dec2",
-    "rank": 15
+    "rank": 14
    },
    {
     "key": "shots_against_pg",
@@ -321,7 +348,7 @@
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.4527,
     "fmt": "dec2",
-    "rank": 11
+    "rank": 13
    },
    {
     "key": "corners_pg",
