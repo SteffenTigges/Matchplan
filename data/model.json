@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T17:56:39+00:00",
+ "updated_at": "2026-12-05T19:30:11+00:00",
  "calibration": {
   "home": 1.7386,
   "away": 1.4575,
@@ -136,10 +136,10 @@
   "fetched_at": "2026-12-04T06:02:43+00:00"
  },
  "check": {
-  "matches": 105,
-  "tendency_rate": 0.5524,
-  "exact_rate": 0.0857,
-  "brier": 0.5991,
+  "matches": 106,
+  "tendency_rate": 0.5566,
+  "exact_rate": 0.0943,
+  "brier": 0.5972,
   "odds_matches": 99,
   "brier_model_same": 0.5995,
   "brier_odds": 0.5918,
@@ -223,10 +223,10 @@
    },
    {
     "md": 12,
-    "matches": 6,
-    "tendency": 4,
-    "exact": 0,
-    "brier": 0.5929
+    "matches": 7,
+    "tendency": 5,
+    "exact": 1,
+    "brier": 0.5654
    }
   ],
   "games": [
@@ -2428,6 +2428,26 @@
     "tendency": true,
     "exact": false,
     "brier": 0.6174
+   },
+   {
+    "id": 83259,
+    "md": 12,
+    "probs": [
+     0.4837,
+     0.2386,
+     0.2777
+    ],
+    "tip": [
+     2,
+     1
+    ],
+    "score": [
+     2,
+     1
+    ],
+    "tendency": true,
+    "exact": true,
+    "brier": 0.4006
    }
   ]
  }

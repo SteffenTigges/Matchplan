@@ -1,6 +1,6 @@
 {
  "team": "SGE",
- "matches": 11,
+ "matches": 12,
  "fotmob_matches": 11,
  "idea": {
   "formations": [
@@ -19,6 +19,18 @@
   ],
   "tags": [
    {
+    "text": "Hohes Pressing",
+    "evidence": [
+     {
+      "key": "won_att3_pg",
+      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+      "value": 4.5,
+      "fmt": "dec1",
+      "rank": 5
+     }
+    ]
+   },
+   {
     "text": "Standardstark",
     "evidence": [
      {
@@ -31,21 +43,22 @@
   ]
  },
  "next": {
-  "id": 83259,
-  "home": "SGE",
-  "away": "SVW",
-  "kickoff": "2026-12-05T17:30:00Z",
-  "tip": [
-   2,
-   1
-  ],
-  "probs": [
-   0.491,
-   0.2388,
-   0.2702
-  ]
+  "id": 83268,
+  "home": "BMG",
+  "away": "SGE",
+  "kickoff": "2026-12-12T17:30:00Z",
+  "tip": null,
+  "probs": null
  },
- "strengths": [],
+ "strengths": [
+  {
+   "key": "won_mid_pg",
+   "label": "Ballgewinne im Mittelfeld pro Spiel",
+   "value": 22.5,
+   "fmt": "dec1",
+   "rank": 3
+  }
+ ],
  "weaknesses": [
   {
    "key": "xga_setplay_pg",
@@ -114,6 +127,19 @@
      "value": 3.3636,
      "fmt": "dec1",
      "rank": 14
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: Ballgewinne im Mittelfeld pro Spiel (Platz 3)",
+   "evidence": [
+    {
+     "key": "won_mid_pg",
+     "label": "Ballgewinne im Mittelfeld pro Spiel",
+     "value": 22.5,
+     "fmt": "dec1",
+     "rank": 3
     }
    ]
   }
@@ -198,13 +224,13 @@
   },
   "bands": [
    6,
-   2,
+   3,
    1,
    4,
-   3,
+   4,
    2
   ],
-  "goals": 18,
+  "goals": 20,
   "inside_box": 0.72,
   "metrics": [
    {
@@ -273,13 +299,13 @@
   },
   "bands": [
    4,
-   0,
+   1,
    5,
    5,
    2,
    6
   ],
-  "goals": 22,
+  "goals": 23,
   "opp_zones": {
    "left": 37.9,
    "center": 28.5,
@@ -552,30 +578,30 @@
    "points": 8
   },
   "ht_draw": {
-   "games": 5,
-   "points": 8
+   "games": 6,
+   "points": 11
   },
   "ht_trail": {
    "games": 1,
    "points": 0
   },
-  "points_from_behind": 3,
+  "points_from_behind": 6,
   "points_dropped": 9,
   "late_for": 2,
   "late_against": 6,
-  "goals_for": 18,
-  "goals_against": 22,
+  "goals_for": 20,
+  "goals_against": 23,
   "for_bands": [
    6,
-   2,
+   3,
    1,
    4,
-   3,
+   4,
    2
   ],
   "against_bands": [
    4,
-   0,
+   1,
    5,
    5,
    2,
