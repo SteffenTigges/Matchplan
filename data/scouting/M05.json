@@ -33,8 +33,15 @@
   "home": "M05",
   "away": "SCF",
   "kickoff": "2026-12-13T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4081,
+   0.2687,
+   0.3232
+  ]
  },
  "strengths": [
   {
@@ -260,14 +267,14 @@
     "label": "xG pro Schuss",
     "value": 0.1224,
     "fmt": "dec2",
-    "rank": 5
+    "rank": 7
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
     "value": 1.48,
     "fmt": "signed1",
-    "rank": 5
+    "rank": 6
    }
   ]
  },
@@ -561,18 +568,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Kacper Potulski",
-   "kind": "Verletzung",
-   "note": "Kacper Potulski"
-  },
-  {
-   "name": "Dominik Kohr",
-   "kind": "Aufbautraining",
-   "note": "Dominik Kohr"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 3,

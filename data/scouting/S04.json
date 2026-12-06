@@ -45,8 +45,15 @@
   "home": "HSV",
   "away": "S04",
   "kickoff": "2026-12-11T19:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.6569,
+   0.1948,
+   0.1483
+  ]
  },
  "strengths": [
   {
@@ -380,7 +387,7 @@
     "label": "Gegentore pro Spiel",
     "value": 1.6667,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "xga_pg",
@@ -623,53 +630,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Junior Dina Ebimbe",
-   "kind": "Verletzung",
-   "note": "Junior Dina Ebimbe"
-  },
-  {
-   "name": "Emil Højlund",
-   "kind": "Verletzung",
-   "note": "Emil Højlund Achillessehnenverletzung"
-  },
-  {
-   "name": "Johannes Siebeking",
-   "kind": "Verletzung",
-   "note": "Johannes Siebeking Bauchmuskelverletzung"
-  },
-  {
-   "name": "Maximilian Wöber",
-   "kind": "Aufbautraining",
-   "note": "Maximilian Wöber"
-  },
-  {
-   "name": "Ron Schallenberg",
-   "kind": "Aufbautraining",
-   "note": "Ron Schallenberg"
-  },
-  {
-   "name": "Bryan Lasme",
-   "kind": "Aufbautraining",
-   "note": "Bryan Lasme"
-  },
-  {
-   "name": "Luca Vozar",
-   "kind": "Aufbautraining",
-   "note": "Luca Vozar"
-  },
-  {
-   "name": "Anton Donkor",
-   "kind": "Nicht im Kader",
-   "note": "Anton Donkor Nicht berücksichtigt"
-  },
-  {
-   "name": "Max Grüger",
-   "kind": "Nicht im Kader",
-   "note": "Max Grüger Nicht berücksichtigt"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 1,

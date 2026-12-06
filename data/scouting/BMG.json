@@ -37,8 +37,15 @@
   "home": "BMG",
   "away": "SGE",
   "kickoff": "2026-12-12T17:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4605,
+   0.2309,
+   0.3087
+  ]
  },
  "strengths": [],
  "weaknesses": [
@@ -273,7 +280,7 @@
     "label": "xG pro Spiel",
     "value": 1.6175,
     "fmt": "dec2",
-    "rank": 11
+    "rank": 12
    },
    {
     "key": "big_chances_pg",
@@ -352,7 +359,7 @@
     "label": "Zugelassene xG pro Spiel",
     "value": 2.2717,
     "fmt": "dec2",
-    "rank": 16
+    "rank": 15
    },
    {
     "key": "shots_against_pg",
@@ -588,38 +595,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Enzo Leopold",
-   "kind": "Verletzung",
-   "note": "Enzo Leopold"
-  },
-  {
-   "name": "Lukas Ullrich",
-   "kind": "Verletzung",
-   "note": "Lukas Ullrich Schlüsselbeinbruch"
-  },
-  {
-   "name": "Daiki Hashioka",
-   "kind": "Aufbautraining",
-   "note": "Daiki Hashioka"
-  },
-  {
-   "name": "Jan Leszczyński",
-   "kind": "Aufbautraining",
-   "note": "Jan Leszczyński"
-  },
-  {
-   "name": "Robin Hack",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Robin Hack"
-  },
-  {
-   "name": "Fritz Fleck",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Fritz Fleck Muskuläre Probleme"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,

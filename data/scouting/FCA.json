@@ -55,8 +55,15 @@
   "home": "BVB",
   "away": "FCA",
   "kickoff": "2026-12-12T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4852,
+   0.2343,
+   0.2805
+  ]
  },
  "strengths": [
   {
@@ -99,19 +106,6 @@
  ],
  "matchplan": [
   {
-   "key": "depth",
-   "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
-   "evidence": [
-    {
-     "key": "big_chances_against_pg",
-     "label": "Zugelassene Großchancen pro Spiel",
-     "value": 3.3333,
-     "fmt": "dec1",
-     "rank": 14
-    }
-   ]
-  },
-  {
    "key": "setpieces",
    "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
    "evidence": [
@@ -133,6 +127,19 @@
      "label": "Luftzweikämpfe gewonnen",
      "value": 0.4956,
      "fmt": "pct",
+     "rank": 13
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
+   "evidence": [
+    {
+     "key": "big_chances_against_pg",
+     "label": "Zugelassene Großchancen pro Spiel",
+     "value": 3.3333,
+     "fmt": "dec1",
      "rank": 13
     }
    ]
@@ -140,19 +147,6 @@
  ],
  "findings": [
   {
-   "key": "depth",
-   "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
-   "evidence": [
-    {
-     "key": "big_chances_against_pg",
-     "label": "Zugelassene Großchancen pro Spiel",
-     "value": 3.3333,
-     "fmt": "dec1",
-     "rank": 14
-    }
-   ]
-  },
-  {
    "key": "setpieces",
    "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
    "evidence": [
@@ -174,6 +168,19 @@
      "label": "Luftzweikämpfe gewonnen",
      "value": 0.4956,
      "fmt": "pct",
+     "rank": 13
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
+   "evidence": [
+    {
+     "key": "big_chances_against_pg",
+     "label": "Zugelassene Großchancen pro Spiel",
+     "value": 3.3333,
+     "fmt": "dec1",
      "rank": 13
     }
    ]
@@ -294,7 +301,7 @@
     "label": "xG pro Schuss",
     "value": 0.123,
     "fmt": "dec2",
-    "rank": 4
+    "rank": 6
    },
    {
     "key": "goals_minus_xg",
@@ -352,14 +359,14 @@
     "label": "Gegentore pro Spiel",
     "value": 1.75,
     "fmt": "dec2",
-    "rank": 11
+    "rank": 10
    },
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
     "value": 2.215,
     "fmt": "dec2",
-    "rank": 15
+    "rank": 14
    },
    {
     "key": "shots_against_pg",
@@ -373,7 +380,7 @@
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 3.3333,
     "fmt": "dec1",
-    "rank": 14
+    "rank": 13
    },
    {
     "key": "clean_sheets",
@@ -595,23 +602,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Steve Mounié",
-   "kind": "Aufbautraining",
-   "note": "Steve Mounié"
-  },
-  {
-   "name": "Chrislain Matsima",
-   "kind": "Aufbautraining",
-   "note": "Chrislain Matsima"
-  },
-  {
-   "name": "Noahkai Banks",
-   "kind": "Aufbautraining",
-   "note": "Noahkai Banks"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 6,

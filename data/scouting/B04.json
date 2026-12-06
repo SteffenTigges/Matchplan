@@ -33,18 +33,6 @@
       "rank": 2
      }
     ]
-   },
-   {
-    "text": "Spielt viel in der gegnerischen Hälfte",
-    "evidence": [
-     {
-      "key": "opp_half_share",
-      "label": "Anteil Pässe in der gegn. Hälfte",
-      "value": 0.4241,
-      "fmt": "pct",
-      "rank": 5
-     }
-    ]
    }
   ]
  },
@@ -53,8 +41,15 @@
   "home": "SVW",
   "away": "B04",
   "kickoff": "2026-12-13T18:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   1,
+   2
+  ],
+  "probs": [
+   0.3517,
+   0.2447,
+   0.4036
+  ]
  },
  "strengths": [
   {
@@ -179,7 +174,7 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.4241,
     "fmt": "pct",
-    "rank": 5
+    "rank": 6
    },
    {
     "key": "long_ball_accuracy",
@@ -331,7 +326,7 @@
     "label": "Gegentore pro Spiel",
     "value": 1.5833,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 6
    },
    {
     "key": "xga_pg",
@@ -574,23 +569,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Facundo Medina",
-   "kind": "Rote Karte",
-   "note": "Facundo Medina Sperre"
-  },
-  {
-   "name": "Robert Andrich",
-   "kind": "Verletzung",
-   "note": "Robert Andrich Muskelverletzung Wade"
-  },
-  {
-   "name": "Martin Terrier",
-   "kind": "Verletzung",
-   "note": "Martin Terrier"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 5,

@@ -87,8 +87,15 @@
   "home": "TSG",
   "away": "FCB",
   "kickoff": "2026-12-13T16:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   1,
+   2
+  ],
+  "probs": [
+   0.3033,
+   0.2422,
+   0.4545
+  ]
  },
  "strengths": [
   {
@@ -129,13 +136,6 @@
    "rank": 17
   },
   {
-   "key": "goals_minus_xg",
-   "label": "Tore minus xG",
-   "value": -5.19,
-   "fmt": "signed1",
-   "rank": 17
-  },
-  {
    "key": "points_minus_xpoints",
    "label": "Punkte minus xPunkte",
    "value": -5.021,
@@ -147,6 +147,13 @@
    "label": "Spiele ohne Gegentor",
    "value": 1,
    "fmt": "int",
+   "rank": 16
+  },
+  {
+   "key": "goals_minus_xg",
+   "label": "Tore minus xG",
+   "value": -5.19,
+   "fmt": "signed1",
    "rank": 16
   }
  ],
@@ -239,7 +246,7 @@
     "label": "Passquote",
     "value": 0.8065,
     "fmt": "pct",
-    "rank": 11
+    "rank": 10
    },
    {
     "key": "opp_half_share",
@@ -347,7 +354,7 @@
     "label": "Tore minus xG",
     "value": -5.19,
     "fmt": "signed1",
-    "rank": 17
+    "rank": 16
    }
   ]
  },
@@ -641,38 +648,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Ozan Kabak",
-   "kind": "Rote Karte",
-   "note": "Ozan Kabak Sperre"
-  },
-  {
-   "name": "Mats Rots",
-   "kind": "Rote Karte",
-   "note": "Mats Rots Sperre"
-  },
-  {
-   "name": "Valentin Gendrey",
-   "kind": "Verletzung",
-   "note": "Valentin Gendrey"
-  },
-  {
-   "name": "Albian Hajdari",
-   "kind": "Verletzung",
-   "note": "Albian Hajdari"
-  },
-  {
-   "name": "Nathan De Cat",
-   "kind": "Verletzung",
-   "note": "Nathan De Cat Außenmeniskusverletzung"
-  },
-  {
-   "name": "Robin Hranáč",
-   "kind": "Aufbautraining",
-   "note": "Robin Hranáč"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 5,

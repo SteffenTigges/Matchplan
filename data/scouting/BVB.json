@@ -81,8 +81,15 @@
   "home": "BVB",
   "away": "FCA",
   "kickoff": "2026-12-12T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4852,
+   0.2343,
+   0.2805
+  ]
  },
  "strengths": [
   {
@@ -116,17 +123,17 @@
  ],
  "weaknesses": [
   {
-   "key": "xg_per_shot",
-   "label": "xG pro Schuss",
-   "value": 0.103,
-   "fmt": "dec2",
-   "rank": 16
-  },
-  {
    "key": "cross_accuracy",
    "label": "Flankenquote",
    "value": 0.2254,
    "fmt": "pct",
+   "rank": 17
+  },
+  {
+   "key": "xg_per_shot",
+   "label": "xG pro Schuss",
+   "value": 0.103,
+   "fmt": "dec2",
    "rank": 16
   },
   {
@@ -260,7 +267,7 @@
     "label": "Flankenquote",
     "value": 0.2254,
     "fmt": "pct",
-    "rank": 16
+    "rank": 17
    },
    {
     "key": "field_tilt",
@@ -319,14 +326,14 @@
     "label": "Tore pro Spiel",
     "value": 1.5833,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 10
    },
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
     "value": 1.5533,
     "fmt": "dec2",
-    "rank": 13
+    "rank": 14
    },
    {
     "key": "big_chances_pg",
@@ -641,38 +648,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Emre Can",
-   "kind": "Verletzung",
-   "note": "Emre Can Kreuzbandriss"
-  },
-  {
-   "name": "Giannis Konstantelias",
-   "kind": "Verletzung",
-   "note": "Giannis Konstantelias"
-  },
-  {
-   "name": "Justin Lerma",
-   "kind": "Verletzung",
-   "note": "Justin Lerma Muskelverletzung"
-  },
-  {
-   "name": "Samuele Inácio",
-   "kind": "Verletzung",
-   "note": "Samuele Inácio"
-  },
-  {
-   "name": "Mussa Kaba",
-   "kind": "Verletzung",
-   "note": "Mussa Kaba"
-  },
-  {
-   "name": "Konstantinos Karetsas",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Konstantinos Karetsas"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 4,

@@ -55,8 +55,15 @@
   "home": "KOE",
   "away": "RBL",
   "kickoff": "2026-12-12T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4119,
+   0.2411,
+   0.347
+  ]
  },
  "strengths": [
   {
@@ -281,7 +288,7 @@
     "label": "xG pro Schuss",
     "value": 0.1183,
     "fmt": "dec2",
-    "rank": 8
+    "rank": 9
    },
    {
     "key": "goals_minus_xg",
@@ -582,43 +589,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Timo Hübers",
-   "kind": "Verletzung",
-   "note": "Timo Hübers Knieverletzung"
-  },
-  {
-   "name": "Ellyes Skhiri",
-   "kind": "Verletzung",
-   "note": "Ellyes Skhiri"
-  },
-  {
-   "name": "Alessio Castro-Montes",
-   "kind": "Verletzung",
-   "note": "Alessio Castro-Montes"
-  },
-  {
-   "name": "Thijs Dallinga",
-   "kind": "Verletzung",
-   "note": "Thijs Dallinga"
-  },
-  {
-   "name": "Joël Schmied",
-   "kind": "Verletzung",
-   "note": "Joël Schmied Muskelverletzung"
-  },
-  {
-   "name": "Imad Rondić",
-   "kind": "Aufbautraining",
-   "note": "Imad Rondić"
-  },
-  {
-   "name": "Rav van den Berg",
-   "kind": "Aufbautraining",
-   "note": "Rav van den Berg"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,

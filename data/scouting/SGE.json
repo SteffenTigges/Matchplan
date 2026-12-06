@@ -37,8 +37,15 @@
   "home": "BMG",
   "away": "SGE",
   "kickoff": "2026-12-12T17:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4605,
+   0.2309,
+   0.3087
+  ]
  },
  "strengths": [
   {
@@ -176,7 +183,7 @@
     "label": "Lange Bälle angekommen",
     "value": 0.4242,
     "fmt": "pct",
-    "rank": 12
+    "rank": 13
    },
    {
     "key": "cross_accuracy",
@@ -242,7 +249,7 @@
     "label": "Tore pro Spiel",
     "value": 1.6667,
     "fmt": "dec2",
-    "rank": 8
+    "rank": 9
    },
    {
     "key": "xg_pg",
@@ -564,18 +571,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Jessic Ngankam",
-   "kind": "Aufbautraining",
-   "note": "Jessic Ngankam Adduktorenzerrung"
-  },
-  {
-   "name": "Oscar Højlund",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Oscar Højlund"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 5,

@@ -39,8 +39,15 @@
   "home": "SCP",
   "away": "SVE",
   "kickoff": "2026-12-12T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.5466,
+   0.2162,
+   0.2373
+  ]
  },
  "strengths": [
   {
@@ -62,6 +69,13 @@
    "label": "Gelbe Karten pro Spiel",
    "value": 1.1667,
    "fmt": "dec2",
+   "rank": 3
+  },
+  {
+   "key": "against_minus_xga",
+   "label": "Gegentore minus zugelassene xG",
+   "value": -6.49,
+   "fmt": "signed1",
    "rank": 3
   }
  ],
@@ -250,7 +264,7 @@
     "label": "xG pro Spiel",
     "value": 1.5142,
     "fmt": "dec2",
-    "rank": 14
+    "rank": 15
    },
    {
     "key": "big_chances_pg",
@@ -562,13 +576,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Timur Gayret",
-   "kind": "Aufbautraining",
-   "note": "Timur Gayret"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 3,

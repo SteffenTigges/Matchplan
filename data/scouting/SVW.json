@@ -24,8 +24,15 @@
   "home": "SVW",
   "away": "B04",
   "kickoff": "2026-12-13T18:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   1,
+   2
+  ],
+  "probs": [
+   0.3517,
+   0.2447,
+   0.4036
+  ]
  },
  "strengths": [
   {
@@ -164,7 +171,7 @@
     "label": "Field Tilt",
     "value": 0.4484,
     "fmt": "pct",
-    "rank": 12
+    "rank": 13
    }
   ],
   "zones": {
@@ -223,7 +230,7 @@
     "label": "xG pro Spiel",
     "value": 1.6108,
     "fmt": "dec2",
-    "rank": 12
+    "rank": 13
    },
    {
     "key": "big_chances_pg",
@@ -295,7 +302,7 @@
     "label": "Gegentore pro Spiel",
     "value": 1.6667,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "xga_pg",
@@ -538,33 +545,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Salim Musah",
-   "kind": "Verletzung",
-   "note": "Salim Musah"
-  },
-  {
-   "name": "Moussa Ndiaye",
-   "kind": "Verletzung",
-   "note": "Moussa Ndiaye"
-  },
-  {
-   "name": "Jens Stage",
-   "kind": "Aufbautraining",
-   "note": "Jens Stage"
-  },
-  {
-   "name": "Justin Njinmah",
-   "kind": "Aufbautraining",
-   "note": "Justin Njinmah"
-  },
-  {
-   "name": "Niklas Stark",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Niklas Stark Krankheit"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,

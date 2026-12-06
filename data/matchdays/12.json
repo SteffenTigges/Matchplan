@@ -283,9 +283,15 @@
    "kickoff": "2026-12-06T16:30:00Z",
    "home": "SVE",
    "away": "VFB",
-   "finished": false,
-   "score": null,
-   "halftime": null,
+   "finished": true,
+   "score": [
+    5,
+    2
+   ],
+   "halftime": [
+    3,
+    0
+   ],
    "goals": [
     {
      "minute": 13,
@@ -305,6 +311,34 @@
      "minute": 41,
      "team": "SVE",
      "scorer": "Noel Futkeu",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 72,
+     "team": "SVE",
+     "scorer": "M. Krattenmacher",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 74,
+     "team": "VFB",
+     "scorer": "D. Undav",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 76,
+     "team": "VFB",
+     "scorer": "Dženan Pejcinovic",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 79,
+     "team": "SVE",
+     "scorer": "Lasse Günther",
      "penalty": false,
      "own_goal": false
     }

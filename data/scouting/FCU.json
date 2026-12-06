@@ -71,8 +71,15 @@
   "home": "VFB",
   "away": "FCU",
   "kickoff": "2026-12-12T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   3,
+   1
+  ],
+  "probs": [
+   0.7706,
+   0.1376,
+   0.0918
+  ]
  },
  "strengths": [],
  "weaknesses": [
@@ -380,7 +387,7 @@
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.4517,
     "fmt": "dec2",
-    "rank": 11
+    "rank": 12
    },
    {
     "key": "corners_pg",
@@ -571,43 +578,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Andrik Markgraf",
-   "kind": "Verletzung",
-   "note": "Andrik Markgraf Kreuzbandriss"
-  },
-  {
-   "name": "Felix Uduokhai",
-   "kind": "Aufbautraining",
-   "note": "Felix Uduokhai"
-  },
-  {
-   "name": "Robert Skov",
-   "kind": "Aufbautraining",
-   "note": "Robert Skov"
-  },
-  {
-   "name": "Stanley Nsoki",
-   "kind": "Aufbautraining",
-   "note": "Stanley Nsoki"
-  },
-  {
-   "name": "Josip Juranović",
-   "kind": "Aufbautraining",
-   "note": "Josip Juranović"
-  },
-  {
-   "name": "Rani Khedira",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Rani Khedira"
-  },
-  {
-   "name": "Linus Güther",
-   "kind": "Nicht im Kader",
-   "note": "Linus Güther Nicht berücksichtigt"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,

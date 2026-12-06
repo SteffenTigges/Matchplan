@@ -16,8 +16,15 @@
   "home": "M05",
   "away": "SCF",
   "kickoff": "2026-12-13T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4081,
+   0.2687,
+   0.3232
+  ]
  },
  "strengths": [
   {
@@ -148,7 +155,7 @@
     "label": "Lange Bälle angekommen",
     "value": 0.4395,
     "fmt": "pct",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "cross_accuracy",
@@ -235,7 +242,7 @@
     "label": "xG pro Schuss",
     "value": 0.1189,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 8
    },
    {
     "key": "goals_minus_xg",
@@ -536,13 +543,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Florent Muslija",
-   "kind": "Verletzung",
-   "note": "Florent Muslija Kreuzbandriss"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 4,

@@ -53,8 +53,15 @@
   "home": "HSV",
   "away": "S04",
   "kickoff": "2026-12-11T19:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.6569,
+   0.1948,
+   0.1483
+  ]
  },
  "strengths": [],
  "weaknesses": [
@@ -73,17 +80,17 @@
    "rank": 17
   },
   {
-   "key": "inside_box_share",
-   "label": "Anteil Schüsse aus dem Strafraum",
-   "value": 0.6138,
+   "key": "field_tilt",
+   "label": "Field Tilt",
+   "value": 0.3878,
    "fmt": "pct",
    "rank": 17
   },
   {
-   "key": "won_att3_pg",
-   "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-   "value": 2.8,
-   "fmt": "dec1",
+   "key": "inside_box_share",
+   "label": "Anteil Schüsse aus dem Strafraum",
+   "value": 0.6138,
+   "fmt": "pct",
    "rank": 17
   }
  ],
@@ -145,7 +152,7 @@
     "label": "Lange Bälle angekommen",
     "value": 0.425,
     "fmt": "pct",
-    "rank": 11
+    "rank": 12
    },
    {
     "key": "cross_accuracy",
@@ -159,7 +166,7 @@
     "label": "Field Tilt",
     "value": 0.3878,
     "fmt": "pct",
-    "rank": 16
+    "rank": 17
    }
   ],
   "zones": {
@@ -225,7 +232,7 @@
     "label": "Großchancen pro Spiel",
     "value": 2.1667,
     "fmt": "dec1",
-    "rank": 15
+    "rank": 16
    },
    {
     "key": "xg_per_shot",
@@ -311,7 +318,7 @@
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 2.8333,
     "fmt": "dec1",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "clean_sheets",
@@ -533,28 +540,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Yussuf Poulsen",
-   "kind": "Verletzung",
-   "note": "Yussuf Poulsen"
-  },
-  {
-   "name": "Miro Muheim",
-   "kind": "Verletzung",
-   "note": "Miro Muheim"
-  },
-  {
-   "name": "Nicolai Remberg",
-   "kind": "Verletzung",
-   "note": "Nicolai Remberg"
-  },
-  {
-   "name": "Bilal Nadir",
-   "kind": "Aufbautraining",
-   "note": "Bilal Nadir"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 1,
