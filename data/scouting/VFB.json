@@ -17,7 +17,20 @@
     "games": 1
    }
   ],
-  "tags": []
+  "tags": [
+   {
+    "text": "Abwartend gegen den Ball",
+    "evidence": [
+     {
+      "key": "won_att3_pg",
+      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+      "value": 3.2,
+      "fmt": "dec1",
+      "rank": 14
+     }
+    ]
+   }
+  ]
  },
  "next": {
   "id": 83263,
@@ -75,19 +88,6 @@
  ],
  "matchplan": [
   {
-   "key": "setpieces",
-   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
-   "evidence": [
-    {
-     "key": "xga_setplay_pg",
-     "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.4527,
-     "fmt": "dec2",
-     "rank": 13
-    }
-   ]
-  },
-  {
    "key": "depth",
    "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
    "evidence": [
@@ -102,19 +102,6 @@
   }
  ],
  "findings": [
-  {
-   "key": "setpieces",
-   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
-   "evidence": [
-    {
-     "key": "xga_setplay_pg",
-     "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.4527,
-     "fmt": "dec2",
-     "rank": 13
-    }
-   ]
-  },
   {
    "key": "depth",
    "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
@@ -138,6 +125,19 @@
      "value": 0.3119,
      "fmt": "pct",
      "rank": 2
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: Gegentore minus zugelassene xG (Platz 3)",
+   "evidence": [
+    {
+     "key": "against_minus_xga",
+     "label": "Gegentore minus zugelassene xG",
+     "value": -6.59,
+     "fmt": "signed1",
+     "rank": 3
     }
    ]
   }
@@ -361,7 +361,7 @@
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.4527,
     "fmt": "dec2",
-    "rank": 13
+    "rank": 12
    },
    {
     "key": "corners_pg",

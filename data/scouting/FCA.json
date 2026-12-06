@@ -99,19 +99,6 @@
  ],
  "matchplan": [
   {
-   "key": "setpieces",
-   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
-   "evidence": [
-    {
-     "key": "xga_setplay_pg",
-     "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.46,
-     "fmt": "dec2",
-     "rank": 14
-    }
-   ]
-  },
-  {
    "key": "depth",
    "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
    "evidence": [
@@ -121,6 +108,19 @@
      "value": 3.3333,
      "fmt": "dec1",
      "rank": 14
+    }
+   ]
+  },
+  {
+   "key": "setpieces",
+   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
+   "evidence": [
+    {
+     "key": "xga_setplay_pg",
+     "label": "Zugelassene xG nach Standards pro Spiel",
+     "value": 0.46,
+     "fmt": "dec2",
+     "rank": 13
     }
    ]
   },
@@ -140,19 +140,6 @@
  ],
  "findings": [
   {
-   "key": "setpieces",
-   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
-   "evidence": [
-    {
-     "key": "xga_setplay_pg",
-     "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.46,
-     "fmt": "dec2",
-     "rank": 14
-    }
-   ]
-  },
-  {
    "key": "depth",
    "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
    "evidence": [
@@ -162,6 +149,19 @@
      "value": 3.3333,
      "fmt": "dec1",
      "rank": 14
+    }
+   ]
+  },
+  {
+   "key": "setpieces",
+   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
+   "evidence": [
+    {
+     "key": "xga_setplay_pg",
+     "label": "Zugelassene xG nach Standards pro Spiel",
+     "value": 0.46,
+     "fmt": "dec2",
+     "rank": 13
     }
    ]
   },
@@ -214,7 +214,7 @@
     "label": "Flankenquote",
     "value": 0.2742,
     "fmt": "pct",
-    "rank": 4
+    "rank": 5
    },
    {
     "key": "field_tilt",
@@ -366,7 +366,7 @@
     "label": "Zugelassene Schüsse pro Spiel",
     "value": 16.0,
     "fmt": "dec1",
-    "rank": 9
+    "rank": 10
    },
    {
     "key": "big_chances_against_pg",
@@ -398,14 +398,14 @@
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.46,
     "fmt": "dec2",
-    "rank": 14
+    "rank": 13
    },
    {
     "key": "corners_pg",
     "label": "Ecken pro Spiel",
     "value": 5.3333,
     "fmt": "dec1",
-    "rank": 8
+    "rank": 7
    }
   ],
   "goals_for": 10,

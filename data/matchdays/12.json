@@ -241,7 +241,7 @@
     {
      "minute": 29,
      "team": "SGE",
-     "scorer": "Friend",
+     "scorer": "Marco Friedl",
      "penalty": false,
      "own_goal": true
     },
@@ -259,10 +259,24 @@
    "kickoff": "2026-12-06T14:30:00Z",
    "home": "S04",
    "away": "BVB",
-   "finished": false,
-   "score": null,
-   "halftime": null,
-   "goals": []
+   "finished": true,
+   "score": [
+    0,
+    1
+   ],
+   "halftime": [
+    0,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 19,
+     "team": "BVB",
+     "scorer": "S. Guirassy",
+     "penalty": false,
+     "own_goal": false
+    }
+   ]
   },
   {
    "id": 83263,
@@ -272,7 +286,29 @@
    "finished": false,
    "score": null,
    "halftime": null,
-   "goals": []
+   "goals": [
+    {
+     "minute": 13,
+     "team": "SVE",
+     "scorer": "Francis Onyeka",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 19,
+     "team": "SVE",
+     "scorer": "Noel Futkeu",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 41,
+     "team": "SVE",
+     "scorer": "Noel Futkeu",
+     "penalty": false,
+     "own_goal": false
+    }
+   ]
   }
  ]
 }
