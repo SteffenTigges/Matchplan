@@ -69,7 +69,7 @@
   {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
-   "value": 18.25,
+   "value": 18.1667,
    "fmt": "dec1",
    "rank": 3
   },
@@ -99,7 +99,7 @@
   {
    "key": "points_minus_xpoints",
    "label": "Punkte minus xPunkte",
-   "value": -4.8821,
+   "value": -4.9114,
    "fmt": "signed1",
    "rank": 16
   }
@@ -159,7 +159,7 @@
     {
      "key": "tackles_pg",
      "label": "Tacklings pro Spiel",
-     "value": 18.25,
+     "value": 18.1667,
      "fmt": "dec1",
      "rank": 3
     }
@@ -173,26 +173,26 @@
     "label": "Ballbesitz Ø",
     "value": 0.485,
     "fmt": "pct",
-    "rank": 10
+    "rank": 9
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8357,
+    "value": 0.8355,
     "fmt": "pct",
     "rank": 5
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3746,
+    "value": 0.3744,
     "fmt": "pct",
     "rank": 10
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4362,
+    "value": 0.4344,
     "fmt": "pct",
     "rank": 10
    },
@@ -201,7 +201,7 @@
     "label": "Flankenquote",
     "value": 0.2444,
     "fmt": "pct",
-    "rank": 11
+    "rank": 12
    },
    {
     "key": "field_tilt",
@@ -221,7 +221,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 8,
-    "xg": 9.38,
+    "xg": 9.52,
     "shots": 95,
     "share": 0.533
    },
@@ -265,9 +265,9 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.655,
+    "value": 1.6667,
     "fmt": "dec2",
-    "rank": 11
+    "rank": 10
    },
    {
     "key": "big_chances_pg",
@@ -279,14 +279,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1175,
+    "value": 0.1183,
     "fmt": "dec2",
     "rank": 8
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -3.86,
+    "value": -4.0,
     "fmt": "signed1",
     "rank": 14
    }
@@ -296,13 +296,13 @@
   "situations": {
    "Spielaufbau": {
     "goals": 9,
-    "xg": 11.97,
+    "xg": 12.05,
     "shots": 113,
     "share": 0.6
    },
    "Konter": {
     "goals": 0,
-    "xg": 1.5,
+    "xg": 1.54,
     "shots": 10,
     "share": 0.0
    },
@@ -344,9 +344,9 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.5333,
+    "value": 1.5433,
     "fmt": "dec2",
-    "rank": 6
+    "rank": 5
    },
    {
     "key": "shots_against_pg",
@@ -360,7 +360,7 @@
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 2.3333,
     "fmt": "dec1",
-    "rank": 5
+    "rank": 4
    },
    {
     "key": "clean_sheets",
@@ -407,7 +407,7 @@
    "minutes": 846,
    "goals": 5,
    "assists": 1,
-   "rating": 7.17,
+   "rating": 7.16,
    "xg90": 0.61,
    "xa90": 0.1,
    "why": [
@@ -422,8 +422,8 @@
    "minutes": 691,
    "goals": 3,
    "assists": 0,
-   "rating": 7.09,
-   "xg90": 0.4,
+   "rating": 7.1,
+   "xg90": 0.41,
    "xa90": 0.12,
    "why": [
     "Gefoult worden (100. Perzentil)",
@@ -437,8 +437,8 @@
    "minutes": 718,
    "goals": 1,
    "assists": 1,
-   "rating": 6.72,
-   "xg90": 0.35,
+   "rating": 6.71,
+   "xg90": 0.36,
    "xa90": 0.16,
    "why": [
     "Schüsse aufs Tor (100. Perzentil)",
@@ -467,7 +467,7 @@
    "minutes": 746,
    "goals": 0,
    "assists": 2,
-   "rating": 7.44,
+   "rating": 7.42,
    "xg90": 0.01,
    "xa90": 0.19,
    "why": [
@@ -480,13 +480,13 @@
   "Angriff": {
    "id": 1613676,
    "name": "Saïd El Mala",
-   "rating": 7.17,
+   "rating": 7.16,
    "minutes": 846
   },
   "Abwehr": {
    "id": 622091,
    "name": "Borna Sosa",
-   "rating": 7.44,
+   "rating": 7.42,
    "minutes": 746
   },
   "Mittelfeld": {

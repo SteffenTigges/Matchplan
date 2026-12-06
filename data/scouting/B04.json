@@ -28,7 +28,7 @@
      {
       "key": "field_tilt",
       "label": "Field Tilt",
-      "value": 0.6607,
+      "value": 0.6617,
       "fmt": "pct",
       "rank": 2
      }
@@ -40,7 +40,7 @@
      {
       "key": "opp_half_share",
       "label": "Anteil Pässe in der gegn. Hälfte",
-      "value": 0.4239,
+      "value": 0.4241,
       "fmt": "pct",
       "rank": 5
      }
@@ -60,7 +60,7 @@
   {
    "key": "xgot_pg",
    "label": "xGOT pro Spiel",
-   "value": 2.71,
+   "value": 2.7392,
    "fmt": "dec2",
    "rank": 1
   },
@@ -74,14 +74,14 @@
   {
    "key": "big_chances_pg",
    "label": "Großchancen pro Spiel",
-   "value": 4.5833,
+   "value": 4.75,
    "fmt": "dec1",
    "rank": 2
   },
   {
    "key": "box_touches_pg",
    "label": "Ballaktionen im gegn. Strafraum pro Spiel",
-   "value": 37.0,
+   "value": 37.1667,
    "fmt": "dec1",
    "rank": 2
   }
@@ -138,7 +138,7 @@
     {
      "key": "xgot_pg",
      "label": "xGOT pro Spiel",
-     "value": 2.71,
+     "value": 2.7392,
      "fmt": "dec2",
      "rank": 1
     }
@@ -177,7 +177,7 @@
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.4239,
+    "value": 0.4241,
     "fmt": "pct",
     "rank": 5
    },
@@ -191,21 +191,21 @@
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.271,
+    "value": 0.2738,
     "fmt": "pct",
     "rank": 5
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.6607,
+    "value": 0.6617,
     "fmt": "pct",
     "rank": 2
    }
   ],
   "zones": {
    "left": 36.8,
-   "center": 31.0,
+   "center": 31.1,
    "right": 32.2
   }
  },
@@ -213,7 +213,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 21,
-    "xg": 19.93,
+    "xg": 20.58,
     "shots": 155,
     "share": 0.724
    },
@@ -225,7 +225,7 @@
    },
    "Standard": {
     "goals": 5,
-    "xg": 5.84,
+    "xg": 5.88,
     "shots": 64,
     "share": 0.172
    },
@@ -257,28 +257,28 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 2.4175,
+    "value": 2.475,
     "fmt": "dec2",
     "rank": 3
    },
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 4.5833,
+    "value": 4.75,
     "fmt": "dec1",
     "rank": 2
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1224,
+    "value": 0.1253,
     "fmt": "dec2",
     "rank": 3
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -0.01,
+    "value": -0.7,
     "fmt": "signed1",
     "rank": 8
    }
@@ -288,20 +288,20 @@
   "situations": {
    "Spielaufbau": {
     "goals": 11,
-    "xg": 9.67,
-    "shots": 97,
+    "xg": 10.03,
+    "shots": 98,
     "share": 0.579
    },
    "Konter": {
     "goals": 3,
-    "xg": 2.92,
+    "xg": 2.99,
     "shots": 14,
     "share": 0.158
    },
    "Standard": {
     "goals": 4,
-    "xg": 5.48,
-    "shots": 37,
+    "xg": 5.44,
+    "shots": 36,
     "share": 0.211
    },
    "Elfmeter": {
@@ -321,9 +321,9 @@
   ],
   "goals": 19,
   "opp_zones": {
-   "left": 39.0,
-   "center": 27.0,
-   "right": 34.0
+   "left": 38.8,
+   "center": 27.1,
+   "right": 34.1
   },
   "metrics": [
    {
@@ -336,7 +336,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.4992,
+    "value": 1.5308,
     "fmt": "dec2",
     "rank": 4
    },
@@ -368,14 +368,14 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.4917,
+    "value": 0.495,
     "fmt": "dec2",
     "rank": 6
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.4117,
+    "value": 0.41,
     "fmt": "dec2",
     "rank": 9
    },
@@ -400,11 +400,26 @@
    "goals": 13,
    "assists": 2,
    "rating": 7.98,
-   "xg90": 0.99,
+   "xg90": 1.02,
    "xa90": 0.12,
    "why": [
     "Quote lange Bälle (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
+   ]
+  },
+  {
+   "id": 1457626,
+   "name": "Ibrahim Maza",
+   "pos": "AM",
+   "minutes": 956,
+   "goals": 3,
+   "assists": 3,
+   "rating": 7.62,
+   "xg90": 0.31,
+   "xa90": 0.35,
+   "why": [
+    "Rote Karten (100. Perzentil)",
+    "Spiele ohne Gegentor (91. Perzentil)"
    ]
   },
   {
@@ -420,21 +435,6 @@
    "why": [
     "Gelbe Karten (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
-   ]
-  },
-  {
-   "id": 1457626,
-   "name": "Ibrahim Maza",
-   "pos": "AM",
-   "minutes": 956,
-   "goals": 3,
-   "assists": 3,
-   "rating": 7.62,
-   "xg90": 0.28,
-   "xa90": 0.35,
-   "why": [
-    "Rote Karten (100. Perzentil)",
-    "Spiele ohne Gegentor (91. Perzentil)"
    ]
   },
   {
@@ -459,9 +459,9 @@
    "minutes": 457,
    "goals": 0,
    "assists": 2,
-   "rating": 6.7,
+   "rating": 6.71,
    "xg90": 0.21,
-   "xa90": 0.24,
+   "xa90": 0.26,
    "why": [
     "Flankenquote (100. Perzentil)",
     "Geblockte Abschlüsse (100. Perzentil)"

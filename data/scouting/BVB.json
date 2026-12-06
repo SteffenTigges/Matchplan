@@ -82,9 +82,9 @@
    2
   ],
   "probs": [
-   0.3708,
-   0.2571,
-   0.3721
+   0.3701,
+   0.2591,
+   0.3708
   ]
  },
  "strengths": [
@@ -124,6 +124,13 @@
    "value": 0.0992,
    "fmt": "dec2",
    "rank": 17
+  },
+  {
+   "key": "cross_accuracy",
+   "label": "Flankenquote",
+   "value": 0.2302,
+   "fmt": "pct",
+   "rank": 16
   },
   {
    "key": "xg_setplay_pg",
@@ -236,14 +243,14 @@
     "label": "Lange Bälle angekommen",
     "value": 0.4513,
     "fmt": "pct",
-    "rank": 7
+    "rank": 6
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
     "value": 0.2302,
     "fmt": "pct",
-    "rank": 15
+    "rank": 16
    },
    {
     "key": "field_tilt",
@@ -302,7 +309,7 @@
     "label": "Tore pro Spiel",
     "value": 1.6364,
     "fmt": "dec2",
-    "rank": 8
+    "rank": 9
    },
    {
     "key": "xg_pg",
@@ -330,7 +337,7 @@
     "label": "Tore minus xG",
     "value": 1.54,
     "fmt": "signed1",
-    "rank": 6
+    "rank": 5
    }
   ]
  },

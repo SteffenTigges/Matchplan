@@ -42,7 +42,7 @@
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
       "value": 2.8,
       "fmt": "dec1",
-      "rank": 18
+      "rank": 17
      }
     ]
    }
@@ -61,29 +61,29 @@
   {
    "key": "cross_accuracy",
    "label": "Flankenquote",
-   "value": 0.2096,
+   "value": 0.2084,
    "fmt": "pct",
-   "rank": 18
-  },
-  {
-   "key": "won_att3_pg",
-   "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-   "value": 2.8,
-   "fmt": "dec1",
    "rank": 18
   },
   {
    "key": "box_touches_pg",
    "label": "Ballaktionen im gegn. Strafraum pro Spiel",
-   "value": 20.6667,
+   "value": 20.5833,
    "fmt": "dec1",
    "rank": 17
   },
   {
    "key": "inside_box_share",
    "label": "Anteil Schüsse aus dem Strafraum",
-   "value": 0.6207,
+   "value": 0.6138,
    "fmt": "pct",
+   "rank": 17
+  },
+  {
+   "key": "won_att3_pg",
+   "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+   "value": 2.8,
+   "fmt": "dec1",
    "rank": 17
   }
  ],
@@ -95,7 +95,7 @@
     {
      "key": "aerial_rate",
      "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4615,
+     "value": 0.4604,
      "fmt": "pct",
      "rank": 17
     }
@@ -110,7 +110,7 @@
     {
      "key": "aerial_rate",
      "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4615,
+     "value": 0.4604,
      "fmt": "pct",
      "rank": 17
     }
@@ -129,7 +129,7 @@
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.7835,
+    "value": 0.7838,
     "fmt": "pct",
     "rank": 15
    },
@@ -143,48 +143,48 @@
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4314,
+    "value": 0.425,
     "fmt": "pct",
     "rank": 11
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2096,
+    "value": 0.2084,
     "fmt": "pct",
     "rank": 18
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.3893,
+    "value": 0.3878,
     "fmt": "pct",
     "rank": 16
    }
   ],
   "zones": {
    "left": 34.9,
-   "center": 25.5,
-   "right": 39.6
+   "center": 25.6,
+   "right": 39.5
   }
  },
  "scoring": {
   "situations": {
    "Spielaufbau": {
     "goals": 7,
-    "xg": 8.27,
-    "shots": 77,
+    "xg": 8.67,
+    "shots": 78,
     "share": 0.583
    },
    "Konter": {
     "goals": 1,
-    "xg": 1.68,
-    "shots": 14,
+    "xg": 1.66,
+    "shots": 13,
     "share": 0.083
    },
    "Standard": {
     "goals": 3,
-    "xg": 4.04,
+    "xg": 4.07,
     "shots": 52,
     "share": 0.25
    },
@@ -204,7 +204,7 @@
    4
   ],
   "goals": 12,
-  "inside_box": 0.634,
+  "inside_box": 0.628,
   "metrics": [
    {
     "key": "goals_pg",
@@ -216,7 +216,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.2917,
+    "value": 1.3258,
     "fmt": "dec2",
     "rank": 16
    },
@@ -230,14 +230,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1069,
+    "value": 0.1097,
     "fmt": "dec2",
     "rank": 12
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -3.5,
+    "value": -3.91,
     "fmt": "signed1",
     "rank": 13
    }
@@ -247,19 +247,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 17,
-    "xg": 12.96,
+    "xg": 13.53,
     "shots": 134,
     "share": 0.739
    },
    "Konter": {
     "goals": 2,
-    "xg": 2.57,
+    "xg": 2.59,
     "shots": 16,
     "share": 0.087
    },
    "Standard": {
     "goals": 4,
-    "xg": 5.05,
+    "xg": 5.1,
     "shots": 66,
     "share": 0.174
    },
@@ -281,8 +281,8 @@
   "goals": 25,
   "opp_zones": {
    "left": 39.3,
-   "center": 27.2,
-   "right": 33.5
+   "center": 27.1,
+   "right": 33.6
   },
   "metrics": [
    {
@@ -295,9 +295,9 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.71,
+    "value": 1.7625,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 10
    },
    {
     "key": "shots_against_pg",
@@ -309,7 +309,7 @@
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 2.9167,
+    "value": 2.8333,
     "fmt": "dec1",
     "rank": 9
    },
@@ -327,14 +327,14 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.34,
+    "value": 0.3425,
     "fmt": "dec2",
     "rank": 13
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.4208,
+    "value": 0.4258,
     "fmt": "dec2",
     "rank": 10
    },
@@ -355,12 +355,12 @@
    "id": 1025462,
    "name": "Fábio Vieira",
    "pos": "RW",
-   "minutes": 467,
+   "minutes": 466,
    "goals": 1,
    "assists": 0,
-   "rating": 6.74,
-   "xg90": 0.61,
-   "xa90": 0.18,
+   "rating": 6.73,
+   "xg90": 0.62,
+   "xa90": 0.17,
    "why": [
     "Gelbe Karten (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
@@ -373,7 +373,7 @@
    "minutes": 806,
    "goals": 1,
    "assists": 5,
-   "rating": 7.19,
+   "rating": 7.2,
    "xg90": 0.1,
    "xa90": 0.32,
    "why": [
@@ -404,7 +404,7 @@
    "goals": 2,
    "assists": 0,
    "rating": 6.66,
-   "xg90": 0.22,
+   "xg90": 0.25,
    "xa90": 0.06,
    "why": [
     "Gefoult worden (100. Perzentil)",
@@ -419,7 +419,7 @@
    "goals": 0,
    "assists": 0,
    "rating": 6.57,
-   "xg90": 0.1,
+   "xg90": 0.11,
    "xa90": 0.08,
    "why": [
     "Ballverluste im Zweikampf (100. Perzentil)",
@@ -431,19 +431,19 @@
   "Angriff": {
    "id": 1025462,
    "name": "Fábio Vieira",
-   "rating": 6.74,
-   "minutes": 467
+   "rating": 6.73,
+   "minutes": 466
   },
   "Mittelfeld": {
    "id": 1133381,
    "name": "Albert Grønbæk",
-   "rating": 7.19,
+   "rating": 7.2,
    "minutes": 806
   },
   "Abwehr": {
    "id": 1287871,
    "name": "Zakaria El Ouahdi",
-   "rating": 6.83,
+   "rating": 6.82,
    "minutes": 719
   }
  },
@@ -511,7 +511,7 @@
   {
    "id": 1025462,
    "name": "Fábio Vieira",
-   "minutes": 134,
+   "minutes": 133,
    "full": false
   },
   {

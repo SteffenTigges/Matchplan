@@ -32,7 +32,7 @@
      {
       "key": "won_att3_pg",
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-      "value": 2.9,
+      "value": 2.8,
       "fmt": "dec1",
       "rank": 17
      }
@@ -92,7 +92,7 @@
   {
    "key": "won_att3_pg",
    "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-   "value": 2.9,
+   "value": 2.8,
    "fmt": "dec1",
    "rank": 17
   }
@@ -112,19 +112,6 @@
    ]
   },
   {
-   "key": "aerial",
-   "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
-   "evidence": [
-    {
-     "key": "aerial_rate",
-     "label": "Luftzweikämpfe gewonnen",
-     "value": 0.497,
-     "fmt": "pct",
-     "rank": 13
-    }
-   ]
-  },
-  {
    "key": "depth",
    "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
    "evidence": [
@@ -133,6 +120,19 @@
      "label": "Zugelassene Großchancen pro Spiel",
      "value": 3.3333,
      "fmt": "dec1",
+     "rank": 14
+    }
+   ]
+  },
+  {
+   "key": "aerial",
+   "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
+   "evidence": [
+    {
+     "key": "aerial_rate",
+     "label": "Luftzweikämpfe gewonnen",
+     "value": 0.4956,
+     "fmt": "pct",
      "rank": 13
     }
    ]
@@ -153,19 +153,6 @@
    ]
   },
   {
-   "key": "aerial",
-   "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
-   "evidence": [
-    {
-     "key": "aerial_rate",
-     "label": "Luftzweikämpfe gewonnen",
-     "value": 0.497,
-     "fmt": "pct",
-     "rank": 13
-    }
-   ]
-  },
-  {
    "key": "depth",
    "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
    "evidence": [
@@ -174,6 +161,19 @@
      "label": "Zugelassene Großchancen pro Spiel",
      "value": 3.3333,
      "fmt": "dec1",
+     "rank": 14
+    }
+   ]
+  },
+  {
+   "key": "aerial",
+   "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
+   "evidence": [
+    {
+     "key": "aerial_rate",
+     "label": "Luftzweikämpfe gewonnen",
+     "value": 0.4956,
+     "fmt": "pct",
      "rank": 13
     }
    ]
@@ -191,23 +191,23 @@
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.7999,
+    "value": 0.7996,
     "fmt": "pct",
     "rank": 12
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3741,
+    "value": 0.3742,
     "fmt": "pct",
     "rank": 11
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4134,
+    "value": 0.414,
     "fmt": "pct",
-    "rank": 15
+    "rank": 14
    },
    {
     "key": "cross_accuracy",
@@ -221,7 +221,7 @@
     "label": "Field Tilt",
     "value": 0.4679,
     "fmt": "pct",
-    "rank": 12
+    "rank": 11
    }
   ],
   "zones": {
@@ -234,13 +234,13 @@
   "situations": {
    "Spielaufbau": {
     "goals": 11,
-    "xg": 13.46,
+    "xg": 13.53,
     "shots": 121,
     "share": 0.423
    },
    "Konter": {
     "goals": 3,
-    "xg": 4.0,
+    "xg": 4.04,
     "shots": 26,
     "share": 0.115
    },
@@ -278,7 +278,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 2.1417,
+    "value": 2.1517,
     "fmt": "dec2",
     "rank": 4
    },
@@ -292,14 +292,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1224,
+    "value": 0.123,
     "fmt": "dec2",
-    "rank": 3
+    "rank": 4
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 3.3,
+    "value": 3.18,
     "fmt": "signed1",
     "rank": 3
    }
@@ -309,7 +309,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 15,
-    "xg": 16.2,
+    "xg": 16.35,
     "shots": 119,
     "share": 0.714
    },
@@ -357,7 +357,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 2.2033,
+    "value": 2.215,
     "fmt": "dec2",
     "rank": 15
    },
@@ -373,7 +373,7 @@
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 3.3333,
     "fmt": "dec1",
-    "rank": 13
+    "rank": 14
    },
    {
     "key": "clean_sheets",
@@ -435,7 +435,7 @@
    "minutes": 665,
    "goals": 2,
    "assists": 1,
-   "rating": 7.09,
+   "rating": 7.08,
    "xg90": 0.59,
    "xa90": 0.22,
    "why": [
@@ -465,8 +465,8 @@
    "minutes": 689,
    "goals": 1,
    "assists": 0,
-   "rating": 7.34,
-   "xg90": 0.13,
+   "rating": 7.33,
+   "xg90": 0.14,
    "xa90": 0.39,
    "why": [
     "Großchancen vorbereitet (100. Perzentil)",
@@ -480,7 +480,7 @@
    "minutes": 1073,
    "goals": 3,
    "assists": 6,
-   "rating": 7.9,
+   "rating": 7.89,
    "xg90": 0.13,
    "xa90": 0.24,
    "why": [
@@ -505,7 +505,7 @@
   "Mittelfeld": {
    "id": 1161211,
    "name": "Fabian Rieder",
-   "rating": 7.9,
+   "rating": 7.89,
    "minutes": 1073
   }
  },

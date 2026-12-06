@@ -29,9 +29,9 @@
    1
   ],
   "probs": [
-   0.4441,
-   0.2334,
-   0.3226
+   0.4429,
+   0.2353,
+   0.3218
   ]
  },
  "strengths": [
@@ -86,6 +86,19 @@
      "rank": 13
     }
    ]
+  },
+  {
+   "key": "depth",
+   "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
+   "evidence": [
+    {
+     "key": "big_chances_against_pg",
+     "label": "Zugelassene Großchancen pro Spiel",
+     "value": 3.2727,
+     "fmt": "dec1",
+     "rank": 13
+    }
+   ]
   }
  ],
  "findings": [
@@ -103,6 +116,19 @@
    ]
   },
   {
+   "key": "depth",
+   "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
+   "evidence": [
+    {
+     "key": "big_chances_against_pg",
+     "label": "Zugelassene Großchancen pro Spiel",
+     "value": 3.2727,
+     "fmt": "dec1",
+     "rank": 13
+    }
+   ]
+  },
+  {
    "key": "strength",
    "text": "Stark: Flankenquote (Platz 2)",
    "evidence": [
@@ -112,19 +138,6 @@
      "value": 0.3119,
      "fmt": "pct",
      "rank": 2
-    }
-   ]
-  },
-  {
-   "key": "strength",
-   "text": "Stark: Gegentore minus zugelassene xG (Platz 3)",
-   "evidence": [
-    {
-     "key": "against_minus_xga",
-     "label": "Gegentore minus zugelassene xG",
-     "value": -6.59,
-     "fmt": "signed1",
-     "rank": 3
     }
    ]
   }
@@ -143,7 +156,7 @@
     "label": "Passquote",
     "value": 0.8227,
     "fmt": "pct",
-    "rank": 8
+    "rank": 7
    },
    {
     "key": "opp_half_share",
@@ -244,7 +257,7 @@
     "label": "xG pro Schuss",
     "value": 0.1213,
     "fmt": "dec2",
-    "rank": 5
+    "rank": 6
    },
    {
     "key": "goals_minus_xg",
@@ -323,7 +336,7 @@
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 3.2727,
     "fmt": "dec1",
-    "rank": 12
+    "rank": 13
    },
    {
     "key": "clean_sheets",
@@ -355,7 +368,7 @@
     "label": "Ecken pro Spiel",
     "value": 5.8182,
     "fmt": "dec1",
-    "rank": 4
+    "rank": 5
    }
   ],
   "goals_for": 4,
