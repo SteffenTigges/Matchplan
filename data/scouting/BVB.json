@@ -68,7 +68,7 @@
      {
       "key": "opp_half_share",
       "label": "Anteil Pässe in der gegn. Hälfte",
-      "value": 0.4536,
+      "value": 0.4537,
       "fmt": "pct",
       "rank": 2
      }
@@ -86,9 +86,9 @@
    1
   ],
   "probs": [
-   0.4852,
-   0.2343,
-   0.2805
+   0.488,
+   0.235,
+   0.277
   ]
  },
  "strengths": [
@@ -109,14 +109,14 @@
   {
    "key": "against_minus_xga",
    "label": "Gegentore minus zugelassene xG",
-   "value": -8.96,
+   "value": -8.75,
    "fmt": "signed1",
    "rank": 1
   },
   {
    "key": "points_minus_xpoints",
    "label": "Punkte minus xPunkte",
-   "value": 8.1984,
+   "value": 8.0028,
    "fmt": "signed1",
    "rank": 1
   }
@@ -125,7 +125,7 @@
   {
    "key": "cross_accuracy",
    "label": "Flankenquote",
-   "value": 0.2254,
+   "value": 0.227,
    "fmt": "pct",
    "rank": 17
   },
@@ -173,19 +173,6 @@
      "rank": 3
     }
    ]
-  },
-  {
-   "key": "setpieces",
-   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
-   "evidence": [
-    {
-     "key": "xga_setplay_pg",
-     "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.46,
-     "fmt": "dec2",
-     "rank": 13
-    }
-   ]
   }
  ],
  "findings": [
@@ -219,15 +206,15 @@
    ]
   },
   {
-   "key": "setpieces",
-   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
+   "key": "strength",
+   "text": "Stark: Gegentore pro Spiel (Platz 1)",
    "evidence": [
     {
-     "key": "xga_setplay_pg",
-     "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.46,
+     "key": "against_pg",
+     "label": "Gegentore pro Spiel",
+     "value": 0.75,
      "fmt": "dec2",
-     "rank": 13
+     "rank": 1
     }
    ]
   }
@@ -244,28 +231,28 @@
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8409,
+    "value": 0.8415,
     "fmt": "pct",
     "rank": 4
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.4536,
+    "value": 0.4537,
     "fmt": "pct",
     "rank": 2
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4492,
+    "value": 0.4471,
     "fmt": "pct",
     "rank": 7
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2254,
+    "value": 0.227,
     "fmt": "pct",
     "rank": 17
    },
@@ -338,7 +325,7 @@
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 2.4167,
+    "value": 2.5,
     "fmt": "dec1",
     "rank": 13
    },
@@ -362,7 +349,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 4,
-    "xg": 10.29,
+    "xg": 10.28,
     "shots": 101,
     "share": 0.444
    },
@@ -374,7 +361,7 @@
    },
    "Standard": {
     "goals": 4,
-    "xg": 5.62,
+    "xg": 5.38,
     "shots": 51,
     "share": 0.444
    },
@@ -396,8 +383,8 @@
   "goals": 9,
   "opp_zones": {
    "left": 39.2,
-   "center": 28.0,
-   "right": 32.8
+   "center": 28.1,
+   "right": 32.7
   },
   "metrics": [
    {
@@ -410,7 +397,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.4967,
+    "value": 1.4792,
     "fmt": "dec2",
     "rank": 3
    },
@@ -449,9 +436,9 @@
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.46,
+    "value": 0.4433,
     "fmt": "dec2",
-    "rank": 13
+    "rank": 10
    },
    {
     "key": "corners_pg",
@@ -488,7 +475,7 @@
    "minutes": 814,
    "goals": 2,
    "assists": 4,
-   "rating": 7.12,
+   "rating": 7.13,
    "xg90": 0.35,
    "xa90": 0.24,
    "why": [
@@ -518,7 +505,7 @@
    "minutes": 524,
    "goals": 3,
    "assists": 2,
-   "rating": 6.88,
+   "rating": 6.89,
    "xg90": 0.38,
    "xa90": 0.09,
    "why": [
@@ -533,7 +520,7 @@
    "minutes": 686,
    "goals": 0,
    "assists": 1,
-   "rating": 7.18,
+   "rating": 7.19,
    "xg90": 0.05,
    "xa90": 0.28,
    "why": [
@@ -558,7 +545,7 @@
   "Mittelfeld": {
    "id": 966019,
    "name": "Felix Nmecha",
-   "rating": 7.66,
+   "rating": 7.64,
    "minutes": 929
   }
  },

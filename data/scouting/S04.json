@@ -50,16 +50,16 @@
    1
   ],
   "probs": [
-   0.6569,
-   0.1948,
-   0.1483
+   0.6591,
+   0.1949,
+   0.146
   ]
  },
  "strengths": [
   {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
-   "value": 21.0,
+   "value": 21.1667,
    "fmt": "dec1",
    "rank": 1
   },
@@ -110,7 +110,7 @@
   {
    "key": "xgot_pg",
    "label": "xGOT pro Spiel",
-   "value": 0.9042,
+   "value": 0.9033,
    "fmt": "dec2",
    "rank": 18
   }
@@ -123,7 +123,7 @@
     {
      "key": "big_chances_against_pg",
      "label": "Zugelassene Großchancen pro Spiel",
-     "value": 4.75,
+     "value": 4.8333,
      "fmt": "dec1",
      "rank": 18
     }
@@ -152,7 +152,7 @@
     {
      "key": "aerial_rate",
      "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4798,
+     "value": 0.482,
      "fmt": "pct",
      "rank": 14
     }
@@ -178,7 +178,7 @@
     {
      "key": "big_chances_against_pg",
      "label": "Zugelassene Großchancen pro Spiel",
-     "value": 4.75,
+     "value": 4.8333,
      "fmt": "dec1",
      "rank": 18
     }
@@ -207,7 +207,7 @@
     {
      "key": "aerial_rate",
      "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4798,
+     "value": 0.482,
      "fmt": "pct",
      "rank": 14
     }
@@ -226,21 +226,21 @@
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.7327,
+    "value": 0.7325,
     "fmt": "pct",
     "rank": 18
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3389,
+    "value": 0.3391,
     "fmt": "pct",
     "rank": 15
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.3457,
+    "value": 0.3428,
     "fmt": "pct",
     "rank": 18
    },
@@ -261,15 +261,15 @@
   ],
   "zones": {
    "left": 37.3,
-   "center": 29.3,
-   "right": 33.3
+   "center": 29.4,
+   "right": 33.2
   }
  },
  "scoring": {
   "situations": {
    "Spielaufbau": {
     "goals": 3,
-    "xg": 6.18,
+    "xg": 6.16,
     "shots": 70,
     "share": 0.5
    },
@@ -281,7 +281,7 @@
    },
    "Standard": {
     "goals": 2,
-    "xg": 5.47,
+    "xg": 5.23,
     "shots": 49,
     "share": 0.333
    },
@@ -313,7 +313,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.2533,
+    "value": 1.2358,
     "fmt": "dec2",
     "rank": 17
    },
@@ -327,14 +327,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1052,
+    "value": 0.1037,
     "fmt": "dec2",
     "rank": 15
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -9.04,
+    "value": -8.83,
     "fmt": "signed1",
     "rank": 18
    }
@@ -406,7 +406,7 @@
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 4.75,
+    "value": 4.8333,
     "fmt": "dec1",
     "rank": 18
    },
@@ -424,7 +424,7 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.4275,
+    "value": 0.4108,
     "fmt": "dec2",
     "rank": 9
    },
@@ -456,8 +456,8 @@
    "goals": 1,
    "assists": 1,
    "rating": 6.39,
-   "xg90": 0.63,
-   "xa90": 0.12,
+   "xg90": 0.6,
+   "xa90": 0.13,
    "why": [
     "Luftzweikämpfe gewonnen (100. Perzentil)",
     "Gelbe Karten (100. Perzentil)"
@@ -500,7 +500,7 @@
    "minutes": 781,
    "goals": 1,
    "assists": 1,
-   "rating": 6.98,
+   "rating": 6.96,
    "xg90": 0.16,
    "xa90": 0.08,
    "why": [
@@ -515,7 +515,7 @@
    "minutes": 549,
    "goals": 0,
    "assists": 0,
-   "rating": 6.5,
+   "rating": 6.49,
    "xg90": 0.04,
    "xa90": 0.19,
    "why": [
@@ -540,7 +540,7 @@
   "Mittelfeld": {
    "id": 469763,
    "name": "Kenan Karaman",
-   "rating": 6.98,
+   "rating": 6.96,
    "minutes": 781
   }
  },
