@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T17:10:22+00:00",
+ "updated_at": "2026-12-08T16:50:47+00:00",
  "calibration": {
   "home": 1.7386,
   "away": 1.4575,
@@ -10,76 +10,76 @@
  },
  "elo": {
   "FCU": {
-   "elo": 1452,
+   "elo": 1441,
    "rank": 17
   },
   "VFB": {
-   "elo": 1661,
+   "elo": 1637,
    "rank": 5
   },
   "FCB": {
-   "elo": 1896,
+   "elo": 1897,
    "rank": 1
   },
   "SVW": {
-   "elo": 1536,
-   "rank": 10
+   "elo": 1529,
+   "rank": 11
   },
   "FCA": {
-   "elo": 1558,
+   "elo": 1567,
    "rank": 8
   },
   "BVB": {
-   "elo": 1766,
+   "elo": 1770,
    "rank": 2
   },
   "M05": {
-   "elo": 1532,
-   "rank": 11
+   "elo": 1555,
+   "rank": 9
   },
   "SGE": {
-   "elo": 1579,
+   "elo": 1586,
    "rank": 7
   },
   "S04": {
-   "elo": 1415,
+   "elo": 1412,
    "rank": 18
   },
   "KOE": {
-   "elo": 1470,
-   "rank": 14
+   "elo": 1461,
+   "rank": 15
   },
   "HSV": {
-   "elo": 1487,
+   "elo": 1498,
    "rank": 12
   },
   "BMG": {
-   "elo": 1462,
-   "rank": 15
+   "elo": 1458,
+   "rank": 16
   },
   "B04": {
-   "elo": 1708,
+   "elo": 1712,
    "rank": 3
   },
   "SCF": {
-   "elo": 1621,
+   "elo": 1617,
    "rank": 6
   },
   "TSG": {
-   "elo": 1547,
-   "rank": 9
+   "elo": 1551,
+   "rank": 10
   },
   "RBL": {
-   "elo": 1693,
+   "elo": 1669,
    "rank": 4
   },
   "SCP": {
-   "elo": 1475,
-   "rank": 13
+   "elo": 1473,
+   "rank": 14
   },
   "SVE": {
-   "elo": 1459,
-   "rank": 16
+   "elo": 1483,
+   "rank": 13
   }
  },
  "elo_base": {
@@ -140,9 +140,9 @@
   "tendency_rate": 0.5556,
   "exact_rate": 0.0926,
   "brier": 0.5959,
-  "odds_matches": 99,
-  "brier_model_same": 0.5995,
-  "brier_odds": 0.5918,
+  "odds_matches": 108,
+  "brier_model_same": 0.5959,
+  "brier_odds": 0.5852,
   "by_matchday": [
    {
     "md": 1,
@@ -2327,7 +2327,8 @@
     ],
     "tendency": true,
     "exact": false,
-    "brier": 0.0541
+    "brier": 0.0541,
+    "brier_odds": 0.0625
    },
    {
     "id": 83256,
@@ -2347,7 +2348,8 @@
     ],
     "tendency": false,
     "exact": false,
-    "brier": 1.4738
+    "brier": 1.4738,
+    "brier_odds": 0.9581
    },
    {
     "id": 83257,
@@ -2367,7 +2369,8 @@
     ],
     "tendency": true,
     "exact": false,
-    "brier": 0.1626
+    "brier": 0.1626,
+    "brier_odds": 0.1481
    },
    {
     "id": 83258,
@@ -2387,7 +2390,8 @@
     ],
     "tendency": false,
     "exact": false,
-    "brier": 0.9279
+    "brier": 0.9279,
+    "brier_odds": 0.9042
    },
    {
     "id": 83260,
@@ -2407,7 +2411,8 @@
     ],
     "tendency": true,
     "exact": false,
-    "brier": 0.3217
+    "brier": 0.3217,
+    "brier_odds": 0.4046
    },
    {
     "id": 83261,
@@ -2427,7 +2432,8 @@
     ],
     "tendency": true,
     "exact": false,
-    "brier": 0.6174
+    "brier": 0.6174,
+    "brier_odds": 0.6949
    },
    {
     "id": 83259,
@@ -2447,7 +2453,8 @@
     ],
     "tendency": true,
     "exact": true,
-    "brier": 0.4006
+    "brier": 0.4006,
+    "brier_odds": 0.4276
    },
    {
     "id": 83262,
@@ -2467,7 +2474,8 @@
     ],
     "tendency": false,
     "exact": false,
-    "brier": 0.6141
+    "brier": 0.6141,
+    "brier_odds": 0.2785
    },
    {
     "id": 83263,
@@ -2487,7 +2495,8 @@
     ],
     "tendency": true,
     "exact": false,
-    "brier": 0.4367
+    "brier": 0.4367,
+    "brier_odds": 0.7298
    }
   ]
  }
