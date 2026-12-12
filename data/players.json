@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T20:58:31+00:00",
+ "updated_at": "2026-12-12T02:26:22+00:00",
  "players": [
   {
    "id": 1899791,
@@ -305,6 +305,17 @@
    "team_name": "Borussia Mönchengladbach II",
    "pos": null,
    "age": 30,
+   "minutes": 6,
+   "apps": 1,
+   "rating": null
+  },
+  {
+   "id": 2422581,
+   "name": "Jannes von Diczelski",
+   "team": null,
+   "team_name": "Hamburger SV U19",
+   "pos": null,
+   "age": 17,
    "minutes": 6,
    "apps": 1,
    "rating": null
@@ -909,7 +920,7 @@
    "team": "BVB",
    "team_name": "Borussia Dortmund",
    "pos": "GK",
-   "age": 28,
+   "age": 29,
    "minutes": 1080,
    "apps": 12,
    "rating": 7.49
@@ -1656,7 +1667,7 @@
    "name": "Janik Haberer",
    "team": "FCU",
    "team_name": "Union Berlin",
-   "pos": "RB",
+   "pos": "RWB",
    "age": 32,
    "minutes": 794,
    "apps": 12,
@@ -1878,9 +1889,9 @@
    "team_name": "Hamburger SV",
    "pos": "GK",
    "age": 34,
-   "minutes": 1080,
-   "apps": 12,
-   "rating": 6.7
+   "minutes": 1170,
+   "apps": 13,
+   "rating": 6.56
   },
   {
    "id": 1049679,
@@ -1889,9 +1900,42 @@
    "team_name": "Hamburger SV",
    "pos": "LB",
    "age": 24,
-   "minutes": 971,
-   "apps": 11,
-   "rating": 6.57
+   "minutes": 1061,
+   "apps": 12,
+   "rating": 6.51
+  },
+  {
+   "id": 1133381,
+   "name": "Albert Grønbæk",
+   "team": "HSV",
+   "team_name": "Hamburger SV",
+   "pos": "AM",
+   "age": 25,
+   "minutes": 896,
+   "apps": 12,
+   "rating": 7.24
+  },
+  {
+   "id": 922892,
+   "name": "Sebastiaan Bornauw",
+   "team": "HSV",
+   "team_name": "Hamburger SV",
+   "pos": "CB",
+   "age": 27,
+   "minutes": 893,
+   "apps": 10,
+   "rating": 6.67
+  },
+  {
+   "id": 1324082,
+   "name": "Martin Adeline",
+   "team": "HSV",
+   "team_name": "Hamburger SV",
+   "pos": "AM",
+   "age": 23,
+   "minutes": 835,
+   "apps": 12,
+   "rating": 6.94
   },
   {
    "id": 1202595,
@@ -1905,48 +1949,15 @@
    "rating": 6.8
   },
   {
-   "id": 922892,
-   "name": "Sebastiaan Bornauw",
-   "team": "HSV",
-   "team_name": "Hamburger SV",
-   "pos": "CB",
-   "age": 27,
-   "minutes": 809,
-   "apps": 9,
-   "rating": 6.63
-  },
-  {
-   "id": 1133381,
-   "name": "Albert Grønbæk",
-   "team": "HSV",
-   "team_name": "Hamburger SV",
-   "pos": "AM",
-   "age": 25,
-   "minutes": 806,
-   "apps": 11,
-   "rating": 7.2
-  },
-  {
-   "id": 1324082,
-   "name": "Martin Adeline",
-   "team": "HSV",
-   "team_name": "Hamburger SV",
-   "pos": "AM",
-   "age": 23,
-   "minutes": 770,
-   "apps": 11,
-   "rating": 6.94
-  },
-  {
    "id": 1287871,
    "name": "Zakaria El Ouahdi",
    "team": "HSV",
    "team_name": "Hamburger SV",
    "pos": "RB",
    "age": 24,
-   "minutes": 719,
-   "apps": 10,
-   "rating": 6.82
+   "minutes": 809,
+   "apps": 11,
+   "rating": 6.83
   },
   {
    "id": 1018564,
@@ -1955,9 +1966,9 @@
    "team_name": "Hamburger SV",
    "pos": "CB",
    "age": 28,
-   "minutes": 641,
-   "apps": 8,
-   "rating": 6.66
+   "minutes": 731,
+   "apps": 9,
+   "rating": 6.6
   },
   {
    "id": 644459,
@@ -1966,20 +1977,9 @@
    "team_name": "Hamburger SV",
    "pos": "ST",
    "age": 28,
-   "minutes": 547,
-   "apps": 9,
-   "rating": 6.43
-  },
-  {
-   "id": 901495,
-   "name": "Albert Sambi Lokonga",
-   "team": "HSV",
-   "team_name": "Hamburger SV",
-   "pos": "DM",
-   "age": 27,
-   "minutes": 512,
-   "apps": 7,
-   "rating": 6.8
+   "minutes": 572,
+   "apps": 10,
+   "rating": 6.42
   },
   {
    "id": 1025462,
@@ -1988,16 +1988,38 @@
    "team_name": "Hamburger SV",
    "pos": "RW",
    "age": 26,
-   "minutes": 466,
-   "apps": 9,
-   "rating": 6.73
+   "minutes": 556,
+   "apps": 10,
+   "rating": 6.85
+  },
+  {
+   "id": 901495,
+   "name": "Albert Sambi Lokonga",
+   "team": "HSV",
+   "team_name": "Hamburger SV",
+   "pos": "DM",
+   "age": 27,
+   "minutes": 518,
+   "apps": 8,
+   "rating": 6.8
+  },
+  {
+   "id": 885005,
+   "name": "Terem Moffi",
+   "team": "HSV",
+   "team_name": "Hamburger SV",
+   "pos": "ST",
+   "age": 27,
+   "minutes": 411,
+   "apps": 13,
+   "rating": 6.18
   },
   {
    "id": 759817,
    "name": "Miro Muheim",
    "team": "HSV",
    "team_name": "Hamburger SV",
-   "pos": "LWB",
+   "pos": "LM",
    "age": 28,
    "minutes": 409,
    "apps": 6,
@@ -2026,15 +2048,26 @@
    "rating": 6.03
   },
   {
-   "id": 885005,
-   "name": "Terem Moffi",
+   "id": 1644278,
+   "name": "Alexander Røssing",
+   "team": "HSV",
+   "team_name": "Hamburger SV",
+   "pos": "CM",
+   "age": 19,
+   "minutes": 352,
+   "apps": 8,
+   "rating": 6.79
+  },
+  {
+   "id": 1576487,
+   "name": "Otto Stange",
    "team": "HSV",
    "team_name": "Hamburger SV",
    "pos": "ST",
-   "age": 27,
-   "minutes": 386,
-   "apps": 12,
-   "rating": 6.21
+   "age": 19,
+   "minutes": 307,
+   "apps": 10,
+   "rating": 6.16
   },
   {
    "id": 266527,
@@ -2048,26 +2081,15 @@
    "rating": 6.92
   },
   {
-   "id": 1644278,
-   "name": "Alexander Røssing",
+   "id": 1066260,
+   "name": "Mario Vušković",
    "team": "HSV",
    "team_name": "Hamburger SV",
-   "pos": "CM",
-   "age": 19,
-   "minutes": 268,
-   "apps": 7,
-   "rating": 6.93
-  },
-  {
-   "id": 1576487,
-   "name": "Otto Stange",
-   "team": "HSV",
-   "team_name": "Hamburger SV",
-   "pos": "ST",
-   "age": 19,
-   "minutes": 242,
-   "apps": 9,
-   "rating": 6.13
+   "pos": "CB",
+   "age": 25,
+   "minutes": 270,
+   "apps": 3,
+   "rating": 6.82
   },
   {
    "id": 1283407,
@@ -2079,17 +2101,6 @@
    "minutes": 208,
    "apps": 4,
    "rating": 6.72
-  },
-  {
-   "id": 1066260,
-   "name": "Mario Vušković",
-   "team": "HSV",
-   "team_name": "Hamburger SV",
-   "pos": "CB",
-   "age": 25,
-   "minutes": 180,
-   "apps": 2,
-   "rating": 7.13
   },
   {
    "id": 763998,
@@ -2184,7 +2195,7 @@
    "name": "Borna Sosa",
    "team": "KOE",
    "team_name": "1. FC Köln",
-   "pos": "LWB",
+   "pos": "LB",
    "age": 28,
    "minutes": 746,
    "apps": 9,
@@ -2868,9 +2879,9 @@
    "team_name": "Schalke 04",
    "pos": "CB",
    "age": 30,
-   "minutes": 1043,
-   "apps": 12,
-   "rating": 7.03
+   "minutes": 1133,
+   "apps": 13,
+   "rating": 7.13
   },
   {
    "id": 287894,
@@ -2879,9 +2890,9 @@
    "team_name": "Schalke 04",
    "pos": "GK",
    "age": 33,
-   "minutes": 1042,
-   "apps": 12,
-   "rating": 7.16
+   "minutes": 1132,
+   "apps": 13,
+   "rating": 7.23
   },
   {
    "id": 794619,
@@ -2890,9 +2901,9 @@
    "team_name": "Schalke 04",
    "pos": "CB",
    "age": 29,
-   "minutes": 1036,
-   "apps": 12,
-   "rating": 7.12
+   "minutes": 1126,
+   "apps": 13,
+   "rating": 7.13
   },
   {
    "id": 1249185,
@@ -2901,9 +2912,9 @@
    "team_name": "Schalke 04",
    "pos": "DM",
    "age": 24,
-   "minutes": 943,
-   "apps": 11,
-   "rating": 6.83
+   "minutes": 1033,
+   "apps": 12,
+   "rating": 6.94
   },
   {
    "id": 1047664,
@@ -2923,9 +2934,9 @@
    "team_name": "Schalke 04",
    "pos": "AM",
    "age": 32,
-   "minutes": 781,
-   "apps": 10,
-   "rating": 6.96
+   "minutes": 857,
+   "apps": 11,
+   "rating": 7.08
   },
   {
    "id": 1155066,
@@ -2939,48 +2950,15 @@
    "rating": 6.55
   },
   {
-   "id": 785739,
-   "name": "Timo Becker",
-   "team": "S04",
-   "team_name": "Schalke 04",
-   "pos": "RB",
-   "age": 29,
-   "minutes": 606,
-   "apps": 8,
-   "rating": 7.18
-  },
-  {
    "id": 518346,
    "name": "Robin Gosens",
    "team": "S04",
    "team_name": "Schalke 04",
    "pos": "LB",
    "age": 32,
-   "minutes": 596,
-   "apps": 10,
-   "rating": 6.79
-  },
-  {
-   "id": 861668,
-   "name": "Dejan Ljubičić",
-   "team": "S04",
-   "team_name": "Schalke 04",
-   "pos": "RW",
-   "age": 29,
-   "minutes": 555,
-   "apps": 8,
-   "rating": 6.61
-  },
-  {
-   "id": 882163,
-   "name": "Chukwubuike Adamu",
-   "team": "S04",
-   "team_name": "Schalke 04",
-   "pos": "ST",
-   "age": 25,
-   "minutes": 551,
-   "apps": 10,
-   "rating": 6.39
+   "minutes": 677,
+   "apps": 11,
+   "rating": 6.93
   },
   {
    "id": 1659420,
@@ -2989,9 +2967,53 @@
    "team_name": "Schalke 04",
    "pos": "LWB",
    "age": 21,
-   "minutes": 549,
-   "apps": 10,
-   "rating": 6.49
+   "minutes": 639,
+   "apps": 11,
+   "rating": 6.56
+  },
+  {
+   "id": 861668,
+   "name": "Dejan Ljubičić",
+   "team": "S04",
+   "team_name": "Schalke 04",
+   "pos": "RW",
+   "age": 29,
+   "minutes": 631,
+   "apps": 9,
+   "rating": 6.68
+  },
+  {
+   "id": 785739,
+   "name": "Timo Becker",
+   "team": "S04",
+   "team_name": "Schalke 04",
+   "pos": "RB",
+   "age": 29,
+   "minutes": 620,
+   "apps": 9,
+   "rating": 7.08
+  },
+  {
+   "id": 882163,
+   "name": "Chukwubuike Adamu",
+   "team": "S04",
+   "team_name": "Schalke 04",
+   "pos": "ST",
+   "age": 25,
+   "minutes": 576,
+   "apps": 11,
+   "rating": 6.39
+  },
+  {
+   "id": 620026,
+   "name": "Hwang Hee-Chan",
+   "team": "S04",
+   "team_name": "Schalke 04",
+   "pos": "ST",
+   "age": 30,
+   "minutes": 531,
+   "apps": 11,
+   "rating": 6.67
   },
   {
    "id": 1040889,
@@ -3005,26 +3027,15 @@
    "rating": 6.9
   },
   {
-   "id": 620026,
-   "name": "Hwang Hee-Chan",
-   "team": "S04",
-   "team_name": "Schalke 04",
-   "pos": "ST",
-   "age": 30,
-   "minutes": 466,
-   "apps": 10,
-   "rating": 6.51
-  },
-  {
    "id": 860056,
    "name": "Moussa Sylla",
    "team": "S04",
    "team_name": "Schalke 04",
    "pos": "ST",
    "age": 27,
-   "minutes": 407,
-   "apps": 7,
-   "rating": 6.21
+   "minutes": 483,
+   "apps": 8,
+   "rating": 6.4
   },
   {
    "id": 1755657,
@@ -3033,9 +3044,9 @@
    "team_name": "Schalke 04",
    "pos": "CB",
    "age": 20,
-   "minutes": 336,
-   "apps": 7,
-   "rating": 6.63
+   "minutes": 426,
+   "apps": 8,
+   "rating": 6.68
   },
   {
    "id": 15403,
@@ -3044,9 +3055,9 @@
    "team_name": "Schalke 04",
    "pos": "ST",
    "age": 40,
-   "minutes": 297,
-   "apps": 10,
-   "rating": 6.18
+   "minutes": 311,
+   "apps": 11,
+   "rating": 6.22
   },
   {
    "id": 701149,
@@ -3066,8 +3077,8 @@
    "team_name": "Schalke 04",
    "pos": "RWB",
    "age": 25,
-   "minutes": 154,
-   "apps": 3,
+   "minutes": 163,
+   "apps": 4,
    "rating": 6.55
   },
   {
@@ -3088,9 +3099,9 @@
    "team_name": "Schalke 04",
    "pos": null,
    "age": 30,
-   "minutes": 57,
-   "apps": 3,
-   "rating": 6.52
+   "minutes": 71,
+   "apps": 4,
+   "rating": 6.32
   },
   {
    "id": 215159,
@@ -3142,7 +3153,7 @@
    "team": "SCF",
    "team_name": "Freiburg",
    "pos": "DM",
-   "age": 29,
+   "age": 30,
    "minutes": 1080,
    "apps": 12,
    "rating": 7.38
@@ -3702,7 +3713,7 @@
    "name": "Mario Götze",
    "team": "SGE",
    "team_name": "Eintracht Frankfurt",
-   "pos": "AM",
+   "pos": "CM",
    "age": 34,
    "minutes": 332,
    "apps": 9,

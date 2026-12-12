@@ -3,40 +3,65 @@
  "season": 2026,
  "matches": [
   {
-   "id": 83265,
-   "kickoff": "2026-12-12T14:30:00Z",
-   "home": "VFB",
-   "away": "FCU",
-   "finished": false,
-   "score": null,
-   "halftime": null,
-   "goals": []
-  },
-  {
-   "id": 83266,
-   "kickoff": "2026-12-13T16:30:00Z",
-   "home": "TSG",
-   "away": "FCB",
-   "finished": false,
-   "score": null,
-   "halftime": null,
-   "goals": []
-  },
-  {
    "id": 83269,
    "kickoff": "2026-12-11T19:30:00Z",
    "home": "HSV",
    "away": "S04",
-   "finished": false,
-   "score": null,
-   "halftime": null,
-   "goals": []
+   "finished": true,
+   "score": [
+    1,
+    3
+   ],
+   "halftime": [
+    0,
+    3
+   ],
+   "goals": [
+    {
+     "minute": 10,
+     "team": "S04",
+     "scorer": "K. Karaman",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 11,
+     "team": "S04",
+     "scorer": "M. Sylla",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 49,
+     "team": "S04",
+     "scorer": "Hee-Chan Hwang",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 83,
+     "team": "HSV",
+     "scorer": "S. Bornauw",
+     "penalty": false,
+     "own_goal": false
+    }
+   ]
   },
   {
    "id": 83264,
    "kickoff": "2026-12-12T14:30:00Z",
    "home": "BVB",
    "away": "FCA",
+   "finished": false,
+   "score": null,
+   "halftime": null,
+   "goals": []
+  },
+  {
+   "id": 83265,
+   "kickoff": "2026-12-12T14:30:00Z",
+   "home": "VFB",
+   "away": "FCU",
    "finished": false,
    "score": null,
    "halftime": null,
@@ -77,6 +102,16 @@
    "kickoff": "2026-12-13T14:30:00Z",
    "home": "M05",
    "away": "SCF",
+   "finished": false,
+   "score": null,
+   "halftime": null,
+   "goals": []
+  },
+  {
+   "id": 83266,
+   "kickoff": "2026-12-13T16:30:00Z",
+   "home": "TSG",
+   "away": "FCB",
    "finished": false,
    "score": null,
    "halftime": null,
