@@ -46,7 +46,7 @@
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
       "value": 2.8,
       "fmt": "dec1",
-      "rank": 17
+      "rank": 18
      }
     ]
    }
@@ -70,6 +70,13 @@
    "rank": 18
   },
   {
+   "key": "won_att3_pg",
+   "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+   "value": 2.8,
+   "fmt": "dec1",
+   "rank": 18
+  },
+  {
    "key": "against_minus_xga",
    "label": "Gegentore minus zugelassene xG",
    "value": 5.1,
@@ -81,13 +88,6 @@
    "label": "Ballaktionen im gegn. Strafraum pro Spiel",
    "value": 20.8462,
    "fmt": "dec1",
-   "rank": 17
-  },
-  {
-   "key": "inside_box_share",
-   "label": "Anteil Schüsse aus dem Strafraum",
-   "value": 0.6125,
-   "fmt": "pct",
    "rank": 17
   }
  ],
@@ -149,7 +149,7 @@
     "label": "Lange Bälle angekommen",
     "value": 0.4213,
     "fmt": "pct",
-    "rank": 13
+    "rank": 11
    },
    {
     "key": "cross_accuracy",
@@ -163,7 +163,7 @@
     "label": "Field Tilt",
     "value": 0.3991,
     "fmt": "pct",
-    "rank": 16
+    "rank": 17
    }
   ],
   "zones": {
@@ -229,21 +229,21 @@
     "label": "Großchancen pro Spiel",
     "value": 2.1538,
     "fmt": "dec1",
-    "rank": 16
+    "rank": 15
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
     "value": 0.1063,
     "fmt": "dec2",
-    "rank": 14
+    "rank": 13
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
     "value": -4.01,
     "fmt": "signed1",
-    "rank": 14
+    "rank": 13
    }
   ]
  },
@@ -294,14 +294,14 @@
     "label": "Gegentore pro Spiel",
     "value": 2.1538,
     "fmt": "dec2",
-    "rank": 15
+    "rank": 16
    },
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
     "value": 1.7615,
     "fmt": "dec2",
-    "rank": 10
+    "rank": 9
    },
    {
     "key": "shots_against_pg",
@@ -358,7 +358,7 @@
   {
    "id": 1025462,
    "name": "Fábio Vieira",
-   "pos": "RW",
+   "pos": "AM",
    "minutes": 556,
    "goals": 1,
    "assists": 1,
@@ -397,7 +397,7 @@
    "xa90": 0.3,
    "why": [
     "Rote Karten (100. Perzentil)",
-    "Großchancen vorbereitet (85. Perzentil)"
+    "Großchancen vorbereitet (86. Perzentil)"
    ]
   },
   {
@@ -433,10 +433,10 @@
  ],
  "lines": {
   "Angriff": {
-   "id": 1025462,
-   "name": "Fábio Vieira",
-   "rating": 6.85,
-   "minutes": 556
+   "id": 644459,
+   "name": "Patson Daka",
+   "rating": 6.42,
+   "minutes": 572
   },
   "Mittelfeld": {
    "id": 1133381,

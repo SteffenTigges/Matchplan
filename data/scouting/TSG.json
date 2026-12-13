@@ -23,18 +23,6 @@
   ],
   "tags": [
    {
-    "text": "Ballbesitzteam",
-    "evidence": [
-     {
-      "key": "possession",
-      "label": "Ballbesitz Ø",
-      "value": 0.5383,
-      "fmt": "pct",
-      "rank": 5
-     }
-    ]
-   },
-   {
     "text": "Hohes Pressing",
     "evidence": [
      {
@@ -53,18 +41,6 @@
       "key": "field_tilt",
       "label": "Field Tilt",
       "value": 0.5515,
-      "fmt": "pct",
-      "rank": 5
-     }
-    ]
-   },
-   {
-    "text": "Spielt viel in der gegnerischen Hälfte",
-    "evidence": [
-     {
-      "key": "opp_half_share",
-      "label": "Anteil Pässe in der gegn. Hälfte",
-      "value": 0.4305,
       "fmt": "pct",
       "rank": 4
      }
@@ -92,9 +68,9 @@
    1
   ],
   "probs": [
-   0.4356,
-   0.2444,
-   0.32
+   0.4338,
+   0.2425,
+   0.3237
   ]
  },
  "strengths": [
@@ -239,7 +215,7 @@
     "label": "Ballbesitz Ø",
     "value": 0.5383,
     "fmt": "pct",
-    "rank": 5
+    "rank": 6
    },
    {
     "key": "pass_accuracy",
@@ -253,7 +229,7 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.4305,
     "fmt": "pct",
-    "rank": 4
+    "rank": 6
    },
    {
     "key": "long_ball_accuracy",
@@ -267,14 +243,14 @@
     "label": "Flankenquote",
     "value": 0.2488,
     "fmt": "pct",
-    "rank": 10
+    "rank": 11
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
     "value": 0.5515,
     "fmt": "pct",
-    "rank": 5
+    "rank": 4
    }
   ],
   "zones": {
@@ -326,14 +302,14 @@
     "label": "Tore pro Spiel",
     "value": 1.4167,
     "fmt": "dec2",
-    "rank": 12
+    "rank": 13
    },
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
     "value": 1.8492,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 8
    },
    {
     "key": "big_chances_pg",
@@ -405,28 +381,28 @@
     "label": "Gegentore pro Spiel",
     "value": 1.9167,
     "fmt": "dec2",
-    "rank": 12
+    "rank": 11
    },
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
     "value": 1.6142,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 5
    },
    {
     "key": "shots_against_pg",
     "label": "Zugelassene Schüsse pro Spiel",
     "value": 15.4167,
     "fmt": "dec1",
-    "rank": 8
+    "rank": 7
    },
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 3.0833,
     "fmt": "dec1",
-    "rank": 10
+    "rank": 11
    },
    {
     "key": "clean_sheets",
@@ -451,14 +427,14 @@
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.4458,
     "fmt": "dec2",
-    "rank": 11
+    "rank": 12
    },
    {
     "key": "corners_pg",
     "label": "Ecken pro Spiel",
     "value": 6.0833,
     "fmt": "dec1",
-    "rank": 4
+    "rank": 5
    }
   ],
   "goals_for": 2,
@@ -507,8 +483,8 @@
    "xg90": 0.31,
    "xa90": 0.27,
    "why": [
-    "Schüsse aufs Tor (95. Perzentil)",
-    "xG (93. Perzentil)"
+    "Großchancen vorbereitet (97. Perzentil)",
+    "Erfolgreiche Dribblings (95. Perzentil)"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T02:26:22+00:00",
+ "updated_at": "2026-12-13T01:08:18+00:00",
  "calibration": {
   "home": 1.7386,
   "away": 1.4575,
@@ -136,10 +136,10 @@
   "fetched_at": "2026-12-12T02:26:22+00:00"
  },
  "check": {
-  "matches": 109,
-  "tendency_rate": 0.5505,
-  "exact_rate": 0.0917,
-  "brier": 0.6014,
+  "matches": 114,
+  "tendency_rate": 0.5526,
+  "exact_rate": 0.0877,
+  "brier": 0.5997,
   "odds_matches": 108,
   "brier_model_same": 0.5959,
   "brier_odds": 0.5852,
@@ -230,10 +230,10 @@
    },
    {
     "md": 13,
-    "matches": 1,
-    "tendency": 0,
+    "matches": 6,
+    "tendency": 3,
     "exact": 0,
-    "brier": 1.2018
+    "brier": 0.6682
    }
   ],
   "games": [
@@ -2524,6 +2524,106 @@
     "tendency": false,
     "exact": false,
     "brier": 1.2018
+   },
+   {
+    "id": 83264,
+    "md": 13,
+    "probs": [
+     0.488,
+     0.235,
+     0.277
+    ],
+    "tip": [
+     2,
+     1
+    ],
+    "score": [
+     4,
+     2
+    ],
+    "tendency": true,
+    "exact": false,
+    "brier": 0.394
+   },
+   {
+    "id": 83265,
+    "md": 13,
+    "probs": [
+     0.7694,
+     0.1369,
+     0.0936
+    ],
+    "tip": [
+     3,
+     1
+    ],
+    "score": [
+     2,
+     1
+    ],
+    "tendency": true,
+    "exact": false,
+    "brier": 0.0807
+   },
+   {
+    "id": 83270,
+    "md": 13,
+    "probs": [
+     0.4117,
+     0.2415,
+     0.3468
+    ],
+    "tip": [
+     2,
+     1
+    ],
+    "score": [
+     4,
+     1
+    ],
+    "tendency": true,
+    "exact": false,
+    "brier": 0.5248
+   },
+   {
+    "id": 83272,
+    "md": 13,
+    "probs": [
+     0.5412,
+     0.2146,
+     0.2442
+    ],
+    "tip": [
+     2,
+     1
+    ],
+    "score": [
+     1,
+     4
+    ],
+    "tendency": false,
+    "exact": false,
+    "brier": 0.9102
+   },
+   {
+    "id": 83268,
+    "md": 13,
+    "probs": [
+     0.4601,
+     0.2314,
+     0.3085
+    ],
+    "tip": [
+     2,
+     1
+    ],
+    "score": [
+     2,
+     2
+    ],
+    "tendency": false,
+    "exact": false,
+    "brier": 0.8977
    }
   ]
  }
