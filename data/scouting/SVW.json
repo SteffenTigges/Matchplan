@@ -29,24 +29,24 @@
    1
   ],
   "probs": [
-   0.706,
-   0.1717,
-   0.1223
+   0.6676,
+   0.1832,
+   0.1492
   ]
  },
  "strengths": [
-  {
-   "key": "goals_minus_xg",
-   "label": "Tore minus xG",
-   "value": 4.9,
-   "fmt": "signed1",
-   "rank": 1
-  },
   {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
    "value": 20.0,
    "fmt": "dec1",
+   "rank": 2
+  },
+  {
+   "key": "goals_minus_xg",
+   "label": "Tore minus xG",
+   "value": 4.73,
+   "fmt": "signed1",
    "rank": 2
   }
  ],
@@ -61,7 +61,7 @@
   {
    "key": "xg_per_shot",
    "label": "xG pro Schuss",
-   "value": 0.1,
+   "value": 0.1008,
    "fmt": "dec2",
    "rank": 17
   },
@@ -77,19 +77,6 @@
  "findings": [
   {
    "key": "strength",
-   "text": "Stark: Tore minus xG (Platz 1)",
-   "evidence": [
-    {
-     "key": "goals_minus_xg",
-     "label": "Tore minus xG",
-     "value": 4.9,
-     "fmt": "signed1",
-     "rank": 1
-    }
-   ]
-  },
-  {
-   "key": "strength",
    "text": "Stark: Tacklings pro Spiel (Platz 2)",
    "evidence": [
     {
@@ -100,6 +87,19 @@
      "rank": 2
     }
    ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: Tore minus xG (Platz 2)",
+   "evidence": [
+    {
+     "key": "goals_minus_xg",
+     "label": "Tore minus xG",
+     "value": 4.73,
+     "fmt": "signed1",
+     "rank": 2
+    }
+   ]
   }
  ],
  "buildup": {
@@ -107,21 +107,21 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.4731,
+    "value": 0.4738,
     "fmt": "pct",
     "rank": 11
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8208,
+    "value": 0.8209,
     "fmt": "pct",
     "rank": 9
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3587,
+    "value": 0.3586,
     "fmt": "pct",
     "rank": 12
    },
@@ -157,7 +157,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 15,
-    "xg": 11.12,
+    "xg": 11.29,
     "shots": 129,
     "share": 0.6
    },
@@ -201,7 +201,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.5462,
+    "value": 1.5592,
     "fmt": "dec2",
     "rank": 13
    },
@@ -215,16 +215,16 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1,
+    "value": 0.1008,
     "fmt": "dec2",
     "rank": 17
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 4.9,
+    "value": 4.73,
     "fmt": "signed1",
-    "rank": 1
+    "rank": 2
    }
   ]
  },
@@ -232,19 +232,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 10,
-    "xg": 11.76,
+    "xg": 11.77,
     "shots": 131,
     "share": 0.455
    },
    "Konter": {
     "goals": 6,
-    "xg": 4.58,
+    "xg": 4.61,
     "shots": 18,
     "share": 0.273
    },
    "Standard": {
     "goals": 5,
-    "xg": 4.72,
+    "xg": 4.78,
     "shots": 70,
     "share": 0.227
    },
@@ -280,7 +280,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.7285,
+    "value": 1.7362,
     "fmt": "dec2",
     "rank": 7
    },
@@ -319,7 +319,7 @@
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.3708,
+    "value": 0.3754,
     "fmt": "dec2",
     "rank": 5
    },
@@ -343,7 +343,7 @@
    "minutes": 1106,
    "goals": 11,
    "assists": 1,
-   "rating": 7.74,
+   "rating": 7.75,
    "xg90": 0.63,
    "xa90": 0.15,
    "why": [
@@ -374,8 +374,8 @@
    "goals": 0,
    "assists": 3,
    "rating": 6.96,
-   "xg90": 0.14,
-   "xa90": 0.21,
+   "xg90": 0.16,
+   "xa90": 0.2,
    "why": [
     "Rote Karten (100. Perzentil)",
     "Ausgedribbelt worden (85. Perzentil)"
@@ -416,7 +416,7 @@
   "Angriff": {
    "id": 276791,
    "name": "Niclas Füllkrug",
-   "rating": 7.74,
+   "rating": 7.75,
    "minutes": 1106
   },
   "Abwehr": {
@@ -518,7 +518,53 @@
    "full": false
   }
  ],
- "absences": [],
+ "absences": [
+  {
+   "name": "Marco Friedl",
+   "kind": "Gelb-Rote Karte",
+   "note": "Marco Friedl Sperre"
+  },
+  {
+   "name": "Mitchell Weiser",
+   "kind": "Verletzung",
+   "note": "Mitchell Weiser"
+  },
+  {
+   "name": "Olivier Deman",
+   "kind": "Verletzung",
+   "note": "Olivier Deman"
+  },
+  {
+   "name": "Salim Musah",
+   "kind": "Verletzung",
+   "note": "Salim Musah"
+  },
+  {
+   "name": "Moussa Ndiaye",
+   "kind": "Verletzung",
+   "note": "Moussa Ndiaye"
+  },
+  {
+   "name": "Jens Stage",
+   "kind": "Aufbautraining",
+   "note": "Jens Stage"
+  },
+  {
+   "name": "Keke Topp",
+   "kind": "Aufbautraining",
+   "note": "Keke Topp"
+  },
+  {
+   "name": "Skelly Alvero",
+   "kind": "Aufbautraining",
+   "note": "Skelly Alvero"
+  },
+  {
+   "name": "Youri Regeer",
+   "kind": "Schwerer angeschlagen ",
+   "note": "Youri Regeer"
+  }
+ ],
  "reaction": {
   "ht_lead": {
    "games": 2,

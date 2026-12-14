@@ -16,7 +16,7 @@
      {
       "key": "possession",
       "label": "Ballbesitz Ø",
-      "value": 0.5985,
+      "value": 0.5977,
       "fmt": "pct",
       "rank": 2
      }
@@ -46,16 +46,16 @@
    1
   ],
   "probs": [
-   0.7214,
-   0.158,
-   0.1206
+   0.7252,
+   0.1533,
+   0.1216
   ]
  },
  "strengths": [
   {
    "key": "xgot_pg",
    "label": "xGOT pro Spiel",
-   "value": 2.7154,
+   "value": 2.7177,
    "fmt": "dec2",
    "rank": 1
   },
@@ -69,7 +69,7 @@
   {
    "key": "possession",
    "label": "Ballbesitz Ø",
-   "value": 0.5985,
+   "value": 0.5977,
    "fmt": "pct",
    "rank": 2
   },
@@ -94,7 +94,7 @@
    "label": "Abgefangene Bälle pro Spiel",
    "value": 8.4615,
    "fmt": "dec1",
-   "rank": 16
+   "rank": 17
   }
  ],
  "matchplan": [
@@ -105,7 +105,7 @@
     {
      "key": "possession",
      "label": "Ballbesitz Ø",
-     "value": 0.5985,
+     "value": 0.5977,
      "fmt": "pct",
      "rank": 2
     }
@@ -120,7 +120,7 @@
     {
      "key": "possession",
      "label": "Ballbesitz Ø",
-     "value": 0.5985,
+     "value": 0.5977,
      "fmt": "pct",
      "rank": 2
     }
@@ -133,7 +133,7 @@
     {
      "key": "xgot_pg",
      "label": "xGOT pro Spiel",
-     "value": 2.7154,
+     "value": 2.7177,
      "fmt": "dec2",
      "rank": 1
     }
@@ -158,35 +158,35 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.5985,
+    "value": 0.5977,
     "fmt": "pct",
     "rank": 2
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8742,
+    "value": 0.8743,
     "fmt": "pct",
     "rank": 2
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.4296,
+    "value": 0.4297,
     "fmt": "pct",
     "rank": 6
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.5248,
+    "value": 0.5257,
     "fmt": "pct",
     "rank": 2
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2689,
+    "value": 0.268,
     "fmt": "pct",
     "rank": 6
    },
@@ -208,19 +208,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 22,
-    "xg": 21.7,
+    "xg": 21.71,
     "shots": 165,
     "share": 0.688
    },
    "Konter": {
     "goals": 2,
-    "xg": 2.8,
+    "xg": 2.83,
     "shots": 19,
     "share": 0.062
    },
    "Standard": {
     "goals": 6,
-    "xg": 6.09,
+    "xg": 6.15,
     "shots": 69,
     "share": 0.188
    },
@@ -252,7 +252,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 2.4623,
+    "value": 2.47,
     "fmt": "dec2",
     "rank": 3
    },
@@ -266,14 +266,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1255,
+    "value": 0.1259,
     "fmt": "dec2",
     "rank": 5
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -0.01,
+    "value": -0.11,
     "fmt": "signed1",
     "rank": 8
    }
@@ -283,7 +283,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 11,
-    "xg": 10.72,
+    "xg": 10.89,
     "shots": 107,
     "share": 0.579
    },
@@ -331,9 +331,9 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.4723,
+    "value": 1.4854,
     "fmt": "dec2",
-    "rank": 3
+    "rank": 4
    },
    {
     "key": "shots_against_pg",
@@ -363,7 +363,7 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.4723,
+    "value": 0.4769,
     "fmt": "dec2",
     "rank": 7
    },
@@ -426,7 +426,7 @@
    "assists": 1,
    "rating": 6.98,
    "xg90": 0.24,
-   "xa90": 0.4,
+   "xa90": 0.41,
    "why": [
     "Gelbe Karten (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
@@ -455,7 +455,7 @@
    "goals": 1,
    "assists": 2,
    "rating": 6.71,
-   "xg90": 0.21,
+   "xg90": 0.22,
    "xa90": 0.27,
    "why": [
     "Flankenquote (100. Perzentil)",
@@ -569,7 +569,18 @@
    "full": false
   }
  ],
- "absences": [],
+ "absences": [
+  {
+   "name": "Facundo Medina",
+   "kind": "Rote Karte",
+   "note": "Facundo Medina Sperre"
+  },
+  {
+   "name": "Robert Andrich",
+   "kind": "Verletzung",
+   "note": "Robert Andrich Muskelverletzung Wade"
+  }
+ ],
  "reaction": {
   "ht_lead": {
    "games": 6,

@@ -72,9 +72,9 @@
    2
   ],
   "probs": [
-   0.2215,
-   0.2235,
-   0.5551
+   0.2341,
+   0.219,
+   0.5469
   ]
  },
  "strengths": [
@@ -88,7 +88,7 @@
   {
    "key": "press_ratio",
    "label": "PPDA (Pässe des Gegners pro Ballgewinn)",
-   "value": 6.0153,
+   "value": 6.0003,
    "fmt": "dec1",
    "rank": 2
   },
@@ -111,21 +111,21 @@
   {
    "key": "xg_setplay_pg",
    "label": "xG nach Standards pro Spiel",
-   "value": 0.2862,
+   "value": 0.2885,
    "fmt": "dec2",
    "rank": 17
   },
   {
    "key": "goals_minus_xg",
    "label": "Tore minus xG",
-   "value": -6.3,
+   "value": -6.48,
    "fmt": "signed1",
    "rank": 17
   },
   {
    "key": "points_minus_xpoints",
    "label": "Punkte minus xPunkte",
-   "value": -4.8689,
+   "value": -4.8813,
    "fmt": "signed1",
    "rank": 17
   },
@@ -231,14 +231,14 @@
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.4244,
+    "value": 0.4246,
     "fmt": "pct",
     "rank": 7
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4461,
+    "value": 0.4454,
     "fmt": "pct",
     "rank": 6
    },
@@ -267,7 +267,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 9,
-    "xg": 13.9,
+    "xg": 14.04,
     "shots": 144,
     "share": 0.474
    },
@@ -279,7 +279,7 @@
    },
    "Standard": {
     "goals": 2,
-    "xg": 3.65,
+    "xg": 3.68,
     "shots": 50,
     "share": 0.105
    },
@@ -311,28 +311,28 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 2.0231,
+    "value": 2.0369,
     "fmt": "dec2",
     "rank": 6
    },
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 3.7692,
+    "value": 3.8462,
     "fmt": "dec1",
-    "rank": 4
+    "rank": 3
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1206,
+    "value": 0.1215,
     "fmt": "dec2",
     "rank": 6
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -6.3,
+    "value": -6.48,
     "fmt": "signed1",
     "rank": 17
    }
@@ -342,13 +342,13 @@
   "situations": {
    "Spielaufbau": {
     "goals": 15,
-    "xg": 11.41,
+    "xg": 11.5,
     "shots": 115,
     "share": 0.652
    },
    "Konter": {
     "goals": 0,
-    "xg": 2.98,
+    "xg": 2.93,
     "shots": 20,
     "share": 0.0
    },
@@ -390,7 +390,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.5723,
+    "value": 1.5762,
     "fmt": "dec2",
     "rank": 5
    },
@@ -422,7 +422,7 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.2862,
+    "value": 0.2885,
     "fmt": "dec2",
     "rank": 17
    },
@@ -454,7 +454,7 @@
    "goals": 4,
    "assists": 1,
    "rating": 7.1,
-   "xg90": 0.72,
+   "xg90": 0.71,
    "xa90": 0.13,
    "why": [
     "Gelbe Karten (100. Perzentil)",
@@ -469,7 +469,7 @@
    "goals": 2,
    "assists": 3,
    "rating": 7.31,
-   "xg90": 0.56,
+   "xg90": 0.59,
    "xa90": 0.18,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -484,7 +484,7 @@
    "goals": 1,
    "assists": 1,
    "rating": 6.41,
-   "xg90": 0.52,
+   "xg90": 0.53,
    "xa90": 0.12,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -515,7 +515,7 @@
    "assists": 2,
    "rating": 6.98,
    "xg90": 0.27,
-   "xa90": 0.23,
+   "xa90": 0.24,
    "why": [
     "Gelbe Karten (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
@@ -628,7 +628,38 @@
    "full": false
   }
  ],
- "absences": [],
+ "absences": [
+  {
+   "name": "Wouter Burger",
+   "kind": "5. Gelbe Karte",
+   "note": "Wouter Burger Sperre"
+  },
+  {
+   "name": "Ozan Kabak",
+   "kind": "Rote Karte",
+   "note": "Ozan Kabak Sperre"
+  },
+  {
+   "name": "Bernardo",
+   "kind": "Verletzung",
+   "note": "Bernardo Muskelverletzung Adduktoren"
+  },
+  {
+   "name": "Valentin Gendrey",
+   "kind": "Verletzung",
+   "note": "Valentin Gendrey"
+  },
+  {
+   "name": "Albian Hajdari",
+   "kind": "Verletzung",
+   "note": "Albian Hajdari"
+  },
+  {
+   "name": "Nathan De Cat",
+   "kind": "Verletzung",
+   "note": "Nathan De Cat Außenmeniskusverletzung"
+  }
+ ],
  "reaction": {
   "ht_lead": {
    "games": 5,

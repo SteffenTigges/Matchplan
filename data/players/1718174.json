@@ -13,13 +13,13 @@
  "contract_end": "2031-06-30",
  "positions": [
   {
-   "label": "Stürmer",
-   "short": "ST",
-   "main": true
-  },
-  {
    "label": "Offensives Mittelfeld",
    "short": "AM",
+   "main": false
+  },
+  {
+   "label": "Stürmer",
+   "short": "ST",
    "main": false
   }
  ],
@@ -62,18 +62,18 @@
  "seasons": [
   {
    "season": "2026/2027",
-   "apps": 5,
+   "apps": 6,
    "goals": 1,
    "assists": 0,
-   "rating": 6.92,
+   "rating": 6.61,
    "competitions": [
     {
      "league": "Bundesliga",
      "league_id": 54,
-     "apps": 4,
+     "apps": 5,
      "goals": 1,
      "assists": 0,
-     "rating": 6.92
+     "rating": 6.61
     },
     {
      "league": "DFB Pokal",
@@ -151,7 +151,7 @@
     "team": "Augsburg",
     "start": "2026-02-02",
     "end": null,
-    "apps": 10,
+    "apps": 11,
     "goals": 1,
     "kind": null
    },
@@ -186,5 +186,5 @@
   }
  ],
  "v": 2,
- "fetched_at": "2026-12-05T00:55:26+00:00"
+ "fetched_at": "2026-12-14T22:51:45+00:00"
 }
