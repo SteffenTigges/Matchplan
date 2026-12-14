@@ -47,8 +47,15 @@
   "home": "B04",
   "away": "SGE",
   "kickoff": "2026-12-19T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.7214,
+   0.158,
+   0.1206
+  ]
  },
  "strengths": [
   {
@@ -252,7 +259,7 @@
     "label": "xG pro Spiel",
     "value": 1.8208,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "big_chances_pg",
@@ -397,7 +404,7 @@
    "xa90": 0.12,
    "why": [
     "Rote Karten (100. Perzentil)",
-    "xG ohne Elfmeter (88. Perzentil)"
+    "Flankenquote (90. Perzentil)"
    ]
   },
   {
@@ -411,8 +418,8 @@
    "xg90": 0.37,
    "xa90": 0.26,
    "why": [
-    "xG (100. Perzentil)",
-    "xGOT (100. Perzentil)"
+    "xGOT (100. Perzentil)",
+    "Quote lange Bälle (100. Perzentil)"
    ]
   },
   {
@@ -442,7 +449,7 @@
    "xa90": 0.29,
    "why": [
     "Schüsse aufs Tor (100. Perzentil)",
-    "Rote Karten (100. Perzentil)"
+    "Flanken angekommen (100. Perzentil)"
    ]
   },
   {
@@ -567,18 +574,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Robin Koch",
-   "kind": "Verletzung",
-   "note": "Robin Koch"
-  },
-  {
-   "name": "Oscar Højlund",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Oscar Højlund"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 5,

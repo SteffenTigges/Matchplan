@@ -39,8 +39,15 @@
   "home": "FCA",
   "away": "SCP",
   "kickoff": "2026-12-19T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.6428,
+   0.1812,
+   0.1761
+  ]
  },
  "strengths": [
   {
@@ -92,13 +99,6 @@
    "label": "xGOT pro Spiel",
    "value": 1.1031,
    "fmt": "dec2",
-   "rank": 16
-  },
-  {
-   "key": "corners_pg",
-   "label": "Ecken pro Spiel",
-   "value": 4.0,
-   "fmt": "dec1",
    "rank": 16
   }
  ],
@@ -285,7 +285,7 @@
     "label": "Großchancen pro Spiel",
     "value": 2.6154,
     "fmt": "dec1",
-    "rank": 13
+    "rank": 12
    },
    {
     "key": "xg_per_shot",
@@ -378,7 +378,7 @@
     "label": "Spiele ohne Gegentor",
     "value": 3,
     "fmt": "int",
-    "rank": 6
+    "rank": 7
    }
   ]
  },
@@ -403,7 +403,7 @@
     "label": "Ecken pro Spiel",
     "value": 4.0,
     "fmt": "dec1",
-    "rank": 16
+    "rank": 15
    }
   ],
   "goals_for": 5,
@@ -593,18 +593,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Laurin Curda",
-   "kind": "Verletzung",
-   "note": "Laurin Curda"
-  },
-  {
-   "name": "Timur Gayret",
-   "kind": "Aufbautraining",
-   "note": "Timur Gayret"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 3,

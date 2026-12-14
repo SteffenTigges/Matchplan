@@ -1,102 +1,95 @@
 {
  "team": "SCF",
- "matches": 12,
- "fotmob_matches": 12,
+ "matches": 13,
+ "fotmob_matches": 13,
  "idea": {
   "formations": [
    {
     "formation": "4-2-3-1",
-    "games": 12
+    "games": 13
    }
   ],
   "tags": []
  },
  "next": {
-  "id": 83267,
-  "home": "M05",
-  "away": "SCF",
-  "kickoff": "2026-12-13T14:30:00Z",
+  "id": 83276,
+  "home": "SCF",
+  "away": "VFB",
+  "kickoff": "2026-12-20T14:30:00Z",
   "tip": [
    2,
    1
   ],
   "probs": [
-   0.4089,
-   0.2634,
-   0.3278
+   0.6296,
+   0.2017,
+   0.1687
   ]
  },
  "strengths": [
   {
-   "key": "duel_rate",
-   "label": "Zweikampfquote",
-   "value": 0.5345,
-   "fmt": "pct",
-   "rank": 1
-  },
-  {
    "key": "xga_pg",
    "label": "Zugelassene xG pro Spiel",
-   "value": 1.2075,
+   "value": 1.1762,
    "fmt": "dec2",
-   "rank": 2
-  },
-  {
-   "key": "shots_against_pg",
-   "label": "Zugelassene Schüsse pro Spiel",
-   "value": 10.75,
-   "fmt": "dec1",
-   "rank": 2
+   "rank": 1
   },
   {
    "key": "big_chances_against_pg",
    "label": "Zugelassene Großchancen pro Spiel",
-   "value": 2.0,
+   "value": 1.9231,
    "fmt": "dec1",
-   "rank": 2
+   "rank": 1
+  },
+  {
+   "key": "duel_rate",
+   "label": "Zweikampfquote",
+   "value": 0.5351,
+   "fmt": "pct",
+   "rank": 1
+  },
+  {
+   "key": "fouls_pg",
+   "label": "Fouls pro Spiel",
+   "value": 9.2308,
+   "fmt": "dec1",
+   "rank": 1
   }
  ],
  "weaknesses": [
   {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
-   "value": 15.0,
+   "value": 14.6923,
    "fmt": "dec1",
    "rank": 16
   }
  ],
- "matchplan": [
-  {
-   "key": "late",
-   "text": "Kassieren spät: in der Schlussphase Druck machen, Wechsel offensiv denken.",
-   "evidence": [
-    {
-     "label": "Gegentore ab der 76. Minute",
-     "value": 4,
-     "fmt": "int"
-    },
-    {
-     "label": "Anteil an allen Gegentoren",
-     "value": 0.3076923076923077,
-     "fmt": "pct"
-    }
-   ]
-  }
- ],
+ "matchplan": [],
  "findings": [
   {
-   "key": "late",
-   "text": "Kassieren spät: in der Schlussphase Druck machen, Wechsel offensiv denken.",
+   "key": "strength",
+   "text": "Stark: Zugelassene xG pro Spiel (Platz 1)",
    "evidence": [
     {
-     "label": "Gegentore ab der 76. Minute",
-     "value": 4,
-     "fmt": "int"
-    },
+     "key": "xga_pg",
+     "label": "Zugelassene xG pro Spiel",
+     "value": 1.1762,
+     "fmt": "dec2",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: Zugelassene Großchancen pro Spiel (Platz 1)",
+   "evidence": [
     {
-     "label": "Anteil an allen Gegentoren",
-     "value": 0.3076923076923077,
-     "fmt": "pct"
+     "key": "big_chances_against_pg",
+     "label": "Zugelassene Großchancen pro Spiel",
+     "value": 1.9231,
+     "fmt": "dec1",
+     "rank": 1
     }
    ]
   },
@@ -107,22 +100,9 @@
     {
      "key": "duel_rate",
      "label": "Zweikampfquote",
-     "value": 0.5345,
+     "value": 0.5351,
      "fmt": "pct",
      "rank": 1
-    }
-   ]
-  },
-  {
-   "key": "strength",
-   "text": "Stark: Zugelassene xG pro Spiel (Platz 2)",
-   "evidence": [
-    {
-     "key": "xga_pg",
-     "label": "Zugelassene xG pro Spiel",
-     "value": 1.2075,
-     "fmt": "dec2",
-     "rank": 2
     }
    ]
   }
@@ -132,7 +112,7 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.5067,
+    "value": 0.51,
     "fmt": "pct",
     "rank": 8
    },
@@ -146,182 +126,182 @@
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3768,
+    "value": 0.3676,
     "fmt": "pct",
-    "rank": 9
+    "rank": 11
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4395,
+    "value": 0.4414,
     "fmt": "pct",
     "rank": 8
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2744,
+    "value": 0.2663,
     "fmt": "pct",
-    "rank": 5
+    "rank": 8
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.5386,
+    "value": 0.5322,
     "fmt": "pct",
     "rank": 7
    }
   ],
   "zones": {
-   "left": 37.1,
-   "center": 28.2,
-   "right": 34.7
+   "left": 37.2,
+   "center": 27.8,
+   "right": 35.0
   }
  },
  "scoring": {
   "situations": {
    "Spielaufbau": {
-    "goals": 17,
-    "xg": 11.78,
-    "shots": 106,
-    "share": 0.773
+    "goals": 19,
+    "xg": 12.58,
+    "shots": 112,
+    "share": 0.731
    },
    "Konter": {
     "goals": 1,
-    "xg": 2.16,
-    "shots": 13,
-    "share": 0.045
+    "xg": 2.22,
+    "shots": 15,
+    "share": 0.038
    },
    "Standard": {
-    "goals": 3,
-    "xg": 5.84,
-    "shots": 58,
-    "share": 0.136
+    "goals": 5,
+    "xg": 6.92,
+    "shots": 64,
+    "share": 0.192
    },
    "Elfmeter": {
     "goals": 1,
     "xg": 1.58,
     "shots": 2,
-    "share": 0.045
+    "share": 0.038
    }
   },
   "bands": [
-   3,
+   4,
    5,
-   3,
+   4,
    4,
    3,
-   6
+   8
   ],
-  "goals": 24,
-  "inside_box": 0.67,
+  "goals": 28,
+  "inside_box": 0.668,
   "metrics": [
    {
     "key": "goals_pg",
     "label": "Tore pro Spiel",
-    "value": 2.0,
+    "value": 2.1538,
     "fmt": "dec2",
-    "rank": 6
+    "rank": 5
    },
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.7733,
+    "value": 1.7823,
     "fmt": "dec2",
     "rank": 10
    },
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 3.0833,
+    "value": 3.0769,
     "fmt": "dec1",
     "rank": 8
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1189,
+    "value": 0.1201,
     "fmt": "dec2",
-    "rank": 8
+    "rank": 7
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 2.72,
+    "value": 4.83,
     "fmt": "signed1",
-    "rank": 5
+    "rank": 2
    }
   ]
  },
  "conceding": {
   "situations": {
    "Spielaufbau": {
-    "goals": 7,
-    "xg": 9.14,
-    "shots": 79,
-    "share": 0.538
+    "goals": 8,
+    "xg": 9.72,
+    "shots": 85,
+    "share": 0.571
    },
    "Konter": {
     "goals": 1,
     "xg": 1.44,
     "shots": 11,
-    "share": 0.077
+    "share": 0.071
    },
    "Standard": {
     "goals": 4,
-    "xg": 3.14,
-    "shots": 38,
-    "share": 0.308
+    "xg": 3.4,
+    "shots": 43,
+    "share": 0.286
    },
    "Elfmeter": {
     "goals": 1,
     "xg": 0.79,
     "shots": 1,
-    "share": 0.077
+    "share": 0.071
    }
   },
   "bands": [
-   1,
+   2,
    4,
    3,
    1,
    0,
    4
   ],
-  "goals": 13,
+  "goals": 14,
   "opp_zones": {
-   "left": 38.4,
-   "center": 27.3,
-   "right": 34.2
+   "left": 38.2,
+   "center": 27.2,
+   "right": 34.5
   },
   "metrics": [
    {
     "key": "against_pg",
     "label": "Gegentore pro Spiel",
-    "value": 1.0833,
+    "value": 1.0769,
     "fmt": "dec2",
     "rank": 3
    },
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.2075,
+    "value": 1.1762,
     "fmt": "dec2",
-    "rank": 2
+    "rank": 1
    },
    {
     "key": "shots_against_pg",
     "label": "Zugelassene Schüsse pro Spiel",
-    "value": 10.75,
+    "value": 10.7692,
     "fmt": "dec1",
     "rank": 2
    },
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 2.0,
+    "value": 1.9231,
     "fmt": "dec1",
-    "rank": 2
+    "rank": 1
    },
    {
     "key": "clean_sheets",
@@ -337,55 +317,55 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.4975,
+    "value": 0.5385,
     "fmt": "dec2",
-    "rank": 6
+    "rank": 5
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.2642,
+    "value": 0.2646,
     "fmt": "dec2",
-    "rank": 2
+    "rank": 3
    },
    {
     "key": "corners_pg",
     "label": "Ecken pro Spiel",
-    "value": 4.4167,
+    "value": 4.3077,
     "fmt": "dec1",
     "rank": 14
    }
   ],
-  "goals_for": 3,
+  "goals_for": 5,
   "goals_against": 4,
-  "corners_against": 3.58
+  "corners_against": 3.77
  },
  "key_players": [
   {
    "id": 1210893,
    "name": "Igor Matanović",
    "pos": "ST",
-   "minutes": 859,
-   "goals": 6,
+   "minutes": 931,
+   "goals": 8,
    "assists": 1,
-   "rating": 7.38,
-   "xg90": 0.5,
-   "xa90": 0.1,
+   "rating": 7.51,
+   "xg90": 0.51,
+   "xa90": 0.09,
    "why": [
     "Rote Karten (100. Perzentil)",
-    "Gegentore während auf dem Platz (94. Perzentil)"
+    "Zweikämpfe gewonnen (94. Perzentil)"
    ]
   },
   {
    "id": 1134467,
    "name": "Yuito Suzuki",
    "pos": "AM",
-   "minutes": 811,
-   "goals": 5,
+   "minutes": 900,
+   "goals": 6,
    "assists": 0,
-   "rating": 7.2,
-   "xg90": 0.43,
-   "xa90": 0.07,
+   "rating": 7.27,
+   "xg90": 0.41,
+   "xa90": 0.11,
    "why": [
     "Quote lange Bälle (90. Perzentil)",
     "Ausgedribbelt worden (86. Perzentil)"
@@ -410,10 +390,10 @@
    "id": 864157,
    "name": "Jan-Niklas Beste",
    "pos": "RW",
-   "minutes": 809,
-   "goals": 0,
-   "assists": 2,
-   "rating": 7.3,
+   "minutes": 898,
+   "goals": 1,
+   "assists": 3,
+   "rating": 7.42,
    "xg90": 0.09,
    "xa90": 0.29,
    "why": [
@@ -425,11 +405,11 @@
    "id": 602523,
    "name": "Maximilian Eggestein",
    "pos": "DM",
-   "minutes": 1080,
+   "minutes": 1170,
    "goals": 4,
    "assists": 0,
    "rating": 7.38,
-   "xg90": 0.21,
+   "xg90": 0.19,
    "xa90": 0.05,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -441,20 +421,20 @@
   "Abwehr": {
    "id": 303912,
    "name": "Matthias Ginter",
-   "rating": 7.61,
-   "minutes": 1080
+   "rating": 7.54,
+   "minutes": 1170
   },
   "Mittelfeld": {
    "id": 602523,
    "name": "Maximilian Eggestein",
    "rating": 7.38,
-   "minutes": 1080
+   "minutes": 1170
   },
   "Angriff": {
    "id": 1210893,
    "name": "Igor Matanović",
-   "rating": 7.38,
-   "minutes": 859
+   "rating": 7.51,
+   "minutes": 931
   }
  },
  "load": [
@@ -483,6 +463,12 @@
    "full": true
   },
   {
+   "id": 1134467,
+   "name": "Yuito Suzuki",
+   "minutes": 257,
+   "full": true
+  },
+  {
    "id": 1269497,
    "name": "Yannik Engelhardt",
    "minutes": 252,
@@ -497,43 +483,25 @@
   {
    "id": 1210893,
    "name": "Igor Matanović",
-   "minutes": 234,
-   "full": false
-  },
-  {
-   "id": 1134467,
-   "name": "Yuito Suzuki",
-   "minutes": 187,
-   "full": false
-  },
-  {
-   "id": 1281108,
-   "name": "Jordy Makengo",
-   "minutes": 180,
-   "full": false
-  },
-  {
-   "id": 1302666,
-   "name": "Derry Scherhant",
-   "minutes": 171,
-   "full": false
-  },
-  {
-   "id": 864157,
-   "name": "Jan-Niklas Beste",
-   "minutes": 154,
-   "full": false
-  },
-  {
-   "id": 1526221,
-   "name": "Cyriaque Irié",
-   "minutes": 113,
+   "minutes": 225,
    "full": false
   },
   {
    "id": 307209,
    "name": "Lukas Kübler",
-   "minutes": 97,
+   "minutes": 179,
+   "full": false
+  },
+  {
+   "id": 864157,
+   "name": "Jan-Niklas Beste",
+   "minutes": 172,
+   "full": false
+  },
+  {
+   "id": 556524,
+   "name": "Lucas Höler",
+   "minutes": 104,
    "full": false
   },
   {
@@ -541,24 +509,25 @@
    "name": "Vincenzo Grifo",
    "minutes": 96,
    "full": false
-  }
- ],
- "absences": [
-  {
-   "name": "Florent Muslija",
-   "kind": "Verletzung",
-   "note": "Florent Muslija Kreuzbandriss"
   },
   {
+   "id": 1526221,
+   "name": "Cyriaque Irié",
+   "minutes": 95,
+   "full": false
+  },
+  {
+   "id": 1302666,
    "name": "Derry Scherhant",
-   "kind": "Verletzung",
-   "note": "Derry Scherhant"
+   "minutes": 90,
+   "full": false
   }
  ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
-   "games": 4,
-   "points": 10
+   "games": 5,
+   "points": 13
   },
   "ht_draw": {
    "games": 5,
@@ -568,22 +537,22 @@
    "games": 3,
    "points": 4
   },
-  "points_from_behind": 4,
+  "points_from_behind": 7,
   "points_dropped": 7,
-  "late_for": 6,
+  "late_for": 8,
   "late_against": 4,
-  "goals_for": 24,
-  "goals_against": 13,
+  "goals_for": 28,
+  "goals_against": 14,
   "for_bands": [
-   3,
+   4,
    5,
-   3,
+   4,
    4,
    3,
-   6
+   8
   ],
   "against_bands": [
-   1,
+   2,
    4,
    3,
    1,

@@ -81,10 +81,24 @@
   "home": "RBL",
   "away": "BVB",
   "kickoff": "2026-12-19T17:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.6184,
+   0.1959,
+   0.1857
+  ]
  },
  "strengths": [
+  {
+   "key": "against_pg",
+   "label": "Gegentore pro Spiel",
+   "value": 0.8462,
+   "fmt": "dec2",
+   "rank": 1
+  },
   {
    "key": "clean_sheets",
    "label": "Spiele ohne Gegentor",
@@ -104,13 +118,6 @@
    "label": "Anteil Pässe in der gegn. Hälfte",
    "value": 0.4531,
    "fmt": "pct",
-   "rank": 2
-  },
-  {
-   "key": "against_pg",
-   "label": "Gegentore pro Spiel",
-   "value": 0.8462,
-   "fmt": "dec2",
    "rank": 2
   }
  ],
@@ -340,7 +347,7 @@
     "label": "Tore minus xG",
     "value": 3.15,
     "fmt": "signed1",
-    "rank": 4
+    "rank": 5
    }
   ]
  },
@@ -391,14 +398,14 @@
     "label": "Gegentore pro Spiel",
     "value": 0.8462,
     "fmt": "dec2",
-    "rank": 2
+    "rank": 1
    },
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
     "value": 1.4838,
     "fmt": "dec2",
-    "rank": 3
+    "rank": 4
    },
    {
     "key": "shots_against_pg",
@@ -634,43 +641,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Emre Can",
-   "kind": "Verletzung",
-   "note": "Emre Can Kreuzbandriss"
-  },
-  {
-   "name": "Gregor Kobel",
-   "kind": "Verletzung",
-   "note": "Gregor Kobel Arthroskopie Knie"
-  },
-  {
-   "name": "Giannis Konstantelias",
-   "kind": "Verletzung",
-   "note": "Giannis Konstantelias"
-  },
-  {
-   "name": "Justin Lerma",
-   "kind": "Verletzung",
-   "note": "Justin Lerma Muskelverletzung"
-  },
-  {
-   "name": "Samuele Inácio",
-   "kind": "Verletzung",
-   "note": "Samuele Inácio"
-  },
-  {
-   "name": "Mussa Kaba",
-   "kind": "Verletzung",
-   "note": "Mussa Kaba"
-  },
-  {
-   "name": "Luca Reggiani",
-   "kind": "Verletzung",
-   "note": "Luca Reggiani"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 5,

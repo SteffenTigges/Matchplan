@@ -45,8 +45,15 @@
   "home": "S04",
   "away": "BMG",
   "kickoff": "2026-12-20T18:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4973,
+   0.2227,
+   0.28
+  ]
  },
  "strengths": [
   {
@@ -415,7 +422,7 @@
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.3808,
     "fmt": "dec2",
-    "rank": 5
+    "rank": 7
    },
    {
     "key": "corners_pg",
@@ -612,43 +619,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Junior Dina Ebimbe",
-   "kind": "Verletzung",
-   "note": "Junior Dina Ebimbe"
-  },
-  {
-   "name": "Emil Højlund",
-   "kind": "Verletzung",
-   "note": "Emil Højlund Achillessehnenverletzung"
-  },
-  {
-   "name": "Maximilian Wöber",
-   "kind": "Aufbautraining",
-   "note": "Maximilian Wöber"
-  },
-  {
-   "name": "Ron Schallenberg",
-   "kind": "Aufbautraining",
-   "note": "Ron Schallenberg"
-  },
-  {
-   "name": "Bryan Lasme",
-   "kind": "Aufbautraining",
-   "note": "Bryan Lasme"
-  },
-  {
-   "name": "Luca Vozar",
-   "kind": "Aufbautraining",
-   "note": "Luca Vozar"
-  },
-  {
-   "name": "Satoshi Tanaka",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Satoshi Tanaka"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,

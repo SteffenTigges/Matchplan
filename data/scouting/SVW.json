@@ -1,12 +1,12 @@
 {
  "team": "SVW",
- "matches": 12,
- "fotmob_matches": 12,
+ "matches": 13,
+ "fotmob_matches": 13,
  "idea": {
   "formations": [
    {
     "formation": "4-2-3-1",
-    "games": 10
+    "games": 11
    },
    {
     "formation": "3-4-3",
@@ -20,69 +20,55 @@
   "tags": []
  },
  "next": {
-  "id": 83271,
-  "home": "SVW",
-  "away": "B04",
-  "kickoff": "2026-12-13T18:30:00Z",
+  "id": 83273,
+  "home": "FCB",
+  "away": "SVW",
+  "kickoff": "2026-12-18T19:30:00Z",
   "tip": [
-   1,
-   2
+   2,
+   1
   ],
   "probs": [
-   0.3351,
-   0.2373,
-   0.4276
+   0.706,
+   0.1717,
+   0.1223
   ]
  },
  "strengths": [
   {
    "key": "goals_minus_xg",
    "label": "Tore minus xG",
-   "value": 5.67,
+   "value": 4.9,
    "fmt": "signed1",
    "rank": 1
   },
   {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
-   "value": 20.5833,
+   "value": 20.0,
    "fmt": "dec1",
    "rank": 2
-  },
-  {
-   "key": "long_ball_accuracy",
-   "label": "Lange Bälle angekommen",
-   "value": 0.5195,
-   "fmt": "pct",
-   "rank": 3
-  },
-  {
-   "key": "duel_rate",
-   "label": "Zweikampfquote",
-   "value": 0.5191,
-   "fmt": "pct",
-   "rank": 3
   }
  ],
  "weaknesses": [
   {
    "key": "xg_setplay_pg",
    "label": "xG nach Standards pro Spiel",
-   "value": 0.2933,
+   "value": 0.2769,
    "fmt": "dec2",
    "rank": 18
   },
   {
    "key": "xg_per_shot",
    "label": "xG pro Schuss",
-   "value": 0.1012,
+   "value": 0.1,
    "fmt": "dec2",
    "rank": 17
   },
   {
    "key": "dribbles_pg",
    "label": "Erfolgreiche Dribblings pro Spiel",
-   "value": 6.0833,
+   "value": 5.7692,
    "fmt": "dec1",
    "rank": 16
   }
@@ -96,7 +82,7 @@
     {
      "key": "goals_minus_xg",
      "label": "Tore minus xG",
-     "value": 5.67,
+     "value": 4.9,
      "fmt": "signed1",
      "rank": 1
     }
@@ -109,22 +95,9 @@
     {
      "key": "tackles_pg",
      "label": "Tacklings pro Spiel",
-     "value": 20.5833,
+     "value": 20.0,
      "fmt": "dec1",
      "rank": 2
-    }
-   ]
-  },
-  {
-   "key": "strength",
-   "text": "Stark: Lange Bälle angekommen (Platz 3)",
-   "evidence": [
-    {
-     "key": "long_ball_accuracy",
-     "label": "Lange Bälle angekommen",
-     "value": 0.5195,
-     "fmt": "pct",
-     "rank": 3
     }
    ]
   }
@@ -134,58 +107,58 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.48,
+    "value": 0.4731,
     "fmt": "pct",
-    "rank": 10
+    "rank": 11
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.82,
+    "value": 0.8208,
     "fmt": "pct",
     "rank": 9
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3613,
+    "value": 0.3587,
     "fmt": "pct",
     "rank": 12
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.5195,
+    "value": 0.5196,
     "fmt": "pct",
-    "rank": 3
+    "rank": 4
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2458,
+    "value": 0.2534,
     "fmt": "pct",
-    "rank": 12
+    "rank": 11
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.4484,
+    "value": 0.4385,
     "fmt": "pct",
     "rank": 13
    }
   ],
   "zones": {
    "left": 36.2,
-   "center": 29.2,
-   "right": 34.5
+   "center": 29.5,
+   "right": 34.2
   }
  },
  "scoring": {
   "situations": {
    "Spielaufbau": {
     "goals": 15,
-    "xg": 10.43,
-    "shots": 120,
+    "xg": 11.12,
+    "shots": 129,
     "share": 0.6
    },
    "Konter": {
@@ -196,8 +169,8 @@
    },
    "Standard": {
     "goals": 7,
-    "xg": 3.55,
-    "shots": 45,
+    "xg": 3.62,
+    "shots": 46,
     "share": 0.28
    },
    "Elfmeter": {
@@ -216,40 +189,40 @@
    10
   ],
   "goals": 25,
-  "inside_box": 0.649,
+  "inside_box": 0.647,
   "metrics": [
    {
     "key": "goals_pg",
     "label": "Tore pro Spiel",
-    "value": 2.0833,
+    "value": 1.9231,
     "fmt": "dec2",
-    "rank": 5
+    "rank": 7
    },
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.6108,
+    "value": 1.5462,
     "fmt": "dec2",
-    "rank": 12
+    "rank": 13
    },
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 2.75,
+    "value": 2.6154,
     "fmt": "dec1",
-    "rank": 11
+    "rank": 12
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1012,
+    "value": 0.1,
     "fmt": "dec2",
     "rank": 17
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 5.67,
+    "value": 4.9,
     "fmt": "signed1",
     "rank": 1
    }
@@ -258,70 +231,70 @@
  "conceding": {
   "situations": {
    "Spielaufbau": {
-    "goals": 9,
-    "xg": 10.64,
-    "shots": 121,
-    "share": 0.474
+    "goals": 10,
+    "xg": 11.76,
+    "shots": 131,
+    "share": 0.455
    },
    "Konter": {
-    "goals": 5,
-    "xg": 3.6,
-    "shots": 15,
-    "share": 0.263
+    "goals": 6,
+    "xg": 4.58,
+    "shots": 18,
+    "share": 0.273
    },
    "Standard": {
-    "goals": 4,
-    "xg": 4.52,
-    "shots": 65,
-    "share": 0.211
+    "goals": 5,
+    "xg": 4.72,
+    "shots": 70,
+    "share": 0.227
    },
    "Elfmeter": {
     "goals": 1,
     "xg": 1.58,
     "shots": 2,
-    "share": 0.053
+    "share": 0.045
    }
   },
   "bands": [
    2,
-   6,
+   7,
    2,
-   4,
+   5,
    2,
-   4
+   5
   ],
-  "goals": 20,
+  "goals": 23,
   "opp_zones": {
-   "left": 34.2,
-   "center": 29.0,
-   "right": 36.8
+   "left": 34.3,
+   "center": 29.1,
+   "right": 36.6
   },
   "metrics": [
    {
     "key": "against_pg",
     "label": "Gegentore pro Spiel",
-    "value": 1.6667,
+    "value": 1.7692,
     "fmt": "dec2",
     "rank": 8
    },
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.68,
+    "value": 1.7285,
     "fmt": "dec2",
     "rank": 7
    },
    {
     "key": "shots_against_pg",
     "label": "Zugelassene Schüsse pro Spiel",
-    "value": 16.9167,
+    "value": 17.0,
     "fmt": "dec1",
     "rank": 13
    },
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 2.4167,
+    "value": 2.4615,
     "fmt": "dec1",
     "rank": 5
    },
@@ -339,39 +312,39 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.2933,
+    "value": 0.2769,
     "fmt": "dec2",
     "rank": 18
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.385,
+    "value": 0.3708,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 5
    },
    {
     "key": "corners_pg",
     "label": "Ecken pro Spiel",
-    "value": 4.0833,
+    "value": 4.0,
     "fmt": "dec1",
     "rank": 15
    }
   ],
   "goals_for": 7,
-  "goals_against": 4,
-  "corners_against": 6.17
+  "goals_against": 5,
+  "corners_against": 6.15
  },
  "key_players": [
   {
    "id": 276791,
    "name": "Niclas Füllkrug",
    "pos": "ST",
-   "minutes": 1016,
+   "minutes": 1106,
    "goals": 11,
    "assists": 1,
-   "rating": 7.83,
-   "xg90": 0.66,
+   "rating": 7.74,
+   "xg90": 0.63,
    "xa90": 0.15,
    "why": [
     "Penalty goals (100. Perzentil)",
@@ -382,26 +355,41 @@
    "id": 1024292,
    "name": "Marco Grüll",
    "pos": "LW",
-   "minutes": 827,
+   "minutes": 909,
    "goals": 2,
    "assists": 7,
-   "rating": 7.91,
-   "xg90": 0.17,
-   "xa90": 0.23,
+   "rating": 7.74,
+   "xg90": 0.16,
+   "xa90": 0.22,
    "why": [
     "Rote Karten (100. Perzentil)",
     "Vorlagen (96. Perzentil)"
    ]
   },
   {
+   "id": 1315344,
+   "name": "Chuki",
+   "pos": "AM",
+   "minutes": 948,
+   "goals": 0,
+   "assists": 3,
+   "rating": 6.96,
+   "xg90": 0.14,
+   "xa90": 0.21,
+   "why": [
+    "Rote Karten (100. Perzentil)",
+    "Ausgedribbelt worden (85. Perzentil)"
+   ]
+  },
+  {
    "id": 1146376,
    "name": "Eren Dinkçi",
    "pos": "RW",
-   "minutes": 801,
+   "minutes": 891,
    "goals": 4,
    "assists": 1,
-   "rating": 7.18,
-   "xg90": 0.28,
+   "rating": 7.09,
+   "xg90": 0.25,
    "xa90": 0.07,
    "why": [
     "Gelbe Karten (100. Perzentil)",
@@ -409,29 +397,14 @@
    ]
   },
   {
-   "id": 1315344,
-   "name": "Chuki",
-   "pos": "AM",
-   "minutes": 866,
-   "goals": 0,
-   "assists": 3,
-   "rating": 6.96,
-   "xg90": 0.14,
-   "xa90": 0.2,
-   "why": [
-    "Rote Karten (100. Perzentil)",
-    "Ausgedribbelt worden (87. Perzentil)"
-   ]
-  },
-  {
    "id": 869326,
    "name": "Ludovit Reis",
    "pos": "DM",
-   "minutes": 1029,
+   "minutes": 1119,
    "goals": 2,
    "assists": 1,
-   "rating": 7.34,
-   "xg90": 0.15,
+   "rating": 7.3,
+   "xg90": 0.16,
    "xa90": 0.05,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -441,22 +414,22 @@
  ],
  "lines": {
   "Angriff": {
-   "id": 1024292,
-   "name": "Marco Grüll",
-   "rating": 7.91,
-   "minutes": 827
+   "id": 276791,
+   "name": "Niclas Füllkrug",
+   "rating": 7.74,
+   "minutes": 1106
   },
   "Abwehr": {
    "id": 1353457,
    "name": "Arthur",
-   "rating": 7.21,
-   "minutes": 842
+   "rating": 7.12,
+   "minutes": 902
   },
   "Mittelfeld": {
    "id": 869326,
    "name": "Ludovit Reis",
-   "rating": 7.34,
-   "minutes": 1029
+   "rating": 7.3,
+   "minutes": 1119
   }
  },
  "load": [
@@ -473,8 +446,8 @@
    "full": true
   },
   {
-   "id": 767789,
-   "name": "Marco Friedl",
+   "id": 869326,
+   "name": "Ludovit Reis",
    "minutes": 270,
    "full": true
   },
@@ -485,51 +458,57 @@
    "full": true
   },
   {
-   "id": 869326,
-   "name": "Ludovit Reis",
+   "id": 1146376,
+   "name": "Eren Dinkçi",
    "minutes": 268,
    "full": true
   },
   {
-   "id": 1111980,
-   "name": "Youri Regeer",
-   "minutes": 265,
+   "id": 767789,
+   "name": "Marco Friedl",
+   "minutes": 254,
    "full": true
   },
   {
-   "id": 1146376,
-   "name": "Eren Dinkçi",
-   "minutes": 256,
-   "full": true
-  },
-  {
-   "id": 969856,
-   "name": "Olivier Deman",
-   "minutes": 238,
+   "id": 1714103,
+   "name": "Mick Schmetgens",
+   "minutes": 225,
    "full": false
   },
   {
    "id": 1315344,
    "name": "Chuki",
-   "minutes": 219,
+   "minutes": 223,
+   "full": false
+  },
+  {
+   "id": 1111980,
+   "name": "Youri Regeer",
+   "minutes": 206,
+   "full": false
+  },
+  {
+   "id": 969856,
+   "name": "Olivier Deman",
+   "minutes": 150,
    "full": false
   },
   {
    "id": 1353457,
    "name": "Arthur",
-   "minutes": 180,
+   "minutes": 150,
    "full": false
   },
   {
-   "id": 1714103,
-   "name": "Mick Schmetgens",
-   "minutes": 137,
+   "id": 1024292,
+   "name": "Marco Grüll",
+   "minutes": 127,
    "full": false
   },
   {
-   "id": 1137364,
-   "name": "Justin Njinmah",
-   "minutes": 88,
+   "id": 919742,
+   "name": "Senne Lynen",
+   "minutes": 91,
    "full": false
   },
   {
@@ -537,56 +516,9 @@
    "name": "Mitchell Weiser",
    "minutes": 63,
    "full": false
-  },
-  {
-   "id": 1810868,
-   "name": "Paul Erevbenagie",
-   "minutes": 59,
-   "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Mitchell Weiser",
-   "kind": "Verletzung",
-   "note": "Mitchell Weiser"
-  },
-  {
-   "name": "Olivier Deman",
-   "kind": "Verletzung",
-   "note": "Olivier Deman"
-  },
-  {
-   "name": "Salim Musah",
-   "kind": "Verletzung",
-   "note": "Salim Musah"
-  },
-  {
-   "name": "Moussa Ndiaye",
-   "kind": "Verletzung",
-   "note": "Moussa Ndiaye"
-  },
-  {
-   "name": "Jens Stage",
-   "kind": "Aufbautraining",
-   "note": "Jens Stage"
-  },
-  {
-   "name": "Keke Topp",
-   "kind": "Aufbautraining",
-   "note": "Keke Topp"
-  },
-  {
-   "name": "Skelly Alvero",
-   "kind": "Aufbautraining",
-   "note": "Skelly Alvero"
-  },
-  {
-   "name": "Felix Agu",
-   "kind": "Nicht im Kader",
-   "note": "Felix Agu Trainingsrückstand"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,
@@ -597,15 +529,15 @@
    "points": 8
   },
   "ht_trail": {
-   "games": 5,
+   "games": 6,
    "points": 5
   },
   "points_from_behind": 7,
   "points_dropped": 3,
   "late_for": 10,
-  "late_against": 4,
+  "late_against": 5,
   "goals_for": 25,
-  "goals_against": 20,
+  "goals_against": 23,
   "for_bands": [
    2,
    2,
@@ -616,11 +548,11 @@
   ],
   "against_bands": [
    2,
-   6,
+   7,
    2,
-   4,
+   5,
    2,
-   4
+   5
   ]
  },
  "season": 2026

@@ -55,17 +55,17 @@
   "home": "FCA",
   "away": "SCP",
   "kickoff": "2026-12-19T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.6428,
+   0.1812,
+   0.1761
+  ]
  },
  "strengths": [
-  {
-   "key": "fouls_pg",
-   "label": "Fouls pro Spiel",
-   "value": 9.3077,
-   "fmt": "dec1",
-   "rank": 1
-  },
   {
    "key": "xg_setplay_pg",
    "label": "xG nach Standards pro Spiel",
@@ -74,17 +74,24 @@
    "rank": 2
   },
   {
-   "key": "goals_minus_xg",
-   "label": "Tore minus xG",
-   "value": 3.64,
-   "fmt": "signed1",
-   "rank": 2
-  },
-  {
    "key": "on_target_pg",
    "label": "Schüsse aufs Tor pro Spiel",
    "value": 6.9231,
    "fmt": "dec1",
+   "rank": 3
+  },
+  {
+   "key": "interceptions_pg",
+   "label": "Abgefangene Bälle pro Spiel",
+   "value": 12.2308,
+   "fmt": "dec1",
+   "rank": 3
+  },
+  {
+   "key": "duel_rate",
+   "label": "Zweikampfquote",
+   "value": 0.5155,
+   "fmt": "pct",
    "rank": 3
   }
  ],
@@ -154,14 +161,14 @@
   },
   {
    "key": "strength",
-   "text": "Stark: Fouls pro Spiel (Platz 1)",
+   "text": "Stark: xG nach Standards pro Spiel (Platz 2)",
    "evidence": [
     {
-     "key": "fouls_pg",
-     "label": "Fouls pro Spiel",
-     "value": 9.3077,
-     "fmt": "dec1",
-     "rank": 1
+     "key": "xg_setplay_pg",
+     "label": "xG nach Standards pro Spiel",
+     "value": 0.6015,
+     "fmt": "dec2",
+     "rank": 2
     }
    ]
   }
@@ -187,7 +194,7 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.3733,
     "fmt": "pct",
-    "rank": 10
+    "rank": 9
    },
    {
     "key": "long_ball_accuracy",
@@ -281,14 +288,14 @@
     "label": "xG pro Schuss",
     "value": 0.12,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 8
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
     "value": 3.64,
     "fmt": "signed1",
-    "rank": 2
+    "rank": 3
    }
   ]
  },
@@ -367,7 +374,7 @@
     "label": "Spiele ohne Gegentor",
     "value": 3,
     "fmt": "int",
-    "rank": 6
+    "rank": 7
    }
   ]
  },
@@ -582,13 +589,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Steve Mounié",
-   "kind": "Aufbautraining",
-   "note": "Steve Mounié"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 6,

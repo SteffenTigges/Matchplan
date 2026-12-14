@@ -37,8 +37,15 @@
   "home": "S04",
   "away": "BMG",
   "kickoff": "2026-12-20T18:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4973,
+   0.2227,
+   0.28
+  ]
  },
  "strengths": [],
  "weaknesses": [
@@ -273,7 +280,7 @@
     "label": "xG pro Spiel",
     "value": 1.5738,
     "fmt": "dec2",
-    "rank": 13
+    "rank": 12
    },
    {
     "key": "big_chances_pg",
@@ -418,7 +425,7 @@
    "xa90": 0.19,
    "why": [
     "Rote Karten (100. Perzentil)",
-    "Zweikampfquote (88. Perzentil)"
+    "Linien brechende Pässe (96. Perzentil)"
    ]
   },
   {
@@ -588,28 +595,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Enzo Leopold",
-   "kind": "Verletzung",
-   "note": "Enzo Leopold"
-  },
-  {
-   "name": "Lukas Ullrich",
-   "kind": "Aufbautraining",
-   "note": "Lukas Ullrich"
-  },
-  {
-   "name": "Daiki Hashioka",
-   "kind": "Aufbautraining",
-   "note": "Daiki Hashioka"
-  },
-  {
-   "name": "Jan Leszczyński",
-   "kind": "Nicht im Kader",
-   "note": "Jan Leszczyński Trainingsrückstand"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,

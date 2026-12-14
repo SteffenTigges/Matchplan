@@ -65,8 +65,15 @@
   "home": "SCF",
   "away": "VFB",
   "kickoff": "2026-12-20T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.6296,
+   0.2017,
+   0.1687
+  ]
  },
  "strengths": [
   {
@@ -100,24 +107,24 @@
    "rank": 18
   },
   {
+   "key": "won_att3_pg",
+   "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+   "value": 3.1,
+   "fmt": "dec1",
+   "rank": 16
+  },
+  {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
    "value": 14.6923,
    "fmt": "dec1",
-   "rank": 17
+   "rank": 16
   },
   {
    "key": "goals_minus_xg",
    "label": "Tore minus xG",
    "value": -5.91,
    "fmt": "signed1",
-   "rank": 17
-  },
-  {
-   "key": "won_att3_pg",
-   "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-   "value": 3.1,
-   "fmt": "dec1",
    "rank": 16
   }
  ],
@@ -292,14 +299,14 @@
     "label": "xG pro Schuss",
     "value": 0.118,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 10
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
     "value": -5.91,
     "fmt": "signed1",
-    "rank": 17
+    "rank": 16
    }
   ]
  },
@@ -350,7 +357,7 @@
     "label": "Gegentore pro Spiel",
     "value": 1.7692,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "xga_pg",
@@ -378,7 +385,7 @@
     "label": "Spiele ohne Gegentor",
     "value": 3,
     "fmt": "int",
-    "rank": 6
+    "rank": 7
    }
   ]
  },
@@ -389,14 +396,14 @@
     "label": "xG nach Standards pro Spiel",
     "value": 0.5169,
     "fmt": "dec2",
-    "rank": 5
+    "rank": 6
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.4385,
     "fmt": "dec2",
-    "rank": 11
+    "rank": 12
    },
    {
     "key": "corners_pg",
@@ -593,23 +600,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Julian Chabot",
-   "kind": "Verletzung",
-   "note": "Julian Chabot"
-  },
-  {
-   "name": "Yanik Spalt",
-   "kind": "Verletzung",
-   "note": "Yanik Spalt Muskelverletzung Hüftbeuger"
-  },
-  {
-   "name": "Justin Diehl",
-   "kind": "Nicht im Kader",
-   "note": "Justin Diehl Nicht berücksichtigt"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 5,
