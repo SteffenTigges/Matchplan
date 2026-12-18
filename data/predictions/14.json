@@ -1,112 +1,126 @@
 {
  "matchday": 14,
  "season": 2026,
- "updated_at": "2026-12-17T20:37:55+00:00",
+ "updated_at": "2026-12-18T15:44:49+00:00",
  "matches": {
   "83273": {
    "home": "FCB",
    "away": "SVW",
    "kickoff": "2026-12-18T19:30:00Z",
-   "made_at": "2026-12-17T20:37:55+00:00",
+   "made_at": "2026-12-18T15:44:49+00:00",
    "xg": [
-    2.53,
-    1.15
+    2.47,
+    1.21
    ],
    "probs": [
-    0.6676,
-    0.1832,
-    0.1492
+    0.6443,
+    0.1903,
+    0.1654
    ],
    "tip": [
     2,
     1
    ],
-   "tip_prob": 0.0929,
+   "tip_prob": 0.0932,
    "matrix": [
     [
-     0.0304,
-     0.0239,
-     0.0167,
-     0.0064,
-     0.0018,
-     0.0004
+     0.0306,
+     0.0253,
+     0.0185,
+     0.0074,
+     0.0022,
+     0.0005
     ],
     [
-     0.0588,
-     0.0786,
-     0.0423,
-     0.0162,
-     0.0047,
-     0.0011
-    ],
-    [
+     0.0572,
      0.0808,
-     0.0929,
-     0.0534,
-     0.0205,
-     0.0059,
+     0.0456,
+     0.0184,
+     0.0055,
+     0.0013
+    ],
+    [
+     0.0771,
+     0.0932,
+     0.0563,
+     0.0227,
+     0.0068,
+     0.0017
+    ],
+    [
+     0.0634,
+     0.0766,
+     0.0463,
+     0.0186,
+     0.0056,
      0.0014
     ],
     [
-     0.0681,
-     0.0783,
-     0.045,
-     0.0172,
-     0.005,
-     0.0011
+     0.0391,
+     0.0473,
+     0.0286,
+     0.0115,
+     0.0035,
+     0.0008
     ],
     [
-     0.043,
-     0.0495,
-     0.0284,
-     0.0109,
-     0.0031,
-     0.0007
-    ],
-    [
-     0.0217,
-     0.025,
-     0.0144,
-     0.0055,
-     0.0016,
+     0.0193,
+     0.0233,
+     0.0141,
+     0.0057,
+     0.0017,
      0.0004
     ]
    ],
    "markets": {
-    "over25": 0.7107,
-    "btts": 0.6339,
-    "home_clean_sheet": 0.3167,
-    "away_clean_sheet": 0.0798
+    "over25": 0.7104,
+    "btts": 0.647,
+    "home_clean_sheet": 0.2988,
+    "away_clean_sheet": 0.0848
    },
-   "odds": null,
+   "odds": {
+    "home": 0.7108,
+    "draw": 0.1604,
+    "away": 0.1289,
+    "source": "Schnitt der Buchmacher"
+   },
    "scorers": {
     "home": [
-     {
-      "name": "Luis Díaz",
-      "li_id": "luis-diaz_22566",
-      "fm_id": 860914,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/luis-diaz-bayern-2627.jpg",
-      "minutes": 80,
-      "lam": 0.5235,
-      "p": 0.4075
-     },
-     {
-      "name": "Olise",
-      "li_id": "michael-olise_37170",
-      "fm_id": 1029063,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/michael-olise-bayern-2627.jpg",
-      "minutes": 45,
-      "lam": 0.3081,
-      "p": 0.2651
-     },
      {
       "name": "Brown",
       "li_id": "nathaniel-brown_35857",
       "fm_id": 1395447,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/nathaniel-brown-bayern-2627.jpg",
       "minutes": 80,
-      "lam": 0.3041,
-      "p": 0.2622
+      "lam": 0.2968,
+      "p": 0.2568
+     },
+     {
+      "name": "Luis Díaz",
+      "li_id": "luis-diaz_22566",
+      "fm_id": 860914,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/luis-diaz-bayern-2627.jpg",
+      "minutes": 45,
+      "lam": 0.2874,
+      "p": 0.2498
+     },
+     {
+      "name": "Olise",
+      "li_id": "michael-olise_37170",
+      "fm_id": 1029063,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/michael-olise-bayern-2627.jpg",
+      "minutes": 35.0,
+      "lam": 0.2339,
+      "p": 0.2086
+     },
+     {
+      "name": "Upamecano",
+      "li_id": "dayot-upamecano_11541",
+      "fm_id": 658554,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/dayot-upamecano-bayern-2627.jpg",
+      "minutes": 80,
+      "lam": 0.2253,
+      "p": 0.2017
      },
      {
       "name": "Codjo-Evora",
@@ -114,8 +128,8 @@
       "fm_id": 1845066,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/noah-codjo-evora-bayern-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.2098,
-      "p": 0.1892
+      "lam": 0.2048,
+      "p": 0.1852
      },
      {
       "name": "Karl",
@@ -123,26 +137,17 @@
       "fm_id": 1737700,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/lennart-karl-bayern-2627.jpg",
       "minutes": 45,
-      "lam": 0.179,
-      "p": 0.1639
+      "lam": 0.1747,
+      "p": 0.1603
      },
      {
-      "name": "Upamecano",
-      "li_id": "dayot-upamecano_11541",
-      "fm_id": 658554,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/dayot-upamecano-bayern-2627.jpg",
-      "minutes": 45,
-      "lam": 0.1298,
-      "p": 0.1217
-     },
-     {
-      "name": "Pavlović",
-      "li_id": "aleksandar-pavlovic_35918",
-      "fm_id": 1473580,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/aleksandar-pavlovic-bayern-2627.jpg",
+      "name": "Ndiaye",
+      "li_id": "bara-sapoko-ndiaye_38779",
+      "fm_id": 1798782,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/bara-ndiaye-bayern-2627.jpg",
       "minutes": 80,
-      "lam": 0.1158,
-      "p": 0.1093
+      "lam": 0.1702,
+      "p": 0.1565
      },
      {
       "name": "Gnabry",
@@ -150,8 +155,8 @@
       "fm_id": 385437,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/serge-gnabry-bayern-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.0763,
-      "p": 0.0734
+      "lam": 0.0745,
+      "p": 0.0718
      },
      {
       "name": "Bischof",
@@ -159,17 +164,8 @@
       "fm_id": 1286183,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/tom-bischof-bayern-2627.jpg",
       "minutes": 80,
-      "lam": 0.0687,
-      "p": 0.0664
-     },
-     {
-      "name": "Minjae",
-      "li_id": "minjae-kim_27022",
-      "fm_id": null,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/minjae-kim-bayern-2627.jpg",
-      "minutes": 80,
-      "lam": 0.0654,
-      "p": 0.0633
+      "lam": 0.067,
+      "p": 0.0648
      },
      {
       "name": "Davies",
@@ -177,8 +173,8 @@
       "fm_id": 751202,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/alphonso-davies-bayern-2627.jpg",
       "minutes": 45,
-      "lam": 0.049,
-      "p": 0.0479
+      "lam": 0.0479,
+      "p": 0.0467
      },
      {
       "name": "Stanišić",
@@ -186,26 +182,35 @@
       "fm_id": 950824,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/josip-stanisic-bayern-2627.jpg",
       "minutes": 80,
-      "lam": 0.0445,
-      "p": 0.0435
+      "lam": 0.0434,
+      "p": 0.0425
      },
      {
       "name": "Boey",
       "li_id": "sacha-boey_23034",
       "fm_id": 1034808,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/sacha-boey-bayern-2627.jpg",
-      "minutes": 17.5,
-      "lam": 0.0143,
-      "p": 0.0142
+      "minutes": 45,
+      "lam": 0.0359,
+      "p": 0.0353
+     },
+     {
+      "name": "Minjae",
+      "li_id": "minjae-kim_27022",
+      "fm_id": null,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/minjae-kim-bayern-2627.jpg",
+      "minutes": 45,
+      "lam": 0.0359,
+      "p": 0.0353
      },
      {
       "name": "Itō",
       "li_id": "hiroki-ito_26128",
       "fm_id": 851626,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/hiroki-ito-bayern-2627.jpg",
-      "minutes": 17.5,
-      "lam": 0.0143,
-      "p": 0.0142
+      "minutes": 35.0,
+      "lam": 0.0279,
+      "p": 0.0275
      },
      {
       "name": "Tah",
@@ -213,15 +218,24 @@
       "fm_id": 469700,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/jonathan-tah-bayern-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.0111,
-      "p": 0.011
+      "lam": 0.0108,
+      "p": 0.0107
      },
      {
       "name": "Urbig",
       "li_id": "jonas-urbig_26101",
       "fm_id": 1285872,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/jonas-urbig-bayern-2627.jpg",
-      "minutes": 80,
+      "minutes": 45,
+      "lam": 0.0,
+      "p": 0.0
+     },
+     {
+      "name": "Ulreich",
+      "li_id": "sven-ulreich_205",
+      "fm_id": 94841,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/sven-ulreich-bayern-2627.jpg",
+      "minutes": 35.0,
       "lam": 0.0,
       "p": 0.0
      }
@@ -233,8 +247,8 @@
       "fm_id": 276791,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/niclas-fuellkrug-werder-2627.jpg",
       "minutes": 80,
-      "lam": 0.4214,
-      "p": 0.3439
+      "lam": 0.4427,
+      "p": 0.3577
      },
      {
       "name": "Reis",
@@ -242,8 +256,8 @@
       "fm_id": 869326,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/ludovit-reis-werder-2627.jpg",
       "minutes": 80,
-      "lam": 0.1082,
-      "p": 0.1025
+      "lam": 0.1137,
+      "p": 0.1074
      },
      {
       "name": "Grüll",
@@ -251,8 +265,8 @@
       "fm_id": 1024292,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/marco-gruell-werder-2627.jpg",
       "minutes": 80,
-      "lam": 0.1072,
-      "p": 0.1017
+      "lam": 0.1126,
+      "p": 0.1065
      },
      {
       "name": "Chuki",
@@ -260,8 +274,8 @@
       "fm_id": 1315344,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/chuki-werder-2627.jpg",
       "minutes": 80,
-      "lam": 0.1053,
-      "p": 0.1
+      "lam": 0.1107,
+      "p": 0.1048
      },
      {
       "name": "Njinmah",
@@ -269,8 +283,8 @@
       "fm_id": 1137364,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/justin-njinmah-werder-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.0954,
-      "p": 0.091
+      "lam": 0.1003,
+      "p": 0.0954
      },
      {
       "name": "Dinkçi",
@@ -278,8 +292,8 @@
       "fm_id": 1146376,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/eren-dinkci-werder-2627.jpg",
       "minutes": 45,
-      "lam": 0.094,
-      "p": 0.0897
+      "lam": 0.0988,
+      "p": 0.094
      },
      {
       "name": "Lynen",
@@ -287,8 +301,8 @@
       "fm_id": 919742,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/senne-lynen-werder-2627.jpg",
       "minutes": 80,
-      "lam": 0.0793,
-      "p": 0.0763
+      "lam": 0.0833,
+      "p": 0.08
      },
      {
       "name": "Schmetgens",
@@ -296,8 +310,8 @@
       "fm_id": 1714103,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/mick-schmetgens-werder-2627.jpg",
       "minutes": 80,
-      "lam": 0.0503,
-      "p": 0.0491
+      "lam": 0.0529,
+      "p": 0.0515
      },
      {
       "name": "Wójcik",
@@ -305,8 +319,8 @@
       "fm_id": 1283403,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/oskar-wojcik-werder-2627.jpg",
       "minutes": 80,
-      "lam": 0.0297,
-      "p": 0.0293
+      "lam": 0.0312,
+      "p": 0.0308
      },
      {
       "name": "Arthur",
@@ -314,8 +328,8 @@
       "fm_id": 1353457,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/arthur-werder-2627.jpg",
       "minutes": 80,
-      "lam": 0.0121,
-      "p": 0.012
+      "lam": 0.0127,
+      "p": 0.0126
      },
      {
       "name": "Pieper",
@@ -323,8 +337,8 @@
       "fm_id": 765998,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/amos-pieper-werder-2627.jpg",
       "minutes": 80,
-      "lam": 0.0106,
-      "p": 0.0105
+      "lam": 0.0111,
+      "p": 0.011
      },
      {
       "name": "Hein",
@@ -353,8 +367,8 @@
       "name": "Urbig"
      },
      {
-      "li_id": "josip-stanisic_20102",
-      "name": "Stanišić"
+      "li_id": "sacha-boey_23034",
+      "name": "Boey"
      },
      {
       "li_id": "dayot-upamecano_11541",
@@ -365,24 +379,20 @@
       "name": "Minjae"
      },
      {
-      "li_id": "alphonso-davies_20098",
-      "name": "Davies"
-     },
-     {
-      "li_id": "aleksandar-pavlovic_35918",
-      "name": "Pavlović"
-     },
-     {
-      "li_id": "nathaniel-brown_35857",
-      "name": "Brown"
+      "li_id": "josip-stanisic_20102",
+      "name": "Stanišić"
      },
      {
       "li_id": "tom-bischof_26133",
       "name": "Bischof"
      },
      {
-      "li_id": "michael-olise_37170",
-      "name": "Olise"
+      "li_id": "nathaniel-brown_35857",
+      "name": "Brown"
+     },
+     {
+      "li_id": "bara-sapoko-ndiaye_38779",
+      "name": "Ndiaye"
      },
      {
       "li_id": "lennart-karl_38411",
@@ -391,6 +401,10 @@
      {
       "li_id": "luis-diaz_22566",
       "name": "Luis Díaz"
+     },
+     {
+      "li_id": "alphonso-davies_20098",
+      "name": "Davies"
      }
     ],
     "away": [
@@ -472,8 +486,8 @@
     "rho": -0.07,
     "absence_factor": [
      [
-      0.8241,
-      1.1849
+      0.8044,
+      1.2449
      ],
      [
       0.9281,
@@ -517,6 +531,12 @@
        "fm_id": 1180288,
        "xg_share": 0.095,
        "minutes_share": 0.364
+      },
+      {
+       "name": "Aleksandar Pavlović",
+       "fm_id": 1473580,
+       "xg_share": 0.039,
+       "minutes_share": 1.0
       }
      ],
      "away": [
@@ -588,7 +608,7 @@
    "home": "B04",
    "away": "SGE",
    "kickoff": "2026-12-19T14:30:00Z",
-   "made_at": "2026-12-17T20:37:55+00:00",
+   "made_at": "2026-12-18T15:44:49+00:00",
    "xg": [
     2.99,
     1.16
@@ -659,7 +679,12 @@
     "home_clean_sheet": 0.315,
     "away_clean_sheet": 0.0505
    },
-   "odds": null,
+   "odds": {
+    "home": 0.6448,
+    "draw": 0.1788,
+    "away": 0.1764,
+    "source": "Schnitt der Buchmacher"
+   },
    "scorers": {
     "home": [
      {
@@ -1058,7 +1083,7 @@
    "home": "FCA",
    "away": "SCP",
    "kickoff": "2026-12-19T14:30:00Z",
-   "made_at": "2026-12-17T20:37:55+00:00",
+   "made_at": "2026-12-18T15:44:49+00:00",
    "xg": [
     2.92,
     1.39
@@ -1129,7 +1154,12 @@
     "home_clean_sheet": 0.2493,
     "away_clean_sheet": 0.0537
    },
-   "odds": null,
+   "odds": {
+    "home": 0.5795,
+    "draw": 0.2124,
+    "away": 0.2081,
+    "source": "Schnitt der Buchmacher"
+   },
    "scorers": {
     "home": [
      {
@@ -1582,78 +1612,83 @@
    "home": "M05",
    "away": "KOE",
    "kickoff": "2026-12-19T14:30:00Z",
-   "made_at": "2026-12-17T20:37:55+00:00",
+   "made_at": "2026-12-18T15:44:49+00:00",
    "xg": [
-    1.99,
-    1.56
+    1.98,
+    1.65
    ],
    "probs": [
-    0.4719,
-    0.2289,
-    0.2992
+    0.4528,
+    0.2276,
+    0.3196
    ],
    "tip": [
     2,
     1
    ],
-   "tip_prob": 0.0887,
+   "tip_prob": 0.0858,
    "matrix": [
     [
-     0.035,
-     0.0387,
-     0.0351,
-     0.0182,
-     0.0071,
-     0.0022
-    ],
-    [
-     0.051,
-     0.0955,
-     0.0697,
-     0.0363,
-     0.0141,
-     0.0044
-    ],
-    [
-     0.0568,
-     0.0887,
-     0.0692,
-     0.036,
-     0.0141,
-     0.0044
-    ],
-    [
+     0.0326,
      0.0376,
-     0.0587,
-     0.0458,
-     0.0239,
-     0.0093,
-     0.0029
+     0.036,
+     0.0198,
+     0.0082,
+     0.0027
     ],
     [
-     0.0187,
-     0.0292,
-     0.0228,
-     0.0118,
-     0.0046,
-     0.0014
+     0.0464,
+     0.0927,
+     0.0714,
+     0.0393,
+     0.0162,
+     0.0053
     ],
     [
-     0.0074,
-     0.0116,
-     0.0091,
-     0.0047,
-     0.0018,
-     0.0006
+     0.052,
+     0.0858,
+     0.0707,
+     0.0389,
+     0.016,
+     0.0053
+    ],
+    [
+     0.0343,
+     0.0566,
+     0.0467,
+     0.0257,
+     0.0106,
+     0.0035
+    ],
+    [
+     0.017,
+     0.0281,
+     0.0231,
+     0.0127,
+     0.0052,
+     0.0017
+    ],
+    [
+     0.0067,
+     0.0111,
+     0.0092,
+     0.005,
+     0.0021,
+     0.0007
     ]
    ],
    "markets": {
-    "over25": 0.6879,
-    "btts": 0.688,
-    "home_clean_sheet": 0.21,
-    "away_clean_sheet": 0.1371
+    "over25": 0.7027,
+    "btts": 0.7025,
+    "home_clean_sheet": 0.1921,
+    "away_clean_sheet": 0.1379
    },
-   "odds": null,
+   "odds": {
+    "home": 0.4755,
+    "draw": 0.2498,
+    "away": 0.2747,
+    "source": "Schnitt der Buchmacher"
+   },
    "scorers": {
     "home": [
      {
@@ -1662,8 +1697,8 @@
       "fm_id": 686315,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/phillip-tietz-mainz-2627.jpg",
       "minutes": 80,
-      "lam": 0.6091,
-      "p": 0.4562
+      "lam": 0.5876,
+      "p": 0.4444
      },
      {
       "name": "Königsdörffer",
@@ -1671,8 +1706,8 @@
       "fm_id": 1121170,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/ransford-königsdörffer-mainz-2627.jpg",
       "minutes": 45,
-      "lam": 0.2375,
-      "p": 0.2114
+      "lam": 0.2291,
+      "p": 0.2048
      },
      {
       "name": "Martel",
@@ -1680,8 +1715,8 @@
       "fm_id": 1199283,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/eric-martel-mainz-2627.jpg",
       "minutes": 80,
-      "lam": 0.2374,
-      "p": 0.2113
+      "lam": 0.229,
+      "p": 0.2047
      },
      {
       "name": "Caci",
@@ -1689,8 +1724,8 @@
       "fm_id": 771401,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/anthony-caci-mainz-2627.jpg",
       "minutes": 80,
-      "lam": 0.1883,
-      "p": 0.1716
+      "lam": 0.1816,
+      "p": 0.1661
      },
      {
       "name": "Amiri",
@@ -1698,8 +1733,8 @@
       "fm_id": 614449,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/nadiem-amiri-mainz-2627.jpg",
       "minutes": 80,
-      "lam": 0.1606,
-      "p": 0.1484
+      "lam": 0.1549,
+      "p": 0.1435
      },
      {
       "name": "Becker",
@@ -1707,8 +1742,8 @@
       "fm_id": 495222,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/sheraldo-becker-mainz-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.1277,
-      "p": 0.1199
+      "lam": 0.1232,
+      "p": 0.1159
      },
      {
       "name": "Mwene",
@@ -1716,8 +1751,26 @@
       "fm_id": 423812,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/philipp-mwene-mainz-2627.jpg",
       "minutes": 45,
-      "lam": 0.0988,
-      "p": 0.0941
+      "lam": 0.0953,
+      "p": 0.0909
+     },
+     {
+      "name": "Nebel",
+      "li_id": "paul-nebel_20674",
+      "fm_id": 1175939,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/paul-nebel-mainz-2627.jpg",
+      "minutes": 45,
+      "lam": 0.0724,
+      "p": 0.0699
+     },
+     {
+      "name": "Lee",
+      "li_id": "jaesung-lee_21202",
+      "fm_id": null,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/jaesung-lee-mainz-2627.jpg",
+      "minutes": 35.0,
+      "lam": 0.0563,
+      "p": 0.0548
      },
      {
       "name": "Widmer",
@@ -1725,8 +1778,8 @@
       "fm_id": 275034,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/silvan-widmer-mainz-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.0575,
-      "p": 0.0558
+      "lam": 0.0554,
+      "p": 0.0539
      },
      {
       "name": "da Costa",
@@ -1734,8 +1787,8 @@
       "fm_id": 240537,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/danny-da-costa-mainz-2627.jpg",
       "minutes": 80,
-      "lam": 0.0572,
-      "p": 0.0556
+      "lam": 0.0551,
+      "p": 0.0537
      },
      {
       "name": "Posch",
@@ -1743,8 +1796,8 @@
       "fm_id": 557325,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/stefan-posch-mainz-2627.jpg",
       "minutes": 80,
-      "lam": 0.0518,
-      "p": 0.0505
+      "lam": 0.05,
+      "p": 0.0488
      },
      {
       "name": "Gruber",
@@ -1752,35 +1805,8 @@
       "fm_id": 1362417,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/fabio-gruber-mainz-2627.jpg",
       "minutes": 80,
-      "lam": 0.0327,
-      "p": 0.0322
-     },
-     {
-      "name": "Nebel",
-      "li_id": "paul-nebel_20674",
-      "fm_id": 1175939,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/paul-nebel-mainz-2627.jpg",
-      "minutes": 17.5,
-      "lam": 0.0292,
-      "p": 0.0288
-     },
-     {
-      "name": "Lee",
-      "li_id": "jaesung-lee_21202",
-      "fm_id": null,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/jaesung-lee-mainz-2627.jpg",
-      "minutes": 17.5,
-      "lam": 0.0292,
-      "p": 0.0288
-     },
-     {
-      "name": "Kaishu",
-      "li_id": "kaishu-sano_36958",
-      "fm_id": 1033111,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/kaishu-sano-mainz-2627.jpg",
-      "minutes": 45,
-      "lam": 0.0103,
-      "p": 0.0103
+      "lam": 0.0316,
+      "p": 0.0311
      },
      {
       "name": "Zentner",
@@ -1799,8 +1825,8 @@
       "fm_id": 1613676,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/said-el-mala-koeln-2627.jpg",
       "minutes": 80,
-      "lam": 0.4728,
-      "p": 0.3767
+      "lam": 0.4997,
+      "p": 0.3933
      },
      {
       "name": "Moore",
@@ -1808,8 +1834,8 @@
       "fm_id": 1407250,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/mikey-moore-koeln-2627.jpg",
       "minutes": 80,
-      "lam": 0.2971,
-      "p": 0.257
+      "lam": 0.314,
+      "p": 0.2695
      },
      {
       "name": "Ache",
@@ -1817,8 +1843,8 @@
       "fm_id": 772193,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/ragnar-ache-koeln-2627.jpg",
       "minutes": 45,
-      "lam": 0.1665,
-      "p": 0.1534
+      "lam": 0.176,
+      "p": 0.1614
      },
      {
       "name": "Maina",
@@ -1826,8 +1852,8 @@
       "fm_id": 930035,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/linton-maina-koeln-2627.jpg",
       "minutes": 80,
-      "lam": 0.1214,
-      "p": 0.1143
+      "lam": 0.1283,
+      "p": 0.1204
      },
      {
       "name": "Krauß",
@@ -1835,8 +1861,8 @@
       "fm_id": 992060,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/tom-krauss-koeln-2627.jpg",
       "minutes": 80,
-      "lam": 0.0574,
-      "p": 0.0558
+      "lam": 0.0607,
+      "p": 0.0589
      },
      {
       "name": "Sebulonsen",
@@ -1844,8 +1870,8 @@
       "fm_id": 936140,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/sebastian-sebulonsen-koeln-2627.jpg",
       "minutes": 80,
-      "lam": 0.0491,
-      "p": 0.0479
+      "lam": 0.0519,
+      "p": 0.0506
      },
      {
       "name": "Lochoshvili",
@@ -1853,8 +1879,8 @@
       "fm_id": 784175,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/luka-lochoshvili-koeln-2627.jpg",
       "minutes": 80,
-      "lam": 0.0445,
-      "p": 0.0435
+      "lam": 0.047,
+      "p": 0.0459
      },
      {
       "name": "Simpson-Pusey",
@@ -1862,8 +1888,8 @@
       "fm_id": 1463271,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/jahmai-simpson-pusey-koeln-2627.jpg",
       "minutes": 80,
-      "lam": 0.023,
-      "p": 0.0227
+      "lam": 0.0243,
+      "p": 0.024
      },
      {
       "name": "Okon-Engstler",
@@ -1871,8 +1897,8 @@
       "fm_id": 1527363,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/paul-okon-engstler-koeln-2627.jpg",
       "minutes": 80,
-      "lam": 0.0126,
-      "p": 0.0125
+      "lam": 0.0133,
+      "p": 0.0132
      },
      {
       "name": "Jóhannesson",
@@ -1880,8 +1906,8 @@
       "fm_id": 1000428,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/isak-johannesson-koeln-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.0112,
-      "p": 0.0112
+      "lam": 0.0119,
+      "p": 0.0118
      },
      {
       "name": "Sosa",
@@ -1889,8 +1915,8 @@
       "fm_id": 622091,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/borna-sosa-koeln-2627.jpg",
       "minutes": 80,
-      "lam": 0.0081,
-      "p": 0.0081
+      "lam": 0.0086,
+      "p": 0.0085
      },
      {
       "name": "Zieler",
@@ -1935,12 +1961,12 @@
       "name": "Caci"
      },
      {
-      "li_id": "eric-martel_20728",
-      "name": "Martel"
+      "li_id": "paul-nebel_20674",
+      "name": "Nebel"
      },
      {
-      "li_id": "kaishu-sano_36958",
-      "name": "Kaishu"
+      "li_id": "eric-martel_20728",
+      "name": "Martel"
      },
      {
       "li_id": "nadiem-amiri_5815",
@@ -2038,12 +2064,12 @@
     "rho": -0.07,
     "absence_factor": [
      [
-      0.9803,
-      1.0442
+      0.9753,
+      1.1084
      ],
      [
-      0.9505,
-      1.1202
+      0.9464,
+      1.1227
      ]
     ],
     "absences": {
@@ -2053,6 +2079,18 @@
        "fm_id": 1800401,
        "xg_share": 0.039,
        "minutes_share": 0.737
+      },
+      {
+       "name": "Dominik Kohr",
+       "fm_id": 303905,
+       "xg_share": 0.0,
+       "minutes_share": 0.07
+      },
+      {
+       "name": "Kaishu Sano",
+       "fm_id": 1033111,
+       "xg_share": 0.01,
+       "minutes_share": 1.0
       }
      ],
      "away": [
@@ -2093,6 +2131,12 @@
        "minutes_share": 0.378
       },
       {
+       "name": "Luca Waldschmidt",
+       "fm_id": 540073,
+       "xg_share": 0.008,
+       "minutes_share": 0.043
+      },
+      {
        "name": "Rav van den Berg",
        "fm_id": null,
        "xg_share": 0.0,
@@ -2106,7 +2150,7 @@
    "home": "SVE",
    "away": "HSV",
    "kickoff": "2026-12-19T14:30:00Z",
-   "made_at": "2026-12-17T20:37:55+00:00",
+   "made_at": "2026-12-18T15:44:49+00:00",
    "xg": [
     2.26,
     1.25
@@ -2177,7 +2221,12 @@
     "home_clean_sheet": 0.2856,
     "away_clean_sheet": 0.1045
    },
-   "odds": null,
+   "odds": {
+    "home": 0.5361,
+    "draw": 0.2334,
+    "away": 0.2305,
+    "source": "Schnitt der Buchmacher"
+   },
    "scorers": {
     "home": [
      {
@@ -2578,7 +2627,7 @@
    "home": "RBL",
    "away": "BVB",
    "kickoff": "2026-12-19T17:30:00Z",
-   "made_at": "2026-12-17T20:37:55+00:00",
+   "made_at": "2026-12-18T15:44:49+00:00",
    "xg": [
     2.71,
     1.25
@@ -2649,7 +2698,12 @@
     "home_clean_sheet": 0.2875,
     "away_clean_sheet": 0.0664
    },
-   "odds": null,
+   "odds": {
+    "home": 0.474,
+    "draw": 0.2277,
+    "away": 0.2983,
+    "source": "Schnitt der Buchmacher"
+   },
    "scorers": {
     "home": [
      {
@@ -2862,13 +2916,13 @@
       "p": 0.0322
      },
      {
-      "name": "Svensson",
-      "li_id": "daniel-svensson_38304",
-      "fm_id": 1209228,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/daniel-svensson-dortmund-2627.jpg",
-      "minutes": 45,
-      "lam": 0.0203,
-      "p": 0.0201
+      "name": "Ryerson",
+      "li_id": "julian-ryerson_18478",
+      "fm_id": 659272,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/julian-ryerson-dortmund-2627.jpg",
+      "minutes": 80,
+      "lam": 0.0069,
+      "p": 0.0069
      },
      {
       "name": "Gadou",
@@ -2887,15 +2941,6 @@
       "minutes": 80,
       "lam": 0.0045,
       "p": 0.0044
-     },
-     {
-      "name": "Ryerson",
-      "li_id": "julian-ryerson_18478",
-      "fm_id": 659272,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/julian-ryerson-dortmund-2627.jpg",
-      "minutes": 35.0,
-      "lam": 0.003,
-      "p": 0.003
      },
      {
       "name": "Meyer",
@@ -2982,8 +3027,8 @@
       "name": "N. Schlotterbeck"
      },
      {
-      "li_id": "maximilian-beier_20804",
-      "name": "Beier"
+      "li_id": "julian-ryerson_18478",
+      "name": "Ryerson"
      },
      {
       "li_id": "jobe-bellingham_38153",
@@ -2998,8 +3043,8 @@
       "name": "Chukwuemeka"
      },
      {
-      "li_id": "daniel-svensson_38304",
-      "name": "Svensson"
+      "li_id": "maximilian-beier_20804",
+      "name": "Beier"
      },
      {
       "li_id": "fabio-silva_22570",
@@ -3129,7 +3174,7 @@
    "home": "SCF",
    "away": "VFB",
    "kickoff": "2026-12-20T14:30:00Z",
-   "made_at": "2026-12-17T20:37:55+00:00",
+   "made_at": "2026-12-18T15:44:49+00:00",
    "xg": [
     2.25,
     1.18
@@ -3200,7 +3245,12 @@
     "home_clean_sheet": 0.3079,
     "away_clean_sheet": 0.1055
    },
-   "odds": null,
+   "odds": {
+    "home": 0.4928,
+    "draw": 0.2457,
+    "away": 0.2615,
+    "source": "Schnitt der Buchmacher"
+   },
    "scorers": {
     "home": [
      {
@@ -3258,6 +3308,15 @@
       "p": 0.1107
      },
      {
+      "name": "Kübler",
+      "li_id": "lukas-kuebler_1935",
+      "fm_id": 307209,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/lukas-kuebler-freiburg-2627.jpg",
+      "minutes": 45,
+      "lam": 0.1141,
+      "p": 0.1078
+     },
+     {
       "name": "Beste",
       "li_id": "niklas-beste_14520",
       "fm_id": 864157,
@@ -3274,15 +3333,6 @@
       "minutes": 17.5,
       "lam": 0.0933,
       "p": 0.0891
-     },
-     {
-      "name": "Kübler",
-      "li_id": "lukas-kuebler_1935",
-      "fm_id": 307209,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/lukas-kuebler-freiburg-2627.jpg",
-      "minutes": 35.0,
-      "lam": 0.0887,
-      "p": 0.0849
      },
      {
       "name": "Höler",
@@ -3316,9 +3366,9 @@
       "li_id": "jordy-makengo_26088",
       "fm_id": 1281108,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/jordy-makengo-freiburg-2627.jpg",
-      "minutes": 45,
-      "lam": 0.0077,
-      "p": 0.0077
+      "minutes": 35.0,
+      "lam": 0.006,
+      "p": 0.006
      },
      {
       "name": "Backhaus",
@@ -3484,8 +3534,8 @@
       "name": "Backhaus"
      },
      {
-      "li_id": "philipp-treu_20344",
-      "name": "Treu"
+      "li_id": "lukas-kuebler_1935",
+      "name": "Kübler"
      },
      {
       "li_id": "matthias-ginter_1835",
@@ -3496,8 +3546,8 @@
       "name": "Lienhart"
      },
      {
-      "li_id": "jordy-makengo_26088",
-      "name": "Makengo"
+      "li_id": "philipp-treu_20344",
+      "name": "Treu"
      },
      {
       "li_id": "maximilian-eggestein_6131",
@@ -3653,78 +3703,83 @@
    "home": "FCU",
    "away": "TSG",
    "kickoff": "2026-12-20T16:30:00Z",
-   "made_at": "2026-12-17T20:37:55+00:00",
+   "made_at": "2026-12-18T15:44:49+00:00",
    "xg": [
-    1.38,
-    2.19
+    1.35,
+    2.24
    ],
    "probs": [
-    0.2306,
-    0.2155,
-    0.5539
+    0.2177,
+    0.2113,
+    0.571
    ],
    "tip": [
     1,
     2
    ],
-   "tip_prob": 0.0932,
+   "tip_prob": 0.0935,
    "matrix": [
     [
-     0.0341,
-     0.0558,
-     0.0676,
-     0.0494,
-     0.0271,
+     0.0334,
+     0.056,
+     0.0694,
+     0.0519,
+     0.0291,
+     0.0131
+    ],
+    [
+     0.0313,
+     0.0892,
+     0.0935,
+     0.0699,
+     0.0392,
+     0.0176
+    ],
+    [
+     0.025,
+     0.0562,
+     0.063,
+     0.0471,
+     0.0264,
      0.0119
     ],
     [
-     0.0329,
-     0.091,
-     0.0932,
-     0.0681,
-     0.0373,
-     0.0164
+     0.0112,
+     0.0252,
+     0.0283,
+     0.0212,
+     0.0119,
+     0.0053
     ],
     [
-     0.0267,
-     0.0586,
-     0.0642,
-     0.0469,
-     0.0257,
-     0.0113
-    ],
-    [
-     0.0123,
-     0.0269,
-     0.0295,
-     0.0216,
-     0.0118,
-     0.0052
-    ],
-    [
-     0.0042,
-     0.0093,
-     0.0102,
-     0.0074,
-     0.0041,
+     0.0038,
+     0.0085,
+     0.0095,
+     0.0071,
+     0.004,
      0.0018
     ],
     [
-     0.0012,
+     0.001,
+     0.0023,
      0.0026,
-     0.0028,
-     0.002,
+     0.0019,
      0.0011,
      0.0005
     ]
    ],
    "markets": {
-    "over25": 0.6918,
-    "btts": 0.6703,
-    "home_clean_sheet": 0.1117,
-    "away_clean_sheet": 0.2521
+    "over25": 0.6957,
+    "btts": 0.6675,
+    "home_clean_sheet": 0.1061,
+    "away_clean_sheet": 0.2598
    },
-   "odds": null,
+   "odds": {
+    "home": 0.2473,
+    "draw": 0.2232,
+    "away": 0.5295,
+    "source": "Schnitt der Buchmacher"
+   },
    "scorers": {
     "home": [
      {
@@ -3733,8 +3788,8 @@
       "fm_id": 1047670,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/andrej-ilic-union-2627.jpg",
       "minutes": 80,
-      "lam": 0.45,
-      "p": 0.3624
+      "lam": 0.4401,
+      "p": 0.3561
      },
      {
       "name": "Haberer",
@@ -3742,8 +3797,8 @@
       "fm_id": 304354,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/janik-haberer-union-2627.jpg",
       "minutes": 80,
-      "lam": 0.2926,
-      "p": 0.2537
+      "lam": 0.2861,
+      "p": 0.2488
      },
      {
       "name": "Latte Lath",
@@ -3751,8 +3806,8 @@
       "fm_id": 783585,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/latte-lath-union-berlin-26-27-getty.jpg",
       "minutes": 45,
-      "lam": 0.1086,
-      "p": 0.1029
+      "lam": 0.1062,
+      "p": 0.1008
      },
      {
       "name": "Rothe",
@@ -3760,8 +3815,8 @@
       "fm_id": 1282582,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/tom-rothe-union-2627.jpg",
       "minutes": 80,
-      "lam": 0.1083,
-      "p": 0.1026
+      "lam": 0.1059,
+      "p": 0.1005
      },
      {
       "name": "Schäfer",
@@ -3769,8 +3824,8 @@
       "fm_id": 836726,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/andras-schaefer-union-2627.jpg",
       "minutes": 80,
-      "lam": 0.0842,
-      "p": 0.0807
+      "lam": 0.0823,
+      "p": 0.079
      },
      {
       "name": "Querfeld",
@@ -3778,8 +3833,8 @@
       "fm_id": 1199947,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/leopold-querfeld-union-2627.jpg",
       "minutes": 80,
-      "lam": 0.0746,
-      "p": 0.0719
+      "lam": 0.073,
+      "p": 0.0704
      },
      {
       "name": "Burke",
@@ -3787,8 +3842,8 @@
       "fm_id": 609504,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/oliver-burke-union-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.0646,
-      "p": 0.0625
+      "lam": 0.0632,
+      "p": 0.0612
      },
      {
       "name": "Aebischer",
@@ -3796,8 +3851,8 @@
       "fm_id": 792756,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/michel-aebischer-union-berlin-26-27-getty.jpg",
       "minutes": 80,
-      "lam": 0.0575,
-      "p": 0.0559
+      "lam": 0.0562,
+      "p": 0.0547
      },
      {
       "name": "Jeong",
@@ -3805,8 +3860,8 @@
       "fm_id": null,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/Woo-yeong-Jeong-union-2627.jpg",
       "minutes": 45,
-      "lam": 0.0494,
-      "p": 0.0482
+      "lam": 0.0483,
+      "p": 0.0472
      },
      {
       "name": "Van Den Bosch",
@@ -3814,8 +3869,8 @@
       "fm_id": 1231677,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/zeno-van-den-bosch-union-2627.jpg",
       "minutes": 80,
-      "lam": 0.0386,
-      "p": 0.0378
+      "lam": 0.0377,
+      "p": 0.037
      },
      {
       "name": "Friedrich",
@@ -3823,8 +3878,8 @@
       "fm_id": 530858,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/marvin-friedrich-union-berlin-26-27-getty.jpg",
       "minutes": 80,
-      "lam": 0.0068,
-      "p": 0.0068
+      "lam": 0.0067,
+      "p": 0.0067
      },
      {
       "name": "Kemlein",
@@ -3852,8 +3907,8 @@
       "fm_id": 969870,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/adam-hlozek-hoffenheim-2627.jpg",
       "minutes": 80,
-      "lam": 0.6415,
-      "p": 0.4735
+      "lam": 0.6568,
+      "p": 0.4815
      },
      {
       "name": "Asllani",
@@ -3861,17 +3916,8 @@
       "fm_id": 1219540,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/fisnik-asllani-hoffenheim-2627.jpg",
       "minutes": 80,
-      "lam": 0.5277,
-      "p": 0.4101
-     },
-     {
-      "name": "Prass",
-      "li_id": "alexander-prass_27057",
-      "fm_id": 1027194,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/alexander-prass-hoffenheim-2627.jpg",
-      "minutes": 80,
-      "lam": 0.2569,
-      "p": 0.2266
+      "lam": 0.5403,
+      "p": 0.4174
      },
      {
       "name": "Kramarić",
@@ -3879,8 +3925,8 @@
       "fm_id": 173461,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/andrej-kramaric-hoffenheim-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.2089,
-      "p": 0.1886
+      "lam": 0.2139,
+      "p": 0.1926
      },
      {
       "name": "Wimmer",
@@ -3888,8 +3934,17 @@
       "fm_id": 1073498,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/patrick-wimmer-hoffenheim-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.1478,
-      "p": 0.1374
+      "lam": 0.1513,
+      "p": 0.1404
+     },
+     {
+      "name": "Prass",
+      "li_id": "alexander-prass_27057",
+      "fm_id": 1027194,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/alexander-prass-hoffenheim-2627.jpg",
+      "minutes": 45,
+      "lam": 0.148,
+      "p": 0.1375
      },
      {
       "name": "Conté",
@@ -3897,8 +3952,26 @@
       "fm_id": 1338957,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/Bambase-Conte-hoffenheim-2627.jpg",
       "minutes": 45,
-      "lam": 0.1355,
-      "p": 0.1267
+      "lam": 0.1387,
+      "p": 0.1295
+     },
+     {
+      "name": "Daghim",
+      "li_id": "adam-daghim_37622",
+      "fm_id": 1353000,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/adam-daghim-hoffenheim-2627.jpg",
+      "minutes": 80,
+      "lam": 0.0742,
+      "p": 0.0715
+     },
+     {
+      "name": "Lenz",
+      "li_id": "cajetan-lenz_37065",
+      "fm_id": 1793498,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/Cajetan-Lenz-hoffenheim-2627.jpg",
+      "minutes": 35.0,
+      "lam": 0.0677,
+      "p": 0.0655
      },
      {
       "name": "Hranáč",
@@ -3906,8 +3979,8 @@
       "fm_id": 1225995,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/robin-hranac-hoffenheim-2627.jpg",
       "minutes": 80,
-      "lam": 0.0567,
-      "p": 0.0551
+      "lam": 0.058,
+      "p": 0.0564
      },
      {
       "name": "Rots",
@@ -3915,26 +3988,26 @@
       "fm_id": 1445416,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/mats-rots-hoffenheim-2627.jpg",
       "minutes": 80,
-      "lam": 0.045,
-      "p": 0.044
+      "lam": 0.0461,
+      "p": 0.045
      },
      {
-      "name": "Daghim",
-      "li_id": "adam-daghim_37622",
-      "fm_id": 1353000,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/adam-daghim-hoffenheim-2627.jpg",
-      "minutes": 45,
-      "lam": 0.0408,
-      "p": 0.0399
+      "name": "Abraha",
+      "li_id": "natnael-abraha_38435",
+      "fm_id": 1899713,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/Natnael-Abraha-hoffenheim-2627.jpg",
+      "minutes": 35.0,
+      "lam": 0.0254,
+      "p": 0.0251
      },
      {
       "name": "Machida",
       "li_id": "koki-machida_35863",
       "fm_id": 727817,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/koki-machida-hoffenheim-2627.jpg",
-      "minutes": 80,
-      "lam": 0.0321,
-      "p": 0.0316
+      "minutes": 45,
+      "lam": 0.0185,
+      "p": 0.0183
      },
      {
       "name": "Avdullahu",
@@ -3942,17 +4015,17 @@
       "fm_id": 1478148,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/leon-avdullahu-hoffenheim-2627.jpg",
       "minutes": 80,
-      "lam": 0.0147,
-      "p": 0.0146
+      "lam": 0.0151,
+      "p": 0.015
      },
      {
       "name": "Coufal",
       "li_id": "vladimir-coufal_11929",
       "fm_id": 307317,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/vladimir-coufal-hoffenheim-2627.jpg",
-      "minutes": 80,
-      "lam": 0.0046,
-      "p": 0.0046
+      "minutes": 45,
+      "lam": 0.0026,
+      "p": 0.0026
      },
      {
       "name": "Baumann",
@@ -4100,8 +4173,8 @@
     "rho": -0.07,
     "absence_factor": [
      [
-      0.9751,
-      1.0918
+      0.9537,
+      1.1178
      ],
      [
       0.9614,
@@ -4129,10 +4202,10 @@
        "minutes_share": 0.833
       },
       {
-       "name": "Robert Skov",
-       "fm_id": 447959,
-       "xg_share": 0.0,
-       "minutes_share": 0.001
+       "name": "Felix Uduokhai",
+       "fm_id": 767800,
+       "xg_share": 0.043,
+       "minutes_share": 0.434
       },
       {
        "name": "Stanley Nsoki",
@@ -4192,7 +4265,7 @@
    "home": "S04",
    "away": "BMG",
    "kickoff": "2026-12-20T18:30:00Z",
-   "made_at": "2026-12-17T20:37:55+00:00",
+   "made_at": "2026-12-18T15:44:49+00:00",
    "xg": [
     2.14,
     1.56
@@ -4263,7 +4336,12 @@
     "home_clean_sheet": 0.2099,
     "away_clean_sheet": 0.1172
    },
-   "odds": null,
+   "odds": {
+    "home": 0.4416,
+    "draw": 0.2524,
+    "away": 0.306,
+    "source": "Schnitt der Buchmacher"
+   },
    "scorers": {
     "home": [
      {
@@ -4373,8 +4451,17 @@
       "fm_id": 1793874,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/wael-mohya-gladbach-2627.jpg",
       "minutes": 80,
-      "lam": 0.3026,
-      "p": 0.2611
+      "lam": 0.2965,
+      "p": 0.2566
+     },
+     {
+      "name": "Kleindienst",
+      "li_id": "tim-kleindienst_6321",
+      "fm_id": 442728,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/tim-kleindienst-gladbach-2627.jpg",
+      "minutes": 80,
+      "lam": 0.2793,
+      "p": 0.2437
      },
      {
       "name": "Neuhaus",
@@ -4382,17 +4469,8 @@
       "fm_id": 764507,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/florian-neuhaus-gladbach-2627.jpg",
       "minutes": 80,
-      "lam": 0.1795,
-      "p": 0.1643
-     },
-     {
-      "name": "Kleindienst",
-      "li_id": "tim-kleindienst_6321",
-      "fm_id": 442728,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/tim-kleindienst-gladbach-2627.jpg",
-      "minutes": 45,
-      "lam": 0.1603,
-      "p": 0.1481
+      "lam": 0.1759,
+      "p": 0.1613
      },
      {
       "name": "Scally",
@@ -4400,8 +4478,8 @@
       "fm_id": 959696,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/joe-scally-gladbach-2627.jpg",
       "minutes": 80,
-      "lam": 0.1557,
-      "p": 0.1442
+      "lam": 0.1525,
+      "p": 0.1415
      },
      {
       "name": "Diks",
@@ -4409,8 +4487,8 @@
       "fm_id": 566158,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/kevin-diks-gladbach-2627.jpg",
       "minutes": 80,
-      "lam": 0.1398,
-      "p": 0.1304
+      "lam": 0.137,
+      "p": 0.128
      },
      {
       "name": "Bolin",
@@ -4418,8 +4496,8 @@
       "fm_id": 1351569,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/hugo-bolin-gladbach-2627.jpg",
       "minutes": 35.0,
-      "lam": 0.1248,
-      "p": 0.1173
+      "lam": 0.1222,
+      "p": 0.1151
      },
      {
       "name": "Uno",
@@ -4427,17 +4505,8 @@
       "fm_id": 1337143,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/zento-uno-gladbach-2627.jpg",
       "minutes": 80,
-      "lam": 0.1118,
-      "p": 0.1058
-     },
-     {
-      "name": "Machino",
-      "li_id": "shuto-machino_36130",
-      "fm_id": 915111,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/shuto-machino-gladbach-2627.jpg",
-      "minutes": 35.0,
-      "lam": 0.0951,
-      "p": 0.0907
+      "lam": 0.1096,
+      "p": 0.1038
      },
      {
       "name": "Honorat",
@@ -4445,8 +4514,8 @@
       "fm_id": 501543,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/franck-honorat-gladbach-2627.jpg",
       "minutes": 45,
-      "lam": 0.0689,
-      "p": 0.0666
+      "lam": 0.0675,
+      "p": 0.0653
      },
      {
       "name": "Itakura",
@@ -4454,8 +4523,8 @@
       "fm_id": 620917,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/ko-itakura-gladbach-2627.jpg",
       "minutes": 45,
-      "lam": 0.067,
-      "p": 0.0648
+      "lam": 0.0657,
+      "p": 0.0635
      },
      {
       "name": "Chiarodia",
@@ -4463,8 +4532,8 @@
       "fm_id": 1276331,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/fabio-chiarodia-gladbach-2627.jpg",
       "minutes": 80,
-      "lam": 0.0501,
-      "p": 0.0489
+      "lam": 0.0491,
+      "p": 0.0479
      },
      {
       "name": "Castrop",
@@ -4472,17 +4541,26 @@
       "fm_id": 1185902,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/jens-castrop-gladbach-2627.jpg",
       "minutes": 80,
-      "lam": 0.0449,
-      "p": 0.0439
+      "lam": 0.044,
+      "p": 0.043
+     },
+     {
+      "name": "Leszczyński",
+      "li_id": "jan-leszczynski_38925",
+      "fm_id": 1660228,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/Jan-Leszczynski-gladbach-2627.jpg",
+      "minutes": 17.5,
+      "lam": 0.0083,
+      "p": 0.0083
      },
      {
       "name": "Sander",
       "li_id": "philipp-sander_18612",
       "fm_id": 951918,
       "photo": "https://cdn.ligainsider.de/images/player/team/minor/philipp-sander-gladbach-2627.jpg",
-      "minutes": 35.0,
-      "lam": 0.014,
-      "p": 0.0139
+      "minutes": 17.5,
+      "lam": 0.0069,
+      "p": 0.0068
      },
      {
       "name": "Batz",
