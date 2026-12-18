@@ -4,12 +4,12 @@
  "home": "FCB",
  "away": "SVW",
  "kickoff": "2026-12-18T19:30:00Z",
- "updated_at": "2026-12-18T20:53:49+00:00",
+ "updated_at": "2026-12-18T20:54:51+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "54'",
+  "minute": "64'",
   "reason": null,
   "score": [
    1,
@@ -49,24 +49,24 @@
  ],
  "stats": {
   "BallPossesion": [
-   71,
-   29
+   67,
+   33
   ],
   "expected_goals": [
-   1.51,
+   1.78,
    0.33
   ],
   "total_shots": [
-   13,
-   4
+   17,
+   5
   ],
   "ShotsOnTarget": [
-   6,
+   8,
    2
   ],
   "touches_opp_box": [
-   32,
-   5
+   42,
+   10
   ],
   "big_chance": [
    2,
@@ -78,12 +78,12 @@
   ],
   "accurate_passes": [
    {
-    "n": 446,
+    "n": 506,
     "pct": 90
    },
    {
-    "n": 150,
-    "pct": 72
+    "n": 212,
+    "pct": 76
    }
   ],
   "yellow_cards": [
@@ -91,55 +91,55 @@
    0
   ],
   "corners": [
-   5,
+   7,
    1
   ],
   "blocked_shots": [
-   3,
-   0
+   4,
+   1
   ],
   "shots_inside_box": [
-   10,
-   3
+   12,
+   4
   ],
   "expected_goals_open_play": [
-   1.43,
+   1.67,
    0.18
   ],
   "expected_goals_set_play": [
-   0.08,
+   0.11,
    0.15
   ],
   "expected_goals_on_target": [
-   0.7,
+   1.02,
    0.34
   ],
   "passes": [
-   493,
-   207
+   563,
+   279
   ],
   "own_half_passes": [
-   83,
-   115
+   99,
+   158
   ],
   "opposition_half_passes": [
-   363,
-   35
+   407,
+   54
   ],
   "long_balls_accurate": [
    {
-    "n": 12,
+    "n": 17,
     "pct": 63
    },
    {
-    "n": 8,
-    "pct": 29
+    "n": 12,
+    "pct": 34
    }
   ],
   "accurate_crosses": [
    {
     "n": 2,
-    "pct": 17
+    "pct": 13
    },
    {
     "n": 1,
@@ -147,41 +147,41 @@
    }
   ],
   "Offsides": [
-   0,
+   1,
    0
   ],
   "tackles": [
-   12,
+   16,
    15
   ],
   "interceptions": [
-   10,
+   12,
    8
   ],
   "shot_blocks": [
-   0,
-   3
+   1,
+   4
   ],
   "clearances": [
    0,
-   18
+   23
   ],
   "keeper_saves": [
    2,
-   5
+   7
   ],
   "duel_won": [
-   23,
-   24
+   30,
+   25
   ],
   "ground_duels_won": [
    {
-    "n": 20,
-    "pct": 50
+    "n": 27,
+    "pct": 56
    },
    {
-    "n": 20,
-    "pct": 50
+    "n": 21,
+    "pct": 44
    }
   ],
   "aerials_won": [
@@ -196,12 +196,12 @@
   ],
   "dribbles_succeeded": [
    {
-    "n": 6,
-    "pct": 50
+    "n": 8,
+    "pct": 57
    },
    {
-    "n": 3,
-    "pct": 43
+    "n": 4,
+    "pct": 44
    }
   ],
   "red_cards": [
@@ -210,7 +210,7 @@
   ],
   "fouls": [
    2,
-   2
+   3
   ]
  },
  "momentum": [
@@ -428,51 +428,51 @@
   ],
   [
    52,
-   -5
+   -22
   ],
   [
    53,
-   null
+   -38
   ],
   [
    54,
-   null
+   -27
   ],
   [
    55,
-   null
+   11
   ],
   [
    56,
-   null
+   38
   ],
   [
    57,
-   null
+   38
   ],
   [
    58,
-   null
+   33
   ],
   [
    59,
-   null
+   54
   ],
   [
    60,
-   null
+   60
   ],
   [
    61,
-   null
+   81
   ],
   [
    62,
-   null
+   46
   ],
   [
    63,
-   null
+   57
   ],
   [
    64,
@@ -797,6 +797,19 @@
    "own_goal": false
   },
   {
+   "team": "FCB",
+   "player": "Luis Díaz",
+   "min": 50,
+   "x": 104.525862069,
+   "y": 67.6720379145,
+   "xg": 0.00668764766305685,
+   "xgot": 0.1055864542722702,
+   "situation": "FromCorner",
+   "type": "RightFoot",
+   "result": "saved",
+   "own_goal": false
+  },
+  {
    "team": "SVW",
    "player": "Marco Grüll",
    "min": 51,
@@ -808,25 +821,77 @@
    "type": "RightFoot",
    "result": "miss",
    "own_goal": false
+  },
+  {
+   "team": "FCB",
+   "player": "Tom Bischof",
+   "min": 57,
+   "x": 89.9,
+   "y": 42.8709375,
+   "xg": 0.059588197618722916,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "blocked",
+   "own_goal": false
+  },
+  {
+   "team": "FCB",
+   "player": "Michael Olise",
+   "min": 59,
+   "x": 80.5703883504,
+   "y": 27.194285714000003,
+   "xg": 0.021238211542367935,
+   "xgot": 0,
+   "situation": "FromCorner",
+   "type": "LeftFoot",
+   "result": "miss",
+   "own_goal": false
+  },
+  {
+   "team": "FCB",
+   "player": "Serge Gnabry",
+   "min": 61,
+   "x": 97.2807017537,
+   "y": 29.463571426999998,
+   "xg": 0.17623960971832275,
+   "xgot": 0.20749147236347198,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "saved",
+   "own_goal": false
+  },
+  {
+   "team": "SVW",
+   "player": "Justin Njinmah",
+   "min": 62,
+   "x": 91.9,
+   "y": 45.6822929897,
+   "xg": 0.0512,
+   "xgot": null,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "blocked",
+   "own_goal": false
   }
  ],
  "zones": {
   "home": {
-   "left": 23,
-   "center": 30,
-   "right": 47
+   "left": 26,
+   "center": 29,
+   "right": 45
   },
   "away": {
-   "left": 29,
-   "center": 36,
-   "right": 35
+   "left": 37,
+   "center": 31,
+   "right": 32
   }
  },
  "lineups": {
   "home": {
    "team": "FCB",
    "formation": "4-2-3-1",
-   "rating": 7.4,
+   "rating": 7.6,
    "players": [
     {
      "id": 1285872,
@@ -841,7 +906,7 @@
      "id": 950824,
      "name": "Josip Stanišić",
      "pos_id": 32,
-     "rating": 7.8,
+     "rating": 8.1,
      "captain": false,
      "x": 0.125,
      "y": 0.292
@@ -850,7 +915,7 @@
      "id": 658554,
      "name": "Dayot Upamecano",
      "pos_id": 34,
-     "rating": 7.2,
+     "rating": 7.4,
      "captain": true,
      "x": 0.375,
      "y": 0.292
@@ -859,7 +924,7 @@
      "id": 828159,
      "name": "Kim Min-Jae",
      "pos_id": 36,
-     "rating": 7.7,
+     "rating": 7.8,
      "captain": false,
      "x": 0.625,
      "y": 0.292
@@ -868,7 +933,7 @@
      "id": 751202,
      "name": "Alphonso Davies",
      "pos_id": 38,
-     "rating": 8.1,
+     "rating": 8.2,
      "captain": false,
      "x": 0.875,
      "y": 0.292
@@ -877,7 +942,7 @@
      "id": 1286183,
      "name": "Tom Bischof",
      "pos_id": 64,
-     "rating": 7.9,
+     "rating": 8.2,
      "captain": false,
      "x": 0.3,
      "y": 0.485
@@ -886,7 +951,7 @@
      "id": 1395447,
      "name": "Nathaniel Brown",
      "pos_id": 66,
-     "rating": 7.4,
+     "rating": 7.6,
      "captain": false,
      "x": 0.7,
      "y": 0.485
@@ -895,7 +960,7 @@
      "id": 1029063,
      "name": "Michael Olise",
      "pos_id": 83,
-     "rating": 6.5,
+     "rating": 6.7,
      "captain": false,
      "x": 0.162,
      "y": 0.678
@@ -913,7 +978,7 @@
      "id": 860914,
      "name": "Luis Díaz",
      "pos_id": 87,
-     "rating": 8.1,
+     "rating": 8.5,
      "captain": false,
      "x": 0.837,
      "y": 0.678
@@ -922,7 +987,7 @@
      "id": 385437,
      "name": "Serge Gnabry",
      "pos_id": 115,
-     "rating": 7,
+     "rating": 7.3,
      "captain": false,
      "x": 0.5,
      "y": 0.87
@@ -938,7 +1003,7 @@
      "id": 982692,
      "name": "Karl Hein",
      "pos_id": 11,
-     "rating": 6.5,
+     "rating": 6.9,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -947,7 +1012,7 @@
      "id": 1283403,
      "name": "Oskar Wójcik",
      "pos_id": 33,
-     "rating": 6.1,
+     "rating": 6.2,
      "captain": false,
      "x": 0.21,
      "y": 0.292
@@ -956,7 +1021,7 @@
      "id": 765998,
      "name": "Amos Pieper",
      "pos_id": 35,
-     "rating": 6.1,
+     "rating": 6.3,
      "captain": false,
      "x": 0.5,
      "y": 0.292
@@ -974,7 +1039,7 @@
      "id": 1353457,
      "name": "Arthur",
      "pos_id": 71,
-     "rating": 6.8,
+     "rating": 6.7,
      "captain": false,
      "x": 0.11,
      "y": 0.485
@@ -983,7 +1048,7 @@
      "id": 869326,
      "name": "Ludovit Reis",
      "pos_id": 73,
-     "rating": 6.3,
+     "rating": 6.2,
      "captain": false,
      "x": 0.305,
      "y": 0.485
@@ -992,7 +1057,7 @@
      "id": 919742,
      "name": "Senne Lynen",
      "pos_id": 75,
-     "rating": 5.9,
+     "rating": 6,
      "captain": true,
      "x": 0.5,
      "y": 0.485
@@ -1019,7 +1084,7 @@
      "id": 1137364,
      "name": "Justin Njinmah",
      "pos_id": 95,
-     "rating": 5.9,
+     "rating": 5.7,
      "captain": false,
      "x": 0.5,
      "y": 0.678
@@ -1028,7 +1093,7 @@
      "id": 276791,
      "name": "Niclas Füllkrug",
      "pos_id": 115,
-     "rating": 5.7,
+     "rating": 5.8,
      "captain": false,
      "x": 0.5,
      "y": 0.87
@@ -1048,12 +1113,13 @@
    "team": "SVW",
    "name": "Niclas Füllkrug",
    "keeper": false,
-   "rating": 5.71,
+   "rating": 5.75,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 16,
+   "touches": 24,
    "touches_box": 0,
+   "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
@@ -1065,17 +1131,17 @@
    "team": "FCB",
    "name": "Serge Gnabry",
    "keeper": false,
-   "rating": 6.97,
+   "rating": 7.28,
    "goals": 0,
    "assists": 0,
-   "xg": 0.72,
-   "xa": 0.04,
-   "shots": 4,
+   "xg": 0.9,
+   "xa": 0.05,
+   "shots": 5,
    "key_passes": 0,
-   "touches": 46,
-   "touches_box": 3,
+   "touches": 52,
+   "touches_box": 5,
    "dribbles": 0,
-   "final_third_passes": 3,
+   "final_third_passes": 4,
    "tackles": 0,
    "interceptions": 1,
    "recoveries": 1,
@@ -1104,18 +1170,18 @@
    "team": "FCB",
    "name": "Dayot Upamecano",
    "keeper": false,
-   "rating": 7.17,
+   "rating": 7.35,
    "goals": 0,
    "assists": 0,
    "xa": 0.03,
    "key_passes": 0,
-   "touches": 54,
+   "touches": 62,
    "touches_box": 2,
-   "final_third_passes": 8,
-   "tackles": 1,
+   "final_third_passes": 10,
+   "tackles": 2,
    "interceptions": 2,
-   "recoveries": 7,
-   "duels_won": 1,
+   "recoveries": 8,
+   "duels_won": 2,
    "duels_lost": 3
   },
   {
@@ -1129,21 +1195,21 @@
    "team": "FCB",
    "name": "Alphonso Davies",
    "keeper": false,
-   "rating": 8.05,
+   "rating": 8.19,
    "goals": 0,
    "assists": 1,
    "xg": 0.03,
-   "xa": 0.09,
+   "xa": 0.11,
    "shots": 1,
    "key_passes": 1,
-   "touches": 62,
-   "touches_box": 3,
-   "dribbles": 1,
+   "touches": 72,
+   "touches_box": 6,
+   "dribbles": 2,
    "final_third_passes": 3,
-   "tackles": 2,
+   "tackles": 3,
    "interceptions": 1,
    "recoveries": 5,
-   "duels_won": 3,
+   "duels_won": 5,
    "duels_lost": 3
   },
   {
@@ -1151,34 +1217,34 @@
    "team": "SVW",
    "name": "Amos Pieper",
    "keeper": false,
-   "rating": 6.06,
+   "rating": 6.3,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 27,
+   "touches": 39,
    "touches_box": 0,
    "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 1
+   "recoveries": 3
   },
   {
    "id": 828159,
    "team": "FCB",
    "name": "Kim Min-Jae",
    "keeper": false,
-   "rating": 7.66,
+   "rating": 7.84,
    "goals": 0,
    "assists": 0,
    "xa": 0.03,
    "key_passes": 0,
-   "touches": 59,
+   "touches": 66,
    "touches_box": 0,
-   "final_third_passes": 10,
-   "tackles": 2,
-   "interceptions": 3,
-   "recoveries": 5,
-   "duels_won": 5
+   "final_third_passes": 11,
+   "tackles": 3,
+   "interceptions": 4,
+   "recoveries": 6,
+   "duels_won": 6
   },
   {
    "id": 851626,
@@ -1191,19 +1257,19 @@
    "team": "FCB",
    "name": "Luis Díaz",
    "keeper": false,
-   "rating": 8.13,
+   "rating": 8.45,
    "goals": 1,
    "assists": 0,
-   "xg": 0.44,
-   "xa": 0.63,
-   "shots": 3,
-   "key_passes": 2,
-   "touches": 53,
-   "touches_box": 10,
+   "xg": 0.45,
+   "xa": 0.68,
+   "shots": 4,
+   "key_passes": 3,
+   "touches": 64,
+   "touches_box": 12,
    "dribbles": 3,
    "final_third_passes": 1,
    "tackles": 2,
-   "interceptions": 0,
+   "interceptions": 1,
    "recoveries": 1,
    "duels_won": 5,
    "duels_lost": 6
@@ -1213,34 +1279,35 @@
    "team": "SVW",
    "name": "Ludovit Reis",
    "keeper": false,
-   "rating": 6.26,
+   "rating": 6.19,
    "goals": 0,
    "assists": 0,
-   "xa": 0.04,
+   "xa": 0.23,
    "key_passes": 0,
-   "touches": 37,
+   "touches": 52,
    "touches_box": 0,
    "dribbles": 1,
+   "final_third_passes": 2,
    "tackles": 3,
    "interceptions": 1,
-   "recoveries": 2,
+   "recoveries": 4,
    "duels_won": 5,
-   "duels_lost": 3
+   "duels_lost": 5
   },
   {
    "id": 919742,
    "team": "SVW",
    "name": "Senne Lynen",
    "keeper": false,
-   "rating": 5.94,
+   "rating": 5.97,
    "goals": 0,
    "assists": 0,
    "xa": 0.22,
    "key_passes": 0,
-   "touches": 30,
+   "touches": 43,
    "touches_box": 0,
    "dribbles": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 2,
    "interceptions": 1,
    "recoveries": 3,
@@ -1258,19 +1325,19 @@
    "team": "FCB",
    "name": "Josip Stanišić",
    "keeper": false,
-   "rating": 7.83,
+   "rating": 8.14,
    "goals": 0,
    "assists": 0,
-   "xa": 0.25,
+   "xa": 0.28,
    "key_passes": 2,
-   "touches": 81,
+   "touches": 95,
    "touches_box": 2,
-   "dribbles": 0,
-   "final_third_passes": 12,
+   "dribbles": 1,
+   "final_third_passes": 13,
    "tackles": 1,
    "interceptions": 2,
-   "recoveries": 5,
-   "duels_won": 1,
+   "recoveries": 7,
+   "duels_won": 2,
    "duels_lost": 1
   },
   {
@@ -1278,9 +1345,9 @@
    "team": "SVW",
    "name": "Karl Hein",
    "keeper": true,
-   "rating": 6.52,
-   "recoveries": 9,
-   "touches": 30,
+   "rating": 6.88,
+   "recoveries": 12,
+   "touches": 39,
    "tackles": 0,
    "final_third_passes": 4,
    "interceptions": 0
@@ -1290,15 +1357,15 @@
    "team": "SVW",
    "name": "Marco Grüll",
    "keeper": false,
-   "rating": 6.71,
+   "rating": 6.74,
    "goals": 0,
    "assists": 0,
    "xg": 0.06,
-   "xa": 0.13,
+   "xa": 0.14,
    "shots": 1,
    "key_passes": 2,
-   "touches": 28,
-   "touches_box": 1,
+   "touches": 36,
+   "touches_box": 3,
    "dribbles": 1,
    "final_third_passes": 1,
    "tackles": 3,
@@ -1312,18 +1379,20 @@
    "team": "FCB",
    "name": "Michael Olise",
    "keeper": false,
-   "rating": 6.5,
+   "rating": 6.68,
    "goals": 0,
    "assists": 0,
-   "xa": 0.13,
+   "xg": 0.02,
+   "xa": 0.17,
+   "shots": 1,
    "key_passes": 0,
-   "touches": 74,
-   "touches_box": 5,
+   "touches": 90,
+   "touches_box": 6,
    "dribbles": 1,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 1,
    "interceptions": 0,
-   "recoveries": 0,
+   "recoveries": 1,
    "duels_won": 2,
    "duels_lost": 7
   },
@@ -1338,38 +1407,39 @@
    "team": "SVW",
    "name": "Justin Njinmah",
    "keeper": false,
-   "rating": 5.89,
+   "rating": 5.74,
    "goals": 0,
    "assists": 0,
    "xg": 0.12,
-   "shots": 1,
+   "shots": 2,
    "key_passes": 0,
-   "touches": 17,
-   "touches_box": 0,
+   "touches": 22,
+   "touches_box": 3,
    "dribbles": 0,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 5,
    "duels_won": 1,
-   "duels_lost": 6
+   "duels_lost": 8
   },
   {
    "id": 1146376,
    "team": "SVW",
    "name": "Eren Dinkçi",
    "keeper": false,
-   "rating": 6.16,
+   "rating": 6.15,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 23,
+   "touches": 30,
    "touches_box": 0,
-   "final_third_passes": 3,
+   "dribbles": 1,
+   "final_third_passes": 4,
    "tackles": 3,
    "interceptions": 0,
-   "recoveries": 3,
-   "duels_won": 3,
-   "duels_lost": 2
+   "recoveries": 4,
+   "duels_won": 4,
+   "duels_lost": 4
   },
   {
    "id": 1276988,
@@ -1382,13 +1452,13 @@
    "team": "SVW",
    "name": "Oskar Wójcik",
    "keeper": false,
-   "rating": 6.14,
+   "rating": 6.18,
    "goals": 0,
    "assists": 0,
    "xg": 0.08,
    "shots": 1,
    "key_passes": 0,
-   "touches": 34,
+   "touches": 44,
    "touches_box": 1,
    "final_third_passes": 1,
    "tackles": 0,
@@ -1403,8 +1473,8 @@
    "name": "Jonas Urbig",
    "keeper": true,
    "rating": 6.78,
-   "recoveries": 3,
-   "touches": 12,
+   "recoveries": 4,
+   "touches": 16,
    "tackles": 0,
    "final_third_passes": 1,
    "interceptions": 0
@@ -1414,21 +1484,21 @@
    "team": "FCB",
    "name": "Tom Bischof",
    "keeper": false,
-   "rating": 7.93,
+   "rating": 8.16,
    "goals": 0,
    "assists": 0,
-   "xg": 0.06,
-   "xa": 0.11,
-   "shots": 2,
+   "xg": 0.12,
+   "xa": 0.14,
+   "shots": 3,
    "key_passes": 2,
-   "touches": 90,
-   "touches_box": 1,
+   "touches": 104,
+   "touches_box": 3,
    "dribbles": 1,
-   "final_third_passes": 17,
-   "tackles": 0,
+   "final_third_passes": 19,
+   "tackles": 1,
    "interceptions": 0,
-   "recoveries": 7,
-   "duels_won": 3,
+   "recoveries": 10,
+   "duels_won": 4,
    "duels_lost": 1
   },
   {
@@ -1442,39 +1512,39 @@
    "team": "SVW",
    "name": "Arthur",
    "keeper": false,
-   "rating": 6.76,
+   "rating": 6.67,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 39,
+   "touches": 46,
    "touches_box": 0,
    "dribbles": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 1,
    "interceptions": 4,
-   "recoveries": 7,
+   "recoveries": 8,
    "duels_won": 3,
-   "duels_lost": 2
+   "duels_lost": 3
   },
   {
    "id": 1395447,
    "team": "FCB",
    "name": "Nathaniel Brown",
    "keeper": false,
-   "rating": 7.43,
+   "rating": 7.57,
    "goals": 0,
    "assists": 0,
    "xg": 0.13,
-   "xa": 0.24,
+   "xa": 0.25,
    "shots": 2,
    "key_passes": 4,
-   "touches": 50,
+   "touches": 56,
    "touches_box": 4,
    "final_third_passes": 2,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 2,
-   "duels_won": 1,
+   "duels_won": 2,
    "duels_lost": 1
   },
   {
@@ -1482,16 +1552,17 @@
    "team": "SVW",
    "name": "Mick Schmetgens",
    "keeper": false,
-   "rating": 6.71,
+   "rating": 6.73,
    "goals": 0,
    "assists": 0,
    "xg": 0.07,
    "xa": 0.03,
    "shots": 1,
    "key_passes": 1,
-   "touches": 26,
+   "touches": 35,
    "touches_box": 3,
    "dribbles": 1,
+   "final_third_passes": 1,
    "tackles": 2,
    "interceptions": 1,
    "recoveries": 0,
@@ -1503,20 +1574,21 @@
    "team": "FCB",
    "name": "Lennart Karl",
    "keeper": false,
-   "rating": 6.99,
+   "rating": 6.98,
    "goals": 0,
    "assists": 0,
    "xg": 0.12,
    "xa": 0.02,
    "shots": 1,
    "key_passes": 0,
-   "touches": 26,
+   "touches": 29,
    "touches_box": 2,
    "final_third_passes": 2,
    "tackles": 2,
    "interceptions": 1,
    "recoveries": 2,
-   "duels_won": 2
+   "duels_won": 2,
+   "duels_lost": 1
   },
   {
    "id": 1740666,
