@@ -72,9 +72,9 @@
    2
   ],
   "probs": [
-   0.2206,
-   0.2106,
-   0.5688
+   0.2228,
+   0.2118,
+   0.5653
   ]
  },
  "strengths": [
@@ -86,6 +86,13 @@
    "rank": 1
   },
   {
+   "key": "aerial_rate",
+   "label": "Luftzweikämpfe gewonnen",
+   "value": 0.5531,
+   "fmt": "pct",
+   "rank": 1
+  },
+  {
    "key": "press_ratio",
    "label": "PPDA (Pässe des Gegners pro Ballgewinn)",
    "value": 6.0003,
@@ -93,16 +100,9 @@
    "rank": 2
   },
   {
-   "key": "aerial_rate",
-   "label": "Luftzweikämpfe gewonnen",
-   "value": 0.5531,
-   "fmt": "pct",
-   "rank": 2
-  },
-  {
-   "key": "big_chances_pg",
-   "label": "Großchancen pro Spiel",
-   "value": 3.8462,
+   "key": "interceptions_pg",
+   "label": "Abgefangene Bälle pro Spiel",
+   "value": 12.3846,
    "fmt": "dec1",
    "rank": 3
   }
@@ -320,7 +320,7 @@
     "label": "Großchancen pro Spiel",
     "value": 3.8462,
     "fmt": "dec1",
-    "rank": 3
+    "rank": 4
    },
    {
     "key": "xg_per_shot",
@@ -392,7 +392,7 @@
     "label": "Zugelassene xG pro Spiel",
     "value": 1.5762,
     "fmt": "dec2",
-    "rank": 5
+    "rank": 4
    },
    {
     "key": "shots_against_pg",
@@ -438,7 +438,7 @@
     "label": "Ecken pro Spiel",
     "value": 5.9231,
     "fmt": "dec1",
-    "rank": 5
+    "rank": 6
    }
   ],
   "goals_for": 2,
