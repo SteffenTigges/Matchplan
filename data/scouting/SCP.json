@@ -44,9 +44,9 @@
    1
   ],
   "probs": [
-   0.6882,
-   0.1618,
-   0.1499
+   0.6873,
+   0.1625,
+   0.1502
   ]
  },
  "strengths": [
@@ -81,18 +81,18 @@
  ],
  "weaknesses": [
   {
+   "key": "xg_per_shot",
+   "label": "xG pro Schuss",
+   "value": 0.1014,
+   "fmt": "dec2",
+   "rank": 17
+  },
+  {
    "key": "big_chances_against_pg",
    "label": "Zugelassene Großchancen pro Spiel",
    "value": 4.0769,
    "fmt": "dec1",
    "rank": 17
-  },
-  {
-   "key": "xg_per_shot",
-   "label": "xG pro Schuss",
-   "value": 0.1014,
-   "fmt": "dec2",
-   "rank": 16
   },
   {
    "key": "xgot_pg",
@@ -198,7 +198,7 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.357,
     "fmt": "pct",
-    "rank": 14
+    "rank": 13
    },
    {
     "key": "long_ball_accuracy",
@@ -292,7 +292,7 @@
     "label": "xG pro Schuss",
     "value": 0.1014,
     "fmt": "dec2",
-    "rank": 16
+    "rank": 17
    },
    {
     "key": "goals_minus_xg",

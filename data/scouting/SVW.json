@@ -1,7 +1,7 @@
 {
  "team": "SVW",
  "matches": 14,
- "fotmob_matches": 13,
+ "fotmob_matches": 14,
  "idea": {
   "formations": [
    {
@@ -10,6 +10,10 @@
    },
    {
     "formation": "3-4-3",
+    "games": 1
+   },
+   {
+    "formation": "3-5-1-1",
     "games": 1
    },
    {
@@ -38,7 +42,7 @@
   {
    "key": "goals_minus_xg",
    "label": "Tore minus xG",
-   "value": 4.73,
+   "value": 3.74,
    "fmt": "signed1",
    "rank": 2
   }
@@ -47,21 +51,28 @@
   {
    "key": "xg_setplay_pg",
    "label": "xG nach Standards pro Spiel",
-   "value": 0.2769,
+   "value": 0.2679,
    "fmt": "dec2",
    "rank": 18
   },
   {
    "key": "xg_per_shot",
    "label": "xG pro Schuss",
-   "value": 0.1008,
+   "value": 0.1022,
    "fmt": "dec2",
-   "rank": 17
+   "rank": 16
+  },
+  {
+   "key": "corners_pg",
+   "label": "Ecken pro Spiel",
+   "value": 3.7857,
+   "fmt": "dec1",
+   "rank": 16
   },
   {
    "key": "dribbles_pg",
    "label": "Erfolgreiche Dribblings pro Spiel",
-   "value": 5.7692,
+   "value": 5.9286,
    "fmt": "dec1",
    "rank": 16
   }
@@ -88,7 +99,7 @@
     {
      "key": "goals_minus_xg",
      "label": "Tore minus xG",
-     "value": 4.73,
+     "value": 3.74,
      "fmt": "signed1",
      "rank": 2
     }
@@ -100,70 +111,70 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.4738,
+    "value": 0.4657,
     "fmt": "pct",
-    "rank": 11
+    "rank": 12
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8209,
+    "value": 0.8204,
     "fmt": "pct",
     "rank": 9
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3586,
+    "value": 0.3544,
     "fmt": "pct",
-    "rank": 12
+    "rank": 14
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.5196,
+    "value": 0.514,
     "fmt": "pct",
     "rank": 4
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2534,
+    "value": 0.2496,
     "fmt": "pct",
-    "rank": 11
+    "rank": 12
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.4385,
+    "value": 0.4206,
     "fmt": "pct",
-    "rank": 13
+    "rank": 15
    }
   ],
   "zones": {
-   "left": 36.2,
-   "center": 29.5,
-   "right": 34.2
+   "left": 36.3,
+   "center": 29.9,
+   "right": 33.8
   }
  },
  "scoring": {
   "situations": {
    "Spielaufbau": {
     "goals": 15,
-    "xg": 11.29,
-    "shots": 129,
+    "xg": 12.01,
+    "shots": 133,
     "share": 0.6
    },
    "Konter": {
     "goals": 0,
-    "xg": 3.09,
-    "shots": 23,
+    "xg": 3.21,
+    "shots": 24,
     "share": 0.0
    },
    "Standard": {
     "goals": 7,
-    "xg": 3.62,
-    "shots": 46,
+    "xg": 3.77,
+    "shots": 48,
     "share": 0.28
    },
    "Elfmeter": {
@@ -182,40 +193,40 @@
    10
   ],
   "goals": 25,
-  "inside_box": 0.647,
+  "inside_box": 0.654,
   "metrics": [
    {
     "key": "goals_pg",
     "label": "Tore pro Spiel",
-    "value": 1.9231,
+    "value": 1.7857,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 8
    },
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.5592,
+    "value": 1.5186,
     "fmt": "dec2",
-    "rank": 13
+    "rank": 14
    },
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 2.6154,
+    "value": 2.5,
     "fmt": "dec1",
-    "rank": 12
+    "rank": 13
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1008,
+    "value": 0.1022,
     "fmt": "dec2",
-    "rank": 17
+    "rank": 16
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 4.73,
+    "value": 3.74,
     "fmt": "signed1",
     "rank": 2
    }
@@ -224,28 +235,28 @@
  "conceding": {
   "situations": {
    "Spielaufbau": {
-    "goals": 10,
-    "xg": 11.77,
-    "shots": 131,
-    "share": 0.455
+    "goals": 11,
+    "xg": 13.7,
+    "shots": 144,
+    "share": 0.458
    },
    "Konter": {
     "goals": 6,
-    "xg": 4.61,
-    "shots": 18,
-    "share": 0.273
+    "xg": 4.68,
+    "shots": 19,
+    "share": 0.25
    },
    "Standard": {
-    "goals": 5,
-    "xg": 4.78,
-    "shots": 70,
-    "share": 0.227
+    "goals": 6,
+    "xg": 5.0,
+    "shots": 75,
+    "share": 0.25
    },
    "Elfmeter": {
     "goals": 1,
     "xg": 1.58,
     "shots": 2,
-    "share": 0.045
+    "share": 0.042
    }
   },
   "bands": [
@@ -258,36 +269,36 @@
   ],
   "goals": 25,
   "opp_zones": {
-   "left": 34.3,
-   "center": 29.1,
-   "right": 36.6
+   "left": 33.9,
+   "center": 29.0,
+   "right": 37.1
   },
   "metrics": [
    {
     "key": "against_pg",
     "label": "Gegentore pro Spiel",
-    "value": 1.7692,
+    "value": 1.7857,
     "fmt": "dec2",
-    "rank": 8
+    "rank": 10
    },
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.7362,
+    "value": 1.7707,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 9
    },
    {
     "key": "shots_against_pg",
     "label": "Zugelassene Schüsse pro Spiel",
-    "value": 17.0,
+    "value": 17.1429,
     "fmt": "dec1",
     "rank": 13
    },
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 2.4615,
+    "value": 2.5,
     "fmt": "dec1",
     "rank": 5
    },
@@ -305,40 +316,40 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.2769,
+    "value": 0.2679,
     "fmt": "dec2",
     "rank": 18
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.3754,
+    "value": 0.3643,
     "fmt": "dec2",
     "rank": 5
    },
    {
     "key": "corners_pg",
     "label": "Ecken pro Spiel",
-    "value": 4.0,
+    "value": 3.7857,
     "fmt": "dec1",
-    "rank": 15
+    "rank": 16
    }
   ],
   "goals_for": 7,
-  "goals_against": 5,
-  "corners_against": 6.15
+  "goals_against": 6,
+  "corners_against": 6.29
  },
  "key_players": [
   {
    "id": 276791,
    "name": "Niclas Füllkrug",
    "pos": "ST",
-   "minutes": 1106,
+   "minutes": 1196,
    "goals": 11,
    "assists": 1,
-   "rating": 7.75,
-   "xg90": 0.63,
-   "xa90": 0.15,
+   "rating": 7.65,
+   "xg90": 0.59,
+   "xa90": 0.14,
    "why": [
     "Penalty goals (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
@@ -348,12 +359,12 @@
    "id": 1024292,
    "name": "Marco Grüll",
    "pos": "LW",
-   "minutes": 909,
+   "minutes": 999,
    "goals": 2,
    "assists": 7,
-   "rating": 7.74,
-   "xg90": 0.16,
-   "xa90": 0.22,
+   "rating": 7.68,
+   "xg90": 0.15,
+   "xa90": 0.21,
    "why": [
     "Rote Karten (100. Perzentil)",
     "Vorlagen (96. Perzentil)"
@@ -363,7 +374,7 @@
    "id": 1315344,
    "name": "Chuki",
    "pos": "AM",
-   "minutes": 948,
+   "minutes": 952,
    "goals": 0,
    "assists": 3,
    "rating": 6.96,
@@ -378,11 +389,11 @@
    "id": 1146376,
    "name": "Eren Dinkçi",
    "pos": "RW",
-   "minutes": 891,
+   "minutes": 977,
    "goals": 4,
    "assists": 1,
-   "rating": 7.09,
-   "xg90": 0.25,
+   "rating": 7.04,
+   "xg90": 0.23,
    "xa90": 0.07,
    "why": [
     "Gelbe Karten (100. Perzentil)",
@@ -393,12 +404,12 @@
    "id": 869326,
    "name": "Ludovit Reis",
    "pos": "DM",
-   "minutes": 1119,
+   "minutes": 1209,
    "goals": 2,
    "assists": 1,
-   "rating": 7.3,
-   "xg90": 0.16,
-   "xa90": 0.05,
+   "rating": 7.28,
+   "xg90": 0.19,
+   "xa90": 0.06,
    "why": [
     "Rote Karten (100. Perzentil)",
     "Tacklings (93. Perzentil)"
@@ -407,22 +418,22 @@
  ],
  "lines": {
   "Angriff": {
-   "id": 276791,
-   "name": "Niclas Füllkrug",
-   "rating": 7.75,
-   "minutes": 1106
+   "id": 1024292,
+   "name": "Marco Grüll",
+   "rating": 7.68,
+   "minutes": 999
   },
   "Abwehr": {
    "id": 1353457,
    "name": "Arthur",
-   "rating": 7.12,
-   "minutes": 902
+   "rating": 7.16,
+   "minutes": 988
   },
   "Mittelfeld": {
    "id": 869326,
    "name": "Ludovit Reis",
-   "rating": 7.3,
-   "minutes": 1119
+   "rating": 7.28,
+   "minutes": 1209
   }
  },
  "load": [
@@ -451,63 +462,63 @@
    "full": true
   },
   {
-   "id": 1146376,
-   "name": "Eren Dinkçi",
-   "minutes": 268,
-   "full": true
-  },
-  {
-   "id": 767789,
-   "name": "Marco Friedl",
-   "minutes": 254,
-   "full": true
-  },
-  {
    "id": 1714103,
    "name": "Mick Schmetgens",
-   "minutes": 225,
-   "full": false
+   "minutes": 270,
+   "full": true
   },
   {
-   "id": 1315344,
-   "name": "Chuki",
-   "minutes": 223,
-   "full": false
-  },
-  {
-   "id": 1111980,
-   "name": "Youri Regeer",
-   "minutes": 206,
-   "full": false
-  },
-  {
-   "id": 969856,
-   "name": "Olivier Deman",
-   "minutes": 150,
-   "full": false
-  },
-  {
-   "id": 1353457,
-   "name": "Arthur",
-   "minutes": 150,
-   "full": false
+   "id": 1146376,
+   "name": "Eren Dinkçi",
+   "minutes": 264,
+   "full": true
   },
   {
    "id": 1024292,
    "name": "Marco Grüll",
-   "minutes": 127,
+   "minutes": 217,
    "full": false
   },
   {
    "id": 919742,
    "name": "Senne Lynen",
-   "minutes": 91,
+   "minutes": 177,
    "full": false
   },
   {
-   "id": 298823,
-   "name": "Mitchell Weiser",
-   "minutes": 63,
+   "id": 767789,
+   "name": "Marco Friedl",
+   "minutes": 164,
+   "full": false
+  },
+  {
+   "id": 1315344,
+   "name": "Chuki",
+   "minutes": 148,
+   "full": false
+  },
+  {
+   "id": 1353457,
+   "name": "Arthur",
+   "minutes": 146,
+   "full": false
+  },
+  {
+   "id": 1111980,
+   "name": "Youri Regeer",
+   "minutes": 120,
+   "full": false
+  },
+  {
+   "id": 1283403,
+   "name": "Oskar Wójcik",
+   "minutes": 98,
+   "full": false
+  },
+  {
+   "id": 969856,
+   "name": "Olivier Deman",
+   "minutes": 78,
    "full": false
   }
  ],
