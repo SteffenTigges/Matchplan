@@ -24,9 +24,9 @@
      {
       "key": "won_att3_pg",
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-      "value": 4.5,
+      "value": 4.4,
       "fmt": "dec1",
-      "rank": 4
+      "rank": 5
      }
     ]
    },
@@ -61,14 +61,7 @@
   {
    "key": "press_ratio",
    "label": "PPDA (Pässe des Gegners pro Ballgewinn)",
-   "value": 6.2557,
-   "fmt": "dec1",
-   "rank": 3
-  },
-  {
-   "key": "won_mid_pg",
-   "label": "Ballgewinne im Mittelfeld pro Spiel",
-   "value": 22.54,
+   "value": 6.5487,
    "fmt": "dec1",
    "rank": 3
   },
@@ -102,19 +95,6 @@
      "rank": 18
     }
    ]
-  },
-  {
-   "key": "press",
-   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
-   "evidence": [
-    {
-     "key": "won_att3_pg",
-     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 4.5,
-     "fmt": "dec1",
-     "rank": 4
-    }
-   ]
   }
  ],
  "findings": [
@@ -132,26 +112,26 @@
    ]
   },
   {
-   "key": "press",
-   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
-   "evidence": [
-    {
-     "key": "won_att3_pg",
-     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 4.5,
-     "fmt": "dec1",
-     "rank": 4
-    }
-   ]
-  },
-  {
    "key": "strength",
    "text": "Stark: PPDA (Pässe des Gegners pro Ballgewinn) (Platz 3)",
    "evidence": [
     {
      "key": "press_ratio",
      "label": "PPDA (Pässe des Gegners pro Ballgewinn)",
-     "value": 6.2557,
+     "value": 6.5487,
+     "fmt": "dec1",
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: Ecken pro Spiel (Platz 3)",
+   "evidence": [
+    {
+     "key": "corners_pg",
+     "label": "Ecken pro Spiel",
+     "value": 6.6923,
      "fmt": "dec1",
      "rank": 3
     }

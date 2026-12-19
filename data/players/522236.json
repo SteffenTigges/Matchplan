@@ -24,35 +24,35 @@
    "key": "saves",
    "title": "Paraden",
    "value": 15,
-   "per90": 3.75,
-   "pct": 52,
+   "per90": 3,
+   "pct": 34.48275862068966,
    "fmt": "number"
   },
   {
    "group": "Torwartspiel",
    "key": "save_percentage",
    "title": "Paradenquote",
-   "value": 62.5,
-   "per90": 62.5,
-   "pct": 24,
+   "value": 60.0,
+   "per90": 60,
+   "pct": 13.793103448275861,
    "fmt": "percent"
   },
   {
    "group": "Torwartspiel",
    "key": "goals_conceded",
    "title": "Gegentore",
-   "value": 9,
-   "per90": 2.25,
-   "pct": 12,
+   "value": 10,
+   "per90": 2,
+   "pct": 24.137931034482758,
    "fmt": "number"
   },
   {
    "group": "Torwartspiel",
    "key": "goals_prevented",
    "title": "Verhinderte Tore",
-   "value": 2.26,
-   "per90": 0.5643999999999999,
-   "pct": 92,
+   "value": 1.97,
+   "per90": 0.39441999999999994,
+   "pct": 82.75862068965517,
    "fmt": "fraction"
   },
   {
@@ -78,53 +78,53 @@
    "key": "keeper_sweeper",
    "title": "Acted as sweeper",
    "value": 7,
-   "per90": 1.75,
-   "pct": 92,
+   "per90": 1.4,
+   "pct": 86.20689655172413,
    "fmt": "number"
   },
   {
    "group": "Torwartspiel",
    "key": "keeper_high_claim",
    "title": "High claims",
-   "value": 2,
-   "per90": 0.5,
-   "pct": 24,
+   "value": 4,
+   "per90": 0.8,
+   "pct": 44.827586206896555,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "successful_passes",
    "title": "Angekommene Pässe",
-   "value": 107,
-   "per90": 26.75,
-   "pct": 68,
+   "value": 121,
+   "per90": 24.2,
+   "pct": 55.172413793103445,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "successful_passes_accuracy",
    "title": "Passquote",
-   "value": 68.2,
-   "per90": 68.15286624203821,
-   "pct": 44,
+   "value": 64.7,
+   "per90": 64.70588235294117,
+   "pct": 34.48275862068966,
    "fmt": "percent"
   },
   {
    "group": "Distribution",
    "key": "long_balls_accurate",
    "title": "Lange Bälle angekommen",
-   "value": 28,
-   "per90": 7,
-   "pct": 52,
+   "value": 32,
+   "per90": 6.4,
+   "pct": 51.724137931034484,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "long_ball_succeeeded_accuracy",
    "title": "Quote lange Bälle",
-   "value": 35.9,
-   "per90": 35.8974358974359,
-   "pct": 32,
+   "value": 32.7,
+   "per90": 32.6530612244898,
+   "pct": 20.689655172413794,
    "fmt": "percent"
   },
   {
@@ -132,17 +132,17 @@
    "key": "expected_assists",
    "title": "xA",
    "value": 0.01,
-   "per90": 0.0024135924999999997,
-   "pct": 36,
+   "per90": 0.0019380439999999999,
+   "pct": 37.93103448275862,
    "fmt": "fraction"
   },
   {
    "group": "Disziplin",
    "key": "yellow_cards",
    "title": "Gelbe Karten",
-   "value": 0,
-   "per90": 0,
-   "pct": 100,
+   "value": 1,
+   "per90": 0.2,
+   "pct": 3.4482758620689653,
    "fmt": "number"
   },
   {
@@ -161,50 +161,50 @@
    {
     "key": "keeper_sweeper_actions",
     "title": "Sweeper actions",
-    "value": 0.95
+    "value": 0.93
    },
    {
     "key": "goals_conceded",
     "title": "Goals conceded",
-    "value": 0.47
+    "value": 0.53
    },
    {
     "key": "save_percentage",
     "title": "Save percentage",
-    "value": 0.64
+    "value": 0.56
    },
    {
     "key": "keeper_high_claim",
     "title": "High claims",
-    "value": 0.04
+    "value": 0.19
    },
    {
     "key": "clean_sheet",
     "title": "Clean sheets",
-    "value": 0.56
+    "value": 0.44
    },
    {
     "key": "long_ball_succeeeded_accuracy",
     "title": "Long ball percentage",
-    "value": 0.5
+    "value": 0.3
    }
   ]
  },
  "seasons": [
   {
    "season": "2026/2027",
-   "apps": 10,
+   "apps": 11,
    "goals": 0,
    "assists": 0,
-   "rating": 7.11,
+   "rating": 7.02,
    "competitions": [
     {
      "league": "Bundesliga",
      "league_id": 54,
-     "apps": 4,
+     "apps": 5,
      "goals": 0,
      "assists": 0,
-     "rating": 7.22
+     "rating": 6.99
     },
     {
      "league": "DFB Pokal",
@@ -540,7 +540,7 @@
     "team": "VfB Stuttgart",
     "start": "2019-07-01",
     "end": null,
-    "apps": 56,
+    "apps": 57,
     "goals": 0,
     "kind": null
    },
@@ -637,5 +637,5 @@
   }
  ],
  "v": 2,
- "fetched_at": "2026-12-12T02:26:22+00:00"
+ "fetched_at": "2026-12-19T14:58:37+00:00"
 }
