@@ -4,12 +4,12 @@
  "home": "B04",
  "away": "SGE",
  "kickoff": "2026-12-19T14:30:00Z",
- "updated_at": "2026-12-19T15:20:20+00:00",
+ "updated_at": "2026-12-19T15:21:22+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "40'",
+  "minute": "HT",
   "reason": null,
   "score": [
    1,
@@ -17,6 +17,29 @@
   ]
  },
  "events": [
+  {
+   "min": 45,
+   "plus": null,
+   "home": null,
+   "type": "half",
+   "text": "HT"
+  },
+  {
+   "min": 45,
+   "plus": 2,
+   "home": true,
+   "type": "card",
+   "card": "yellow",
+   "player": "Equi Fernández",
+   "player_id": 1199959
+  },
+  {
+   "min": 45,
+   "plus": null,
+   "home": null,
+   "type": "added",
+   "text": "+ 2 minutes added"
+  },
   {
    "min": 11,
    "plus": null,
@@ -35,8 +58,8 @@
  ],
  "stats": {
   "BallPossesion": [
-   46,
-   54
+   48,
+   52
   ],
   "expected_goals": [
    0.32,
@@ -64,16 +87,16 @@
   ],
   "accurate_passes": [
    {
-    "n": 144,
-    "pct": 83
+    "n": 194,
+    "pct": 81
    },
    {
-    "n": 171,
-    "pct": 84
+    "n": 216,
+    "pct": 83
    }
   ],
   "yellow_cards": [
-   0,
+   1,
    0
   ],
   "corners": [
@@ -101,24 +124,24 @@
    0.0
   ],
   "passes": [
-   174,
-   203
+   240,
+   261
   ],
   "own_half_passes": [
-   100,
-   80
+   141,
+   102
   ],
   "opposition_half_passes": [
-   44,
-   91
+   53,
+   114
   ],
   "long_balls_accurate": [
    {
-    "n": 10,
-    "pct": 48
+    "n": 11,
+    "pct": 41
    },
    {
-    "n": 8,
+    "n": 11,
     "pct": 44
    }
   ],
@@ -129,7 +152,7 @@
    },
    {
     "n": 1,
-    "pct": 17
+    "pct": 11
    }
   ],
   "Offsides": [
@@ -137,47 +160,53 @@
    0
   ],
   "tackles": [
-   5,
-   3
+   7,
+   4
   ],
   "interceptions": [
-   3,
-   2
+   4,
+   4
   ],
   "shot_blocks": [
    1,
    0
   ],
   "clearances": [
-   14,
-   5
+   16,
+   7
   ],
   "keeper_saves": [
    0,
    1
   ],
   "duel_won": [
-   17,
-   6
+   23,
+   11
   ],
   "ground_duels_won": [
-   0,
-   0
+   {
+    "n": 12,
+    "pct": 57
+   },
+   {
+    "n": 9,
+    "pct": 45
+   }
   ],
   "aerials_won": [
    {
-    "n": 8,
-    "pct": 100
+    "n": 11,
+    "pct": 85
    },
    {
-    "n": 0,
-    "pct": 0
+    "n": 2,
+    "pct": 14
    }
   ],
   "dribbles_succeeded": [
    {
     "n": 1,
-    "pct": 50
+    "pct": 33
    },
    {
     "n": 1,
@@ -189,8 +218,8 @@
    0
   ],
   "fouls": [
-   2,
-   3
+   4,
+   4
   ]
  },
  "momentum": [
@@ -344,39 +373,43 @@
   ],
   [
    37,
-   null
+   27
   ],
   [
    38,
-   null
+   -22
   ],
   [
    39,
-   null
+   -11
   ],
   [
    40,
-   null
+   -5
   ],
   [
    41,
-   null
+   -11
   ],
   [
    42,
-   null
+   -22
   ],
   [
    43,
-   null
+   -38
   ],
   [
    44,
-   null
+   -33
   ],
   [
    45,
-   null
+   -16
+  ],
+  [
+   45.5,
+   -7
   ],
   [
    46,
@@ -684,27 +717,27 @@
  ],
  "zones": {
   "home": {
-   "left": 15,
-   "center": 35,
-   "right": 50
+   "left": 16,
+   "center": 36,
+   "right": 48
   },
   "away": {
-   "left": 41,
-   "center": 29,
-   "right": 30
+   "left": 42,
+   "center": 27,
+   "right": 31
   }
  },
  "lineups": {
   "home": {
    "team": "B04",
    "formation": "4-2-3-1",
-   "rating": 6.7,
+   "rating": 6.9,
    "players": [
     {
      "id": 330643,
      "name": "Mark Flekken",
      "pos_id": 11,
-     "rating": 6.1,
+     "rating": 6,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -713,7 +746,7 @@
      "id": 1107620,
      "name": "Jarell Quansah",
      "pos_id": 32,
-     "rating": 6.3,
+     "rating": 6.8,
      "captain": false,
      "x": 0.125,
      "y": 0.292
@@ -722,7 +755,7 @@
      "id": 789914,
      "name": "Edmond Tapsoba",
      "pos_id": 34,
-     "rating": 6.3,
+     "rating": 6.8,
      "captain": true,
      "x": 0.375,
      "y": 0.292
@@ -731,7 +764,7 @@
      "id": 812652,
      "name": "Facundo Medina",
      "pos_id": 36,
-     "rating": 6.8,
+     "rating": 7.1,
      "captain": false,
      "x": 0.625,
      "y": 0.292
@@ -740,7 +773,7 @@
      "id": 942379,
      "name": "Miguel Gutiérrez",
      "pos_id": 38,
-     "rating": 6.5,
+     "rating": 6.8,
      "captain": false,
      "x": 0.875,
      "y": 0.292
@@ -749,7 +782,7 @@
      "id": 1199959,
      "name": "Equi Fernández",
      "pos_id": 64,
-     "rating": 6.9,
+     "rating": 7.3,
      "captain": false,
      "x": 0.3,
      "y": 0.485
@@ -758,7 +791,7 @@
      "id": 642551,
      "name": "Aleix García",
      "pos_id": 66,
-     "rating": 6.4,
+     "rating": 6.6,
      "captain": false,
      "x": 0.7,
      "y": 0.485
@@ -776,7 +809,7 @@
      "id": 1457626,
      "name": "Ibrahim Maza",
      "pos_id": 85,
-     "rating": 6.8,
+     "rating": 6.6,
      "captain": false,
      "x": 0.5,
      "y": 0.678
@@ -804,13 +837,13 @@
   "away": {
    "team": "SGE",
    "formation": "4-2-3-1",
-   "rating": 5.9,
+   "rating": 6,
    "players": [
     {
      "id": 1418816,
      "name": "Kauã",
      "pos_id": 11,
-     "rating": 5.8,
+     "rating": 5.9,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -819,7 +852,7 @@
      "id": 1175708,
      "name": "Ansgar Knauff",
      "pos_id": 32,
-     "rating": 5.9,
+     "rating": 6.2,
      "captain": false,
      "x": 0.125,
      "y": 0.292
@@ -828,7 +861,7 @@
      "id": 1671553,
      "name": "Jeremiaha Maluze",
      "pos_id": 34,
-     "rating": 6,
+     "rating": 6.3,
      "captain": false,
      "x": 0.375,
      "y": 0.292
@@ -837,7 +870,7 @@
      "id": 1073941,
      "name": "Lilian Brassier",
      "pos_id": 36,
-     "rating": 5.9,
+     "rating": 6,
      "captain": false,
      "x": 0.625,
      "y": 0.292
@@ -846,7 +879,7 @@
      "id": 1421821,
      "name": "Elias Baum",
      "pos_id": 38,
-     "rating": 6.2,
+     "rating": 6.1,
      "captain": false,
      "x": 0.875,
      "y": 0.292
@@ -855,7 +888,7 @@
      "id": 1126768,
      "name": "Raphael Onyedika",
      "pos_id": 64,
-     "rating": 6,
+     "rating": 6.3,
      "captain": false,
      "x": 0.3,
      "y": 0.485
@@ -864,7 +897,7 @@
      "id": 1596359,
      "name": "Noël Aséko",
      "pos_id": 66,
-     "rating": 5.8,
+     "rating": 5.9,
      "captain": false,
      "x": 0.7,
      "y": 0.485
@@ -891,7 +924,7 @@
      "id": 1345875,
      "name": "Farès Chaïbi",
      "pos_id": 87,
-     "rating": 6.3,
+     "rating": 6.6,
      "captain": false,
      "x": 0.837,
      "y": 0.678
@@ -926,11 +959,11 @@
    "team": "B04",
    "name": "Mark Flekken",
    "keeper": true,
-   "rating": 6.05,
-   "recoveries": 4,
-   "touches": 17,
+   "rating": 6.03,
+   "recoveries": 6,
+   "touches": 26,
    "tackles": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "interceptions": 0
   },
   {
@@ -950,31 +983,32 @@
    "team": "B04",
    "name": "Patrik Schick",
    "keeper": false,
-   "rating": 6.7,
+   "rating": 6.67,
    "goals": 0,
    "assists": 0,
    "xg": 0.14,
    "xa": 0.01,
    "shots": 2,
    "key_passes": 0,
-   "touches": 14,
+   "touches": 15,
    "touches_box": 3,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_won": 2
+   "duels_won": 2,
+   "duels_lost": 1
   },
   {
    "id": 629805,
    "team": "SGE",
    "name": "Ritsu Doan",
    "keeper": false,
-   "rating": 5.72,
+   "rating": 5.73,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
    "key_passes": 0,
-   "touches": 16,
+   "touches": 20,
    "touches_box": 0,
    "tackles": 0,
    "interceptions": 0,
@@ -987,17 +1021,17 @@
    "team": "B04",
    "name": "Aleix García",
    "keeper": false,
-   "rating": 6.43,
+   "rating": 6.61,
    "goals": 0,
    "assists": 0,
    "xa": 0.05,
    "key_passes": 1,
-   "touches": 37,
+   "touches": 53,
    "touches_box": 0,
-   "final_third_passes": 3,
+   "final_third_passes": 4,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 1,
+   "recoveries": 2,
    "duels_lost": 1
   },
   {
@@ -1005,16 +1039,16 @@
    "team": "B04",
    "name": "Edmond Tapsoba",
    "keeper": false,
-   "rating": 6.3,
+   "rating": 6.75,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 24,
+   "touches": 31,
    "touches_box": 0,
    "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 2,
+   "recoveries": 3,
    "duels_won": 1,
    "duels_lost": 1
   },
@@ -1023,13 +1057,13 @@
    "team": "B04",
    "name": "Facundo Medina",
    "keeper": false,
-   "rating": 6.78,
+   "rating": 7.08,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 30,
+   "touches": 43,
    "touches_box": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 1,
    "interceptions": 1,
    "recoveries": 2,
@@ -1051,8 +1085,9 @@
    "assists": 1,
    "xa": 0.19,
    "key_passes": 2,
-   "touches": 15,
+   "touches": 17,
    "touches_box": 2,
+   "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0
@@ -1062,15 +1097,15 @@
    "team": "B04",
    "name": "Miguel Gutiérrez",
    "keeper": false,
-   "rating": 6.47,
+   "rating": 6.78,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
    "shots": 1,
    "key_passes": 0,
-   "touches": 26,
+   "touches": 37,
    "touches_box": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 1,
    "interceptions": 1,
    "recoveries": 1,
@@ -1086,7 +1121,7 @@
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 12,
+   "touches": 13,
    "touches_box": 1,
    "tackles": 0,
    "interceptions": 0,
@@ -1098,36 +1133,37 @@
    "team": "SGE",
    "name": "Lilian Brassier",
    "keeper": false,
-   "rating": 5.89,
+   "rating": 6.01,
    "goals": 0,
    "assists": 0,
    "xg": 0.04,
    "xa": 0.01,
    "shots": 1,
    "key_passes": 0,
-   "touches": 34,
+   "touches": 38,
    "touches_box": 1,
-   "final_third_passes": 4,
+   "final_third_passes": 5,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 2
+   "recoveries": 2,
+   "duels_lost": 1
   },
   {
    "id": 1107620,
    "team": "B04",
    "name": "Jarell Quansah",
    "keeper": false,
-   "rating": 6.26,
+   "rating": 6.82,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 18,
+   "touches": 24,
    "touches_box": 0,
    "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 1,
    "recoveries": 1,
-   "duels_won": 1,
+   "duels_won": 2,
    "duels_lost": 1
   },
   {
@@ -1147,19 +1183,20 @@
    "team": "SGE",
    "name": "Raphael Onyedika",
    "keeper": false,
-   "rating": 6,
+   "rating": 6.27,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
    "xa": 0.02,
    "shots": 1,
    "key_passes": 1,
-   "touches": 27,
+   "touches": 39,
    "touches_box": 0,
    "final_third_passes": 6,
-   "tackles": 0,
+   "tackles": 1,
    "interceptions": 1,
-   "recoveries": 1,
+   "recoveries": 2,
+   "duels_won": 3,
    "duels_lost": 4
   },
   {
@@ -1167,21 +1204,21 @@
    "team": "SGE",
    "name": "Ansgar Knauff",
    "keeper": false,
-   "rating": 5.92,
+   "rating": 6.16,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
    "shots": 1,
    "key_passes": 0,
-   "touches": 16,
+   "touches": 24,
    "touches_box": 1,
    "dribbles": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 0,
-   "interceptions": 0,
-   "recoveries": 3,
+   "interceptions": 1,
+   "recoveries": 4,
    "duels_won": 1,
-   "duels_lost": 1
+   "duels_lost": 2
   },
   {
    "id": 1176780,
@@ -1194,19 +1231,19 @@
    "team": "B04",
    "name": "Equi Fernández",
    "keeper": false,
-   "rating": 6.92,
+   "rating": 7.25,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 34,
+   "touches": 44,
    "touches_box": 0,
    "dribbles": 1,
    "final_third_passes": 1,
-   "tackles": 2,
+   "tackles": 3,
    "interceptions": 0,
-   "recoveries": 2,
-   "duels_won": 7,
-   "duels_lost": 1
+   "recoveries": 3,
+   "duels_won": 10,
+   "duels_lost": 2
   },
   {
    "id": 1336529,
@@ -1219,61 +1256,63 @@
    "team": "SGE",
    "name": "Farès Chaïbi",
    "keeper": false,
-   "rating": 6.32,
+   "rating": 6.59,
    "goals": 0,
    "assists": 0,
    "xg": 0.06,
-   "xa": 0.07,
+   "xa": 0.08,
    "shots": 1,
    "key_passes": 2,
-   "touches": 30,
+   "touches": 42,
    "touches_box": 3,
-   "final_third_passes": 1,
+   "final_third_passes": 3,
    "tackles": 1,
-   "interceptions": 1,
-   "recoveries": 1,
-   "duels_won": 1
+   "interceptions": 2,
+   "recoveries": 3,
+   "duels_won": 2,
+   "duels_lost": 2
   },
   {
    "id": 1367047,
    "team": "B04",
    "name": "Afonso Moreira",
    "keeper": false,
-   "rating": 7.49,
+   "rating": 7.54,
    "goals": 1,
    "assists": 0,
    "xg": 0.16,
    "xa": 0.01,
    "shots": 1,
    "key_passes": 0,
-   "touches": 13,
+   "touches": 15,
    "touches_box": 1,
    "final_third_passes": 1,
-   "tackles": 0,
+   "tackles": 1,
    "interceptions": 0,
-   "recoveries": 0
+   "recoveries": 0,
+   "duels_won": 2
   },
   {
    "id": 1367924,
    "team": "SGE",
    "name": "Can Uzun",
    "keeper": false,
-   "rating": 5.92,
+   "rating": 5.89,
    "goals": 0,
    "assists": 0,
    "xg": 0.03,
-   "xa": 0.03,
+   "xa": 0.04,
    "shots": 1,
    "key_passes": 1,
-   "touches": 37,
+   "touches": 50,
    "touches_box": 0,
    "dribbles": 1,
-   "final_third_passes": 2,
+   "final_third_passes": 5,
    "tackles": 1,
    "interceptions": 0,
-   "recoveries": 2,
+   "recoveries": 3,
    "duels_won": 2,
-   "duels_lost": 3
+   "duels_lost": 4
   },
   {
    "id": 1395704,
@@ -1286,11 +1325,11 @@
    "team": "SGE",
    "name": "Kauã",
    "keeper": true,
-   "rating": 5.79,
+   "rating": 5.85,
    "recoveries": 2,
-   "touches": 15,
+   "touches": 17,
    "tackles": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "interceptions": 0
   },
   {
@@ -1298,18 +1337,17 @@
    "team": "SGE",
    "name": "Elias Baum",
    "keeper": false,
-   "rating": 6.19,
+   "rating": 6.13,
    "goals": 0,
    "assists": 0,
    "xa": 0.04,
    "key_passes": 0,
-   "touches": 23,
+   "touches": 25,
    "touches_box": 1,
    "final_third_passes": 2,
-   "tackles": 1,
+   "tackles": 0,
    "interceptions": 0,
-   "recoveries": 3,
-   "duels_won": 1
+   "recoveries": 4
   },
   {
    "id": 1447050,
@@ -1322,38 +1360,39 @@
    "team": "B04",
    "name": "Ibrahim Maza",
    "keeper": false,
-   "rating": 6.75,
+   "rating": 6.58,
    "goals": 0,
    "assists": 0,
    "xa": 0.07,
    "key_passes": 0,
-   "touches": 13,
+   "touches": 18,
    "touches_box": 1,
    "dribbles": 0,
    "final_third_passes": 3,
    "tackles": 1,
-   "interceptions": 0,
-   "recoveries": 5,
+   "interceptions": 1,
+   "recoveries": 6,
    "duels_won": 2,
-   "duels_lost": 1
+   "duels_lost": 4
   },
   {
    "id": 1596359,
    "team": "SGE",
    "name": "Noël Aséko",
    "keeper": false,
-   "rating": 5.77,
+   "rating": 5.9,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 23,
+   "touches": 28,
    "touches_box": 0,
    "final_third_passes": 4,
-   "tackles": 0,
+   "tackles": 1,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_lost": 1
+   "duels_won": 1,
+   "duels_lost": 2
   },
   {
    "id": 1627706,
@@ -1366,16 +1405,17 @@
    "team": "SGE",
    "name": "Jeremiaha Maluze",
    "keeper": false,
-   "rating": 5.96,
+   "rating": 6.28,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 30,
+   "touches": 42,
    "touches_box": 0,
-   "final_third_passes": 3,
+   "final_third_passes": 4,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 4,
+   "recoveries": 6,
+   "duels_won": 1,
    "duels_lost": 2
   },
   {

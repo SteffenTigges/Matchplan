@@ -4,174 +4,198 @@
  "home": "SVE",
  "away": "HSV",
  "kickoff": "2026-12-19T14:30:00Z",
- "updated_at": "2026-12-19T15:20:20+00:00",
+ "updated_at": "2026-12-19T15:21:22+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "39'",
+  "minute": "HT",
   "reason": null,
   "score": [
    0,
    0
   ]
  },
- "events": [],
+ "events": [
+  {
+   "min": 45,
+   "plus": null,
+   "home": null,
+   "type": "half",
+   "text": "HT"
+  },
+  {
+   "min": 45,
+   "plus": null,
+   "home": null,
+   "type": "added",
+   "text": "+ 1 minute added"
+  },
+  {
+   "min": 40,
+   "plus": null,
+   "home": false,
+   "type": "card",
+   "card": "yellow",
+   "player": "Alexander Røssing",
+   "player_id": 1644278
+  }
+ ],
  "stats": {
   "BallPossesion": [
-   59,
-   41
+   61,
+   39
   ],
   "expected_goals": [
-   0.98,
+   1.23,
    0.03
   ],
   "total_shots": [
-   7,
+   10,
    2
   ],
   "ShotsOnTarget": [
-   2,
+   4,
    0
   ],
   "touches_opp_box": [
-   11,
+   16,
    5
   ],
   "big_chance": [
-   3,
+   4,
    0
   ],
   "big_chance_missed_title": [
-   3,
+   4,
    0
   ],
   "accurate_passes": [
    {
-    "n": 160,
-    "pct": 80
+    "n": 198,
+    "pct": 81
    },
    {
-    "n": 95,
-    "pct": 68
+    "n": 108,
+    "pct": 69
    }
   ],
   "yellow_cards": [
    0,
-   0
+   1
   ],
   "corners": [
    3,
-   3
+   4
   ],
   "blocked_shots": [
-   1,
+   2,
    1
   ],
   "shots_inside_box": [
-   4,
+   6,
    2
   ],
   "expected_goals_open_play": [
-   0.9,
+   1.11,
    0.0
   ],
   "expected_goals_set_play": [
-   0.08,
+   0.13,
    0.03
   ],
   "expected_goals_on_target": [
-   1.08,
+   1.19,
    0.0
   ],
   "passes": [
-   199,
-   140
+   243,
+   156
   ],
   "own_half_passes": [
-   97,
-   58
+   115,
+   60
   ],
   "opposition_half_passes": [
-   63,
-   37
+   83,
+   48
   ],
   "long_balls_accurate": [
    {
-    "n": 6,
-    "pct": 40
+    "n": 8,
+    "pct": 44
    },
    {
-    "n": 6,
-    "pct": 21
+    "n": 9,
+    "pct": 26
    }
   ],
   "accurate_crosses": [
    {
     "n": 2,
-    "pct": 25
+    "pct": 18
    },
    {
     "n": 3,
-    "pct": 60
+    "pct": 43
    }
   ],
   "Offsides": [
-   4,
+   5,
    0
   ],
   "tackles": [
-   8,
-   7
+   9,
+   11
   ],
   "interceptions": [
    5,
-   5
+   6
   ],
   "shot_blocks": [
    1,
-   1
+   3
   ],
   "clearances": [
-   7,
-   17
+   11,
+   22
   ],
   "keeper_saves": [
    0,
-   2
+   3
   ],
   "duel_won": [
-   23,
-   13
+   26,
+   18
   ],
   "ground_duels_won": [
    {
-    "n": 15,
-    "pct": 60
+    "n": 17,
+    "pct": 55
    },
    {
-    "n": 10,
-    "pct": 40
+    "n": 14,
+    "pct": 45
    }
   ],
   "aerials_won": [
    {
-    "n": 8,
-    "pct": 73
+    "n": 9,
+    "pct": 69
    },
    {
-    "n": 3,
-    "pct": 27
+    "n": 4,
+    "pct": 31
    }
   ],
   "dribbles_succeeded": [
    {
     "n": 2,
-    "pct": 22
+    "pct": 18
    },
    {
     "n": 1,
-    "pct": 17
+    "pct": 14
    }
   ],
   "red_cards": [
@@ -180,7 +204,7 @@
   ],
   "fouls": [
    2,
-   6
+   7
   ]
  },
  "momentum": [
@@ -342,31 +366,35 @@
   ],
   [
    39,
-   null
+   0
   ],
   [
    40,
-   null
+   5
   ],
   [
    41,
-   null
+   11
   ],
   [
    42,
-   null
+   -8
   ],
   [
    43,
-   null
+   -14
   ],
   [
    44,
-   null
+   14
   ],
   [
    45,
-   null
+   43
+  ],
+  [
+   45.5,
+   38
   ],
   [
    46,
@@ -670,17 +698,56 @@
    "type": "RightFoot",
    "result": "miss",
    "own_goal": false
+  },
+  {
+   "team": "SVE",
+   "player": "Lasse Günther",
+   "min": 41,
+   "x": 86.352941176,
+   "y": 37.27875,
+   "xg": 0.04378502815961838,
+   "xgot": 0,
+   "situation": "SetPiece",
+   "type": "RightFoot",
+   "result": "blocked",
+   "own_goal": false
+  },
+  {
+   "team": "SVE",
+   "player": "Francis Onyeka",
+   "min": 44,
+   "x": 94.1929824545,
+   "y": 31.254999999999995,
+   "xg": 0.14211954176425934,
+   "xgot": 0.10726628452539444,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "saved",
+   "own_goal": false
+  },
+  {
+   "team": "SVE",
+   "player": "Lasse Günther",
+   "min": 44,
+   "x": 94.4824561388,
+   "y": 44.4211464923,
+   "xg": 0.07650050520896912,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "saved",
+   "own_goal": false
   }
  ],
  "zones": {
   "home": {
-   "left": 41,
-   "center": 34,
+   "left": 42,
+   "center": 33,
    "right": 25
   },
   "away": {
-   "left": 61,
-   "center": 11,
+   "left": 62,
+   "center": 10,
    "right": 28
   }
  },
@@ -688,7 +755,7 @@
   "home": {
    "team": "SVE",
    "formation": "4-2-3-1",
-   "rating": 6.4,
+   "rating": 6.6,
    "players": [
     {
      "id": 1285926,
@@ -703,7 +770,7 @@
      "id": 1097361,
      "name": "Luca Sirch",
      "pos_id": 32,
-     "rating": 7.2,
+     "rating": 7.6,
      "captain": false,
      "x": 0.125,
      "y": 0.292
@@ -712,7 +779,7 @@
      "id": 1280560,
      "name": "Lukas Pinckert",
      "pos_id": 34,
-     "rating": 6.4,
+     "rating": 6.8,
      "captain": true,
      "x": 0.375,
      "y": 0.292
@@ -721,7 +788,7 @@
      "id": 1077911,
      "name": "Maximilian Rohr",
      "pos_id": 36,
-     "rating": 6.6,
+     "rating": 7.1,
      "captain": false,
      "x": 0.625,
      "y": 0.292
@@ -730,7 +797,7 @@
      "id": 1245692,
      "name": "Lasse Günther",
      "pos_id": 38,
-     "rating": 6.3,
+     "rating": 6.5,
      "captain": false,
      "x": 0.875,
      "y": 0.292
@@ -748,7 +815,7 @@
      "id": 962113,
      "name": "Łukasz Poręba",
      "pos_id": 66,
-     "rating": 6.2,
+     "rating": 6.6,
      "captain": false,
      "x": 0.7,
      "y": 0.485
@@ -766,7 +833,7 @@
      "id": 1603681,
      "name": "Francis Onyeka",
      "pos_id": 85,
-     "rating": 6.4,
+     "rating": 6.5,
      "captain": false,
      "x": 0.5,
      "y": 0.678
@@ -784,7 +851,7 @@
      "id": 1138725,
      "name": "Noel Futkeu",
      "pos_id": 115,
-     "rating": 6.4,
+     "rating": 6.3,
      "captain": false,
      "x": 0.5,
      "y": 0.87
@@ -794,13 +861,13 @@
   "away": {
    "team": "HSV",
    "formation": "3-5-2",
-   "rating": 6.2,
+   "rating": 6.5,
    "players": [
     {
      "id": 1145714,
      "name": "Sander Tangvik",
      "pos_id": 11,
-     "rating": 7,
+     "rating": 7.4,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -809,7 +876,7 @@
      "id": 922892,
      "name": "Sebastiaan Bornauw",
      "pos_id": 33,
-     "rating": 5.8,
+     "rating": 6.2,
      "captain": false,
      "x": 0.21,
      "y": 0.357
@@ -818,7 +885,7 @@
      "id": 1066260,
      "name": "Mario Vušković",
      "pos_id": 35,
-     "rating": 5.9,
+     "rating": 6.9,
      "captain": false,
      "x": 0.5,
      "y": 0.357
@@ -827,7 +894,7 @@
      "id": 700074,
      "name": "Jordan Torunarigha",
      "pos_id": 37,
-     "rating": 5.8,
+     "rating": 6.2,
      "captain": false,
      "x": 0.79,
      "y": 0.357
@@ -845,7 +912,7 @@
      "id": 1324082,
      "name": "Martin Adeline",
      "pos_id": 73,
-     "rating": 6.1,
+     "rating": 6.2,
      "captain": false,
      "x": 0.305,
      "y": 0.613
@@ -863,7 +930,7 @@
      "id": 1644278,
      "name": "Alexander Røssing",
      "pos_id": 77,
-     "rating": 6.1,
+     "rating": 6.2,
      "captain": false,
      "x": 0.695,
      "y": 0.613
@@ -872,7 +939,7 @@
      "id": 1049679,
      "name": "David Møller Wolfe",
      "pos_id": 79,
-     "rating": 6.1,
+     "rating": 6.6,
      "captain": false,
      "x": 0.89,
      "y": 0.613
@@ -922,11 +989,12 @@
    "team": "HSV",
    "name": "Patson Daka",
    "keeper": false,
-   "rating": 5.9,
+   "rating": 5.93,
    "goals": 0,
    "assists": 0,
+   "xa": 0.01,
    "key_passes": 0,
-   "touches": 11,
+   "touches": 16,
    "touches_box": 1,
    "tackles": 1,
    "interceptions": 0,
@@ -945,11 +1013,11 @@
    "team": "HSV",
    "name": "Jordan Torunarigha",
    "keeper": false,
-   "rating": 5.83,
+   "rating": 6.17,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 27,
+   "touches": 30,
    "touches_box": 0,
    "final_third_passes": 4,
    "tackles": 0,
@@ -986,12 +1054,13 @@
    "team": "HSV",
    "name": "Sebastiaan Bornauw",
    "keeper": false,
-   "rating": 5.84,
+   "rating": 6.18,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 10,
+   "touches": 12,
    "touches_box": 0,
+   "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0,
@@ -1002,18 +1071,18 @@
    "team": "SVE",
    "name": "Tom Zimmerschied",
    "keeper": false,
-   "rating": 6.36,
+   "rating": 6.4,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 1,
-   "touches": 29,
-   "touches_box": 1,
+   "touches": 32,
+   "touches_box": 2,
    "dribbles": 1,
    "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 1,
-   "recoveries": 2,
+   "recoveries": 3,
    "duels_won": 2,
    "duels_lost": 5
   },
@@ -1022,37 +1091,37 @@
    "team": "SVE",
    "name": "Łukasz Poręba",
    "keeper": false,
-   "rating": 6.2,
+   "rating": 6.64,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 26,
+   "touches": 35,
    "touches_box": 0,
    "final_third_passes": 4,
-   "tackles": 0,
+   "tackles": 1,
    "interceptions": 0,
    "recoveries": 2,
-   "duels_won": 1
+   "duels_won": 2
   },
   {
    "id": 1018564,
    "team": "HSV",
    "name": "Nicolás Capaldo",
    "keeper": false,
-   "rating": 6.55,
+   "rating": 6.57,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
    "shots": 1,
    "key_passes": 1,
-   "touches": 21,
+   "touches": 24,
    "touches_box": 3,
-   "tackles": 1,
+   "tackles": 2,
    "interceptions": 2,
    "recoveries": 3,
-   "duels_won": 3,
-   "duels_lost": 2
+   "duels_won": 4,
+   "duels_lost": 3
   },
   {
    "id": 1025462,
@@ -1065,17 +1134,18 @@
    "team": "HSV",
    "name": "David Møller Wolfe",
    "keeper": false,
-   "rating": 6.09,
+   "rating": 6.61,
    "goals": 0,
    "assists": 0,
    "xa": 0.05,
    "key_passes": 0,
-   "touches": 20,
+   "touches": 24,
    "touches_box": 0,
    "final_third_passes": 2,
-   "tackles": 0,
+   "tackles": 2,
    "interceptions": 1,
    "recoveries": 2,
+   "duels_won": 2,
    "duels_lost": 1
   },
   {
@@ -1083,15 +1153,15 @@
    "team": "HSV",
    "name": "Mario Vušković",
    "keeper": false,
-   "rating": 5.94,
+   "rating": 6.94,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 22,
+   "touches": 26,
    "touches_box": 0,
    "final_third_passes": 1,
    "tackles": 0,
-   "interceptions": 0,
+   "interceptions": 1,
    "recoveries": 0,
    "duels_lost": 2
   },
@@ -1100,59 +1170,59 @@
    "team": "SVE",
    "name": "Maximilian Rohr",
    "keeper": false,
-   "rating": 6.55,
+   "rating": 7.06,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 1,
-   "touches": 39,
-   "touches_box": 0,
+   "touches": 51,
+   "touches_box": 1,
    "final_third_passes": 4,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 2,
-   "duels_won": 1
+   "duels_won": 2
   },
   {
    "id": 1093782,
    "team": "SVE",
    "name": "Lukas Petkov",
    "keeper": false,
-   "rating": 6.09,
+   "rating": 6.1,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
-   "xa": 0.34,
+   "xa": 0.35,
    "shots": 1,
    "key_passes": 1,
-   "touches": 15,
-   "touches_box": 2,
+   "touches": 19,
+   "touches_box": 3,
    "dribbles": 0,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_won": 1,
-   "duels_lost": 2
+   "duels_won": 2,
+   "duels_lost": 3
   },
   {
    "id": 1097361,
    "team": "SVE",
    "name": "Luca Sirch",
    "keeper": false,
-   "rating": 7.23,
+   "rating": 7.64,
    "goals": 0,
    "assists": 0,
-   "xa": 0.48,
+   "xa": 0.49,
    "key_passes": 1,
-   "touches": 47,
+   "touches": 57,
    "touches_box": 0,
    "dribbles": 0,
-   "final_third_passes": 4,
+   "final_third_passes": 6,
    "tackles": 4,
    "interceptions": 2,
-   "recoveries": 4,
+   "recoveries": 7,
    "duels_won": 4,
-   "duels_lost": 2
+   "duels_lost": 3
   },
   {
    "id": 1133381,
@@ -1164,7 +1234,7 @@
    "assists": 0,
    "xa": 0.13,
    "key_passes": 1,
-   "touches": 23,
+   "touches": 25,
    "touches_box": 0,
    "dribbles": 0,
    "final_third_passes": 1,
@@ -1179,30 +1249,31 @@
    "team": "SVE",
    "name": "Noel Futkeu",
    "keeper": false,
-   "rating": 6.4,
+   "rating": 6.27,
    "goals": 0,
    "assists": 0,
    "xg": 0.76,
    "xa": 0.02,
    "shots": 2,
    "key_passes": 1,
-   "touches": 7,
+   "touches": 10,
    "touches_box": 2,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_won": 2
+   "duels_won": 2,
+   "duels_lost": 1
   },
   {
    "id": 1145714,
    "team": "HSV",
    "name": "Sander Tangvik",
    "keeper": true,
-   "rating": 7,
-   "recoveries": 4,
-   "touches": 20,
+   "rating": 7.43,
+   "recoveries": 6,
+   "touches": 26,
    "tackles": 0,
-   "final_third_passes": 5,
+   "final_third_passes": 7,
    "interceptions": 0
   },
   {
@@ -1210,31 +1281,32 @@
    "team": "SVE",
    "name": "Lasse Günther",
    "keeper": false,
-   "rating": 6.29,
+   "rating": 6.52,
    "goals": 0,
    "assists": 0,
-   "xg": 0.02,
+   "xg": 0.14,
    "xa": 0.02,
-   "shots": 1,
+   "shots": 3,
    "key_passes": 0,
-   "touches": 35,
-   "touches_box": 0,
+   "touches": 46,
+   "touches_box": 1,
    "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 2,
-   "duels_won": 1
+   "duels_won": 1,
+   "duels_lost": 1
   },
   {
    "id": 1280560,
    "team": "SVE",
    "name": "Lukas Pinckert",
    "keeper": false,
-   "rating": 6.44,
+   "rating": 6.75,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 35,
+   "touches": 40,
    "touches_box": 1,
    "final_third_passes": 1,
    "tackles": 1,
@@ -1256,7 +1328,7 @@
    "keeper": true,
    "rating": 5.85,
    "recoveries": 2,
-   "touches": 12,
+   "touches": 16,
    "tackles": 0,
    "interceptions": 0
   },
@@ -1265,35 +1337,36 @@
    "team": "HSV",
    "name": "Zakaria El Ouahdi",
    "keeper": false,
-   "rating": 6.8,
+   "rating": 6.83,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 19,
+   "touches": 23,
    "touches_box": 0,
    "dribbles": 1,
    "final_third_passes": 3,
    "tackles": 2,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_won": 5
+   "duels_won": 5,
+   "duels_lost": 1
   },
   {
    "id": 1324082,
    "team": "HSV",
    "name": "Martin Adeline",
    "keeper": false,
-   "rating": 6.09,
+   "rating": 6.22,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 19,
+   "touches": 20,
    "touches_box": 0,
    "dribbles": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 1,
    "interceptions": 1,
-   "recoveries": 3,
+   "recoveries": 4,
    "duels_won": 1,
    "duels_lost": 2
   },
@@ -1302,20 +1375,21 @@
    "team": "SVE",
    "name": "Felix Keidel",
    "keeper": false,
-   "rating": 6.65,
+   "rating": 6.71,
    "goals": 0,
    "assists": 0,
    "xg": 0.03,
    "xa": 0.1,
    "shots": 1,
    "key_passes": 0,
-   "touches": 30,
+   "touches": 35,
    "touches_box": 1,
    "final_third_passes": 1,
    "tackles": 1,
    "interceptions": 2,
    "recoveries": 4,
-   "duels_won": 3
+   "duels_won": 3,
+   "duels_lost": 1
   },
   {
    "id": 1412933,
@@ -1346,14 +1420,14 @@
    "team": "SVE",
    "name": "Francis Onyeka",
    "keeper": false,
-   "rating": 6.35,
+   "rating": 6.45,
    "goals": 0,
    "assists": 0,
-   "xg": 0.17,
-   "shots": 2,
+   "xg": 0.31,
+   "shots": 3,
    "key_passes": 0,
-   "touches": 18,
-   "touches_box": 4,
+   "touches": 19,
+   "touches_box": 5,
    "dribbles": 1,
    "tackles": 1,
    "interceptions": 0,
@@ -1366,21 +1440,21 @@
    "team": "HSV",
    "name": "Alexander Røssing",
    "keeper": false,
-   "rating": 6.07,
+   "rating": 6.21,
    "goals": 0,
    "assists": 0,
    "xg": 0.01,
    "shots": 1,
    "key_passes": 0,
-   "touches": 29,
+   "touches": 32,
    "touches_box": 1,
    "dribbles": 0,
    "final_third_passes": 1,
-   "tackles": 2,
+   "tackles": 3,
    "interceptions": 0,
    "recoveries": 3,
-   "duels_won": 2,
-   "duels_lost": 6
+   "duels_won": 4,
+   "duels_lost": 7
   },
   {
    "id": 1667992,
