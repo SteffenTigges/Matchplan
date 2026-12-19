@@ -37,6 +37,18 @@
       "rank": 18
      }
     ]
+   },
+   {
+    "text": "Abwartend gegen den Ball",
+    "evidence": [
+     {
+      "key": "won_att3_pg",
+      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+      "value": 3.3,
+      "fmt": "dec1",
+      "rank": 14
+     }
+    ]
    }
   ]
  },
@@ -50,9 +62,9 @@
    1
   ],
   "probs": [
-   0.5083,
-   0.219,
-   0.2727
+   0.5119,
+   0.2166,
+   0.2715
   ]
  },
  "strengths": [
@@ -76,6 +88,13 @@
    "value": 0.7417,
    "fmt": "pct",
    "rank": 2
+  },
+  {
+   "key": "cross_accuracy",
+   "label": "Flankenquote",
+   "value": 0.2747,
+   "fmt": "pct",
+   "rank": 3
   }
  ],
  "weaknesses": [
@@ -231,7 +250,7 @@
     "label": "Flankenquote",
     "value": 0.2747,
     "fmt": "pct",
-    "rank": 4
+    "rank": 3
    },
    {
     "key": "field_tilt",
@@ -297,7 +316,7 @@
     "label": "xG pro Spiel",
     "value": 1.2754,
     "fmt": "dec2",
-    "rank": 17
+    "rank": 16
    },
    {
     "key": "big_chances_pg",

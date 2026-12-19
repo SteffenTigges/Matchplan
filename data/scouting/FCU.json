@@ -47,6 +47,18 @@
     ]
    },
    {
+    "text": "Abwartend gegen den Ball",
+    "evidence": [
+     {
+      "key": "won_att3_pg",
+      "label": "Ballgewinne im Angriffsdrittel pro Spiel",
+      "value": 3.3,
+      "fmt": "dec1",
+      "rank": 14
+     }
+    ]
+   },
+   {
     "text": "Standardstark",
     "evidence": [
      {
@@ -68,9 +80,9 @@
    2
   ],
   "probs": [
-   0.22,
-   0.2124,
-   0.5676
+   0.2206,
+   0.2106,
+   0.5688
   ]
  },
  "strengths": [],
@@ -106,6 +118,19 @@
  ],
  "matchplan": [
   {
+   "key": "aerial",
+   "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
+   "evidence": [
+    {
+     "key": "aerial_rate",
+     "label": "Luftzweikämpfe gewonnen",
+     "value": 0.4761,
+     "fmt": "pct",
+     "rank": 16
+    }
+   ]
+  },
+  {
    "key": "depth",
    "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
    "evidence": [
@@ -115,25 +140,25 @@
      "value": 4.0,
      "fmt": "dec1",
      "rank": 16
-    }
-   ]
-  },
-  {
-   "key": "aerial",
-   "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
-   "evidence": [
-    {
-     "key": "aerial_rate",
-     "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4761,
-     "fmt": "pct",
-     "rank": 15
     }
    ]
   }
  ],
  "findings": [
   {
+   "key": "aerial",
+   "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
+   "evidence": [
+    {
+     "key": "aerial_rate",
+     "label": "Luftzweikämpfe gewonnen",
+     "value": 0.4761,
+     "fmt": "pct",
+     "rank": 16
+    }
+   ]
+  },
+  {
    "key": "depth",
    "text": "Lassen viele Großchancen zu: Läufe in die Tiefe suchen.",
    "evidence": [
@@ -143,19 +168,6 @@
      "value": 4.0,
      "fmt": "dec1",
      "rank": 16
-    }
-   ]
-  },
-  {
-   "key": "aerial",
-   "text": "Schwach in der Luft: Flanken und hohe Bälle in den Strafraum.",
-   "evidence": [
-    {
-     "key": "aerial_rate",
-     "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4761,
-     "fmt": "pct",
-     "rank": 15
     }
    ]
   }
@@ -372,14 +384,14 @@
     "label": "xG nach Standards pro Spiel",
     "value": 0.4531,
     "fmt": "dec2",
-    "rank": 8
+    "rank": 7
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.4238,
     "fmt": "dec2",
-    "rank": 11
+    "rank": 10
    },
    {
     "key": "corners_pg",

@@ -44,7 +44,7 @@
    "label": "Tore minus xG",
    "value": 3.74,
    "fmt": "signed1",
-   "rank": 2
+   "rank": 3
   }
  ],
  "weaknesses": [
@@ -60,13 +60,13 @@
    "label": "xG pro Schuss",
    "value": 0.1022,
    "fmt": "dec2",
-   "rank": 16
+   "rank": 17
   },
   {
-   "key": "corners_pg",
-   "label": "Ecken pro Spiel",
-   "value": 3.7857,
-   "fmt": "dec1",
+   "key": "field_tilt",
+   "label": "Field Tilt",
+   "value": 0.4206,
+   "fmt": "pct",
    "rank": 16
   },
   {
@@ -94,14 +94,14 @@
   },
   {
    "key": "strength",
-   "text": "Stark: Tore minus xG (Platz 2)",
+   "text": "Stark: Tore minus xG (Platz 3)",
    "evidence": [
     {
      "key": "goals_minus_xg",
      "label": "Tore minus xG",
      "value": 3.74,
      "fmt": "signed1",
-     "rank": 2
+     "rank": 3
     }
    ]
   }
@@ -113,7 +113,7 @@
     "label": "Ballbesitz Ø",
     "value": 0.4657,
     "fmt": "pct",
-    "rank": 12
+    "rank": 13
    },
    {
     "key": "pass_accuracy",
@@ -148,7 +148,7 @@
     "label": "Field Tilt",
     "value": 0.4206,
     "fmt": "pct",
-    "rank": 15
+    "rank": 16
    }
   ],
   "zones": {
@@ -221,14 +221,14 @@
     "label": "xG pro Schuss",
     "value": 0.1022,
     "fmt": "dec2",
-    "rank": 16
+    "rank": 17
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
     "value": 3.74,
     "fmt": "signed1",
-    "rank": 2
+    "rank": 3
    }
   ]
  },
@@ -286,7 +286,7 @@
     "label": "Zugelassene xG pro Spiel",
     "value": 1.7707,
     "fmt": "dec2",
-    "rank": 9
+    "rank": 8
    },
    {
     "key": "shots_against_pg",
@@ -300,7 +300,7 @@
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 2.5,
     "fmt": "dec1",
-    "rank": 5
+    "rank": 6
    },
    {
     "key": "clean_sheets",
@@ -332,7 +332,7 @@
     "label": "Ecken pro Spiel",
     "value": 3.7857,
     "fmt": "dec1",
-    "rank": 16
+    "rank": 15
    }
   ],
   "goals_for": 7,

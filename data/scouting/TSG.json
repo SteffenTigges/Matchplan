@@ -72,9 +72,9 @@
    2
   ],
   "probs": [
-   0.22,
-   0.2124,
-   0.5676
+   0.2206,
+   0.2106,
+   0.5688
   ]
  },
  "strengths": [
@@ -93,18 +93,18 @@
    "rank": 2
   },
   {
-   "key": "won_mid_pg",
-   "label": "Ballgewinne im Mittelfeld pro Spiel",
-   "value": 22.15,
-   "fmt": "dec1",
+   "key": "aerial_rate",
+   "label": "Luftzweikämpfe gewonnen",
+   "value": 0.5531,
+   "fmt": "pct",
    "rank": 2
   },
   {
-   "key": "interceptions_pg",
-   "label": "Abgefangene Bälle pro Spiel",
-   "value": 12.3846,
+   "key": "big_chances_pg",
+   "label": "Großchancen pro Spiel",
+   "value": 3.8462,
    "fmt": "dec1",
-   "rank": 2
+   "rank": 3
   }
  ],
  "weaknesses": [
@@ -233,7 +233,7 @@
     "label": "Anteil Pässe in der gegn. Hälfte",
     "value": 0.4246,
     "fmt": "pct",
-    "rank": 7
+    "rank": 6
    },
    {
     "key": "long_ball_accuracy",
@@ -247,7 +247,7 @@
     "label": "Flankenquote",
     "value": 0.2574,
     "fmt": "pct",
-    "rank": 10
+    "rank": 11
    },
    {
     "key": "field_tilt",
@@ -306,7 +306,7 @@
     "label": "Tore pro Spiel",
     "value": 1.5385,
     "fmt": "dec2",
-    "rank": 12
+    "rank": 13
    },
    {
     "key": "xg_pg",
@@ -399,14 +399,14 @@
     "label": "Zugelassene Schüsse pro Spiel",
     "value": 14.8462,
     "fmt": "dec1",
-    "rank": 6
+    "rank": 7
    },
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 3.0,
     "fmt": "dec1",
-    "rank": 11
+    "rank": 10
    },
    {
     "key": "clean_sheets",
@@ -431,7 +431,7 @@
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.4138,
     "fmt": "dec2",
-    "rank": 10
+    "rank": 9
    },
    {
     "key": "corners_pg",

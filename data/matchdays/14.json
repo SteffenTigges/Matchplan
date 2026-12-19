@@ -38,14 +38,48 @@
    "kickoff": "2026-12-19T14:30:00Z",
    "home": "B04",
    "away": "SGE",
-   "finished": false,
-   "score": null,
-   "halftime": null,
+   "finished": true,
+   "score": [
+    4,
+    1
+   ],
+   "halftime": [
+    1,
+    0
+   ],
    "goals": [
     {
      "minute": 11,
      "team": "B04",
      "scorer": "A. Moreira",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 82,
+     "team": "B04",
+     "scorer": "P. Schick",
+     "penalty": true,
+     "own_goal": false
+    },
+    {
+     "minute": 88,
+     "team": "B04",
+     "scorer": "A. Moreira",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 90,
+     "team": "SGE",
+     "scorer": "M. Pimpong",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 93,
+     "team": "B04",
+     "scorer": "N. Tella",
      "penalty": false,
      "own_goal": false
     }
@@ -56,14 +90,48 @@
    "kickoff": "2026-12-19T14:30:00Z",
    "home": "FCA",
    "away": "SCP",
-   "finished": false,
-   "score": null,
-   "halftime": null,
+   "finished": true,
+   "score": [
+    3,
+    2
+   ],
+   "halftime": [
+    0,
+    1
+   ],
    "goals": [
     {
      "minute": 20,
      "team": "SCP",
      "scorer": "S. Tigges",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 62,
+     "team": "FCA",
+     "scorer": "M. Gregoritsch",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 71,
+     "team": "FCA",
+     "scorer": "Jano ter Horst",
+     "penalty": false,
+     "own_goal": true
+    },
+    {
+     "minute": 75,
+     "team": "FCA",
+     "scorer": "A. Claude-Maurice",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 82,
+     "team": "SCP",
+     "scorer": "M. Pieringer",
      "penalty": false,
      "own_goal": false
     }
@@ -74,9 +142,15 @@
    "kickoff": "2026-12-19T14:30:00Z",
    "home": "M05",
    "away": "KOE",
-   "finished": false,
-   "score": null,
-   "halftime": null,
+   "finished": true,
+   "score": [
+    2,
+    2
+   ],
+   "halftime": [
+    2,
+    1
+   ],
    "goals": [
     {
      "minute": 4,
@@ -98,6 +172,13 @@
      "scorer": "S. El Mala",
      "penalty": false,
      "own_goal": false
+    },
+    {
+     "minute": 65,
+     "team": "KOE",
+     "scorer": "S. Sebulonsen",
+     "penalty": false,
+     "own_goal": false
     }
    ]
   },
@@ -106,10 +187,31 @@
    "kickoff": "2026-12-19T14:30:00Z",
    "home": "SVE",
    "away": "HSV",
-   "finished": false,
-   "score": null,
-   "halftime": null,
-   "goals": []
+   "finished": true,
+   "score": [
+    1,
+    1
+   ],
+   "halftime": [
+    0,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 49,
+     "team": "HSV",
+     "scorer": "A. Grønbæk",
+     "penalty": false,
+     "own_goal": false
+    },
+    {
+     "minute": 52,
+     "team": "SVE",
+     "scorer": "Francis Onyeka",
+     "penalty": false,
+     "own_goal": false
+    }
+   ]
   },
   {
    "id": 83274,

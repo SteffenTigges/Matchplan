@@ -46,7 +46,7 @@
       "label": "Ballgewinne im Angriffsdrittel pro Spiel",
       "value": 4.5,
       "fmt": "dec1",
-      "rank": 4
+      "rank": 5
      }
     ]
    },
@@ -86,9 +86,9 @@
    1
   ],
   "probs": [
-   0.6814,
-   0.172,
-   0.1466
+   0.6859,
+   0.1692,
+   0.1449
   ]
  },
  "strengths": [
@@ -130,6 +130,13 @@
    "rank": 17
   },
   {
+   "key": "xg_per_shot",
+   "label": "xG pro Schuss",
+   "value": 0.1034,
+   "fmt": "dec2",
+   "rank": 16
+  },
+  {
    "key": "xg_setplay_pg",
    "label": "xG nach Standards pro Spiel",
    "value": 0.3246,
@@ -155,19 +162,6 @@
    ]
   },
   {
-   "key": "press",
-   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
-   "evidence": [
-    {
-     "key": "won_att3_pg",
-     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 4.5,
-     "fmt": "dec1",
-     "rank": 4
-    }
-   ]
-  },
-  {
    "key": "setpieces",
    "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
    "evidence": [
@@ -176,7 +170,7 @@
      "label": "Zugelassene xG nach Standards pro Spiel",
      "value": 0.4585,
      "fmt": "dec2",
-     "rank": 13
+     "rank": 14
     }
    ]
   }
@@ -199,19 +193,6 @@
    ]
   },
   {
-   "key": "press",
-   "text": "Sie pressen früh: lange Bälle hinter die erste Pressinglinie, schnelle Ablagen.",
-   "evidence": [
-    {
-     "key": "won_att3_pg",
-     "label": "Ballgewinne im Angriffsdrittel pro Spiel",
-     "value": 4.5,
-     "fmt": "dec1",
-     "rank": 4
-    }
-   ]
-  },
-  {
    "key": "setpieces",
    "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
    "evidence": [
@@ -220,7 +201,20 @@
      "label": "Zugelassene xG nach Standards pro Spiel",
      "value": 0.4585,
      "fmt": "dec2",
-     "rank": 13
+     "rank": 14
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: Gegentore pro Spiel (Platz 1)",
+   "evidence": [
+    {
+     "key": "against_pg",
+     "label": "Gegentore pro Spiel",
+     "value": 0.8462,
+     "fmt": "dec2",
+     "rank": 1
     }
    ]
   }
@@ -340,14 +334,14 @@
     "label": "xG pro Schuss",
     "value": 0.1034,
     "fmt": "dec2",
-    "rank": 15
+    "rank": 16
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
     "value": 3.15,
     "fmt": "signed1",
-    "rank": 5
+    "rank": 4
    }
   ]
  },
@@ -405,7 +399,7 @@
     "label": "Zugelassene xG pro Spiel",
     "value": 1.4838,
     "fmt": "dec2",
-    "rank": 3
+    "rank": 4
    },
    {
     "key": "shots_against_pg",
@@ -419,7 +413,7 @@
     "label": "Zugelassene Großchancen pro Spiel",
     "value": 2.5385,
     "fmt": "dec1",
-    "rank": 6
+    "rank": 7
    },
    {
     "key": "clean_sheets",
@@ -444,14 +438,14 @@
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.4585,
     "fmt": "dec2",
-    "rank": 13
+    "rank": 14
    },
    {
     "key": "corners_pg",
     "label": "Ecken pro Spiel",
     "value": 5.6154,
     "fmt": "dec1",
-    "rank": 7
+    "rank": 8
    }
   ],
   "goals_for": 5,
