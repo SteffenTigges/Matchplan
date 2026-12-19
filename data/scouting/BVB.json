@@ -32,7 +32,7 @@
      {
       "key": "possession",
       "label": "Ballbesitz Ø",
-      "value": 0.5293,
+      "value": 0.5286,
       "fmt": "pct",
       "rank": 5
      }
@@ -56,7 +56,7 @@
      {
       "key": "opp_half_share",
       "label": "Anteil Pässe in der gegn. Hälfte",
-      "value": 0.4489,
+      "value": 0.4488,
       "fmt": "pct",
       "rank": 2
      }
@@ -90,14 +90,14 @@
   {
    "key": "against_minus_xga",
    "label": "Gegentore minus zugelassene xG",
-   "value": -9.24,
+   "value": -10.85,
    "fmt": "signed1",
    "rank": 1
   },
   {
    "key": "points_minus_xpoints",
    "label": "Punkte minus xPunkte",
-   "value": 9.8537,
+   "value": 9.8957,
    "fmt": "signed1",
    "rank": 1
   }
@@ -113,7 +113,7 @@
   {
    "key": "xg_per_shot",
    "label": "xG pro Schuss",
-   "value": 0.1024,
+   "value": 0.1027,
    "fmt": "dec2",
    "rank": 16
   },
@@ -205,21 +205,21 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.5293,
+    "value": 0.5286,
     "fmt": "pct",
     "rank": 5
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8387,
+    "value": 0.8382,
     "fmt": "pct",
     "rank": 4
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.4489,
+    "value": 0.4488,
     "fmt": "pct",
     "rank": 2
    },
@@ -240,14 +240,14 @@
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.5172,
+    "value": 0.5116,
     "fmt": "pct",
     "rank": 8
    }
   ],
   "zones": {
    "left": 37.1,
-   "center": 28.3,
+   "center": 28.4,
    "right": 34.6
   }
  },
@@ -255,7 +255,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 14,
-    "xg": 13.01,
+    "xg": 13.1,
     "shots": 128,
     "share": 0.667
    },
@@ -299,9 +299,9 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.4557,
+    "value": 1.46,
     "fmt": "dec2",
-    "rank": 15
+    "rank": 14
    },
    {
     "key": "big_chances_pg",
@@ -313,14 +313,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1024,
+    "value": 0.1027,
     "fmt": "dec2",
     "rank": 16
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 2.62,
+    "value": 2.56,
     "fmt": "signed1",
     "rank": 4
    }
@@ -330,14 +330,14 @@
   "situations": {
    "Spielaufbau": {
     "goals": 8,
-    "xg": 14.33,
-    "shots": 127,
+    "xg": 14.71,
+    "shots": 129,
     "share": 0.615
    },
    "Konter": {
     "goals": 1,
-    "xg": 1.8,
-    "shots": 14,
+    "xg": 2.49,
+    "shots": 15,
     "share": 0.077
    },
    "Standard": {
@@ -363,9 +363,9 @@
   ],
   "goals": 13,
   "opp_zones": {
-   "left": 39.4,
-   "center": 27.8,
-   "right": 32.9
+   "left": 39.2,
+   "center": 28.0,
+   "right": 32.8
   },
   "metrics": [
    {
@@ -378,23 +378,23 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.5886,
+    "value": 1.7036,
     "fmt": "dec2",
-    "rank": 5
+    "rank": 8
    },
    {
     "key": "shots_against_pg",
     "label": "Zugelassene Schüsse pro Spiel",
-    "value": 14.7143,
+    "value": 14.9286,
     "fmt": "dec1",
-    "rank": 6
+    "rank": 7
    },
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 2.7857,
+    "value": 3.0,
     "fmt": "dec1",
-    "rank": 8
+    "rank": 9
    },
    {
     "key": "clean_sheets",
@@ -438,11 +438,11 @@
    "id": 448540,
    "name": "Serhou Guirassy",
    "pos": "ST",
-   "minutes": 921,
+   "minutes": 983,
    "goals": 5,
    "assists": 2,
-   "rating": 7.36,
-   "xg90": 0.65,
+   "rating": 7.22,
+   "xg90": 0.61,
    "xa90": 0.11,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -453,40 +453,25 @@
    "id": 1047667,
    "name": "Maximilian Beier",
    "pos": "AM",
-   "minutes": 903,
+   "minutes": 987,
    "goals": 2,
    "assists": 4,
-   "rating": 7.15,
-   "xg90": 0.32,
-   "xa90": 0.22,
+   "rating": 7.08,
+   "xg90": 0.29,
+   "xa90": 0.2,
    "why": [
     "Rote Karten (100. Perzentil)",
     "Geblockte Abschlüsse (96. Perzentil)"
    ]
   },
   {
-   "id": 1050158,
-   "name": "Fábio Silva",
-   "pos": "ST",
-   "minutes": 606,
-   "goals": 4,
-   "assists": 2,
-   "rating": 6.97,
-   "xg90": 0.34,
-   "xa90": 0.08,
-   "why": [
-    "Rote Karten (100. Perzentil)",
-    "Tore (85. Perzentil)"
-   ]
-  },
-  {
    "id": 659272,
    "name": "Julian Ryerson",
    "pos": "RWB",
-   "minutes": 736,
+   "minutes": 815,
    "goals": 0,
    "assists": 0,
-   "rating": 6.9,
+   "rating": 6.87,
    "xg90": 0.01,
    "xa90": 0.41,
    "why": [
@@ -495,15 +480,30 @@
    ]
   },
   {
+   "id": 1050158,
+   "name": "Fábio Silva",
+   "pos": "ST",
+   "minutes": 690,
+   "goals": 4,
+   "assists": 2,
+   "rating": 6.93,
+   "xg90": 0.31,
+   "xa90": 0.07,
+   "why": [
+    "Rote Karten (100. Perzentil)",
+    "Tore (85. Perzentil)"
+   ]
+  },
+  {
    "id": 792429,
    "name": "Joey Veerman",
    "pos": "DM",
-   "minutes": 776,
+   "minutes": 866,
    "goals": 0,
    "assists": 3,
-   "rating": 7.35,
-   "xg90": 0.05,
-   "xa90": 0.28,
+   "rating": 7.28,
+   "xg90": 0.04,
+   "xa90": 0.25,
    "why": [
     "Rote Karten (100. Perzentil)",
     "Klärungen (97. Perzentil)"
@@ -514,14 +514,14 @@
   "Angriff": {
    "id": 448540,
    "name": "Serhou Guirassy",
-   "rating": 7.36,
-   "minutes": 921
+   "rating": 7.22,
+   "minutes": 983
   },
   "Abwehr": {
    "id": 1002058,
    "name": "Nico Schlotterbeck",
-   "rating": 7.57,
-   "minutes": 977
+   "rating": 7.51,
+   "minutes": 1067
   },
   "Mittelfeld": {
    "id": 966019,
@@ -534,7 +534,43 @@
   {
    "id": 792429,
    "name": "Joey Veerman",
-   "minutes": 180,
+   "minutes": 270,
+   "full": true
+  },
+  {
+   "id": 1002058,
+   "name": "Nico Schlotterbeck",
+   "minutes": 270,
+   "full": true
+  },
+  {
+   "id": 1479742,
+   "name": "Joane Gadou",
+   "minutes": 270,
+   "full": true
+  },
+  {
+   "id": 1047667,
+   "name": "Maximilian Beier",
+   "minutes": 262,
+   "full": true
+  },
+  {
+   "id": 1287373,
+   "name": "Jobe Bellingham",
+   "minutes": 249,
+   "full": false
+  },
+  {
+   "id": 1050158,
+   "name": "Fábio Silva",
+   "minutes": 235,
+   "full": false
+  },
+  {
+   "id": 448540,
+   "name": "Serhou Guirassy",
+   "minutes": 220,
    "full": false
   },
   {
@@ -544,44 +580,26 @@
    "full": false
   },
   {
-   "id": 1002058,
-   "name": "Nico Schlotterbeck",
+   "id": 743381,
+   "name": "Alexander Meyer",
    "minutes": 180,
    "full": false
   },
   {
-   "id": 1479742,
-   "name": "Joane Gadou",
-   "minutes": 180,
-   "full": false
-  },
-  {
-   "id": 1047667,
-   "name": "Maximilian Beier",
-   "minutes": 178,
-   "full": false
-  },
-  {
-   "id": 1287373,
-   "name": "Jobe Bellingham",
-   "minutes": 159,
-   "full": false
-  },
-  {
-   "id": 448540,
-   "name": "Serhou Guirassy",
-   "minutes": 158,
-   "full": false
-  },
-  {
-   "id": 1050158,
-   "name": "Fábio Silva",
-   "minutes": 151,
+   "id": 659272,
+   "name": "Julian Ryerson",
+   "minutes": 169,
    "full": false
   },
   {
    "id": 559065,
    "name": "Ramy Bensebaini",
+   "minutes": 108,
+   "full": false
+  },
+  {
+   "id": 664970,
+   "name": "Waldemar Anton",
    "minutes": 108,
    "full": false
   },
@@ -592,27 +610,9 @@
    "full": false
   },
   {
-   "id": 764018,
-   "name": "Gregor Kobel",
-   "minutes": 90,
-   "full": false
-  },
-  {
-   "id": 659272,
-   "name": "Julian Ryerson",
-   "minutes": 90,
-   "full": false
-  },
-  {
-   "id": 743381,
-   "name": "Alexander Meyer",
-   "minutes": 90,
-   "full": false
-  },
-  {
-   "id": 664970,
-   "name": "Waldemar Anton",
-   "minutes": 72,
+   "id": 1089685,
+   "name": "Carney Chukwuemeka",
+   "minutes": 104,
    "full": false
   }
  ],

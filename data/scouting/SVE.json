@@ -40,13 +40,6 @@
    "rank": 18
   },
   {
-   "key": "cross_accuracy",
-   "label": "Flankenquote",
-   "value": 0.2273,
-   "fmt": "pct",
-   "rank": 16
-  },
-  {
    "key": "clean_sheets",
    "label": "Spiele ohne Gegentor",
    "value": 1,
@@ -78,7 +71,7 @@
     {
      "key": "xga_setplay_pg",
      "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.4757,
+     "value": 0.4736,
      "fmt": "dec2",
      "rank": 15
     }
@@ -122,7 +115,7 @@
     {
      "key": "xga_setplay_pg",
      "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.4757,
+     "value": 0.4736,
      "fmt": "dec2",
      "rank": 15
     }
@@ -154,7 +147,7 @@
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8029,
+    "value": 0.8026,
     "fmt": "pct",
     "rank": 11
    },
@@ -168,23 +161,23 @@
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4122,
+    "value": 0.4113,
     "fmt": "pct",
-    "rank": 12
+    "rank": 14
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2273,
+    "value": 0.2329,
     "fmt": "pct",
-    "rank": 16
+    "rank": 15
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.4245,
+    "value": 0.4231,
     "fmt": "pct",
-    "rank": 14
+    "rank": 15
    }
   ],
   "zones": {
@@ -197,7 +190,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 13,
-    "xg": 13.29,
+    "xg": 13.59,
     "shots": 112,
     "share": 0.481
    },
@@ -209,7 +202,7 @@
    },
    "Standard": {
     "goals": 8,
-    "xg": 5.91,
+    "xg": 5.89,
     "shots": 60,
     "share": 0.296
    },
@@ -229,7 +222,7 @@
    6
   ],
   "goals": 27,
-  "inside_box": 0.68,
+  "inside_box": 0.675,
   "metrics": [
    {
     "key": "goals_pg",
@@ -241,28 +234,28 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.7936,
+    "value": 1.8136,
     "fmt": "dec2",
-    "rank": 8
+    "rank": 7
    },
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 2.9286,
+    "value": 2.8571,
     "fmt": "dec1",
-    "rank": 9
+    "rank": 10
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1275,
+    "value": 0.1289,
     "fmt": "dec2",
     "rank": 4
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 1.89,
+    "value": 1.61,
     "fmt": "signed1",
     "rank": 7
    }
@@ -272,7 +265,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 16,
-    "xg": 16.43,
+    "xg": 16.62,
     "shots": 149,
     "share": 0.571
    },
@@ -284,7 +277,7 @@
    },
    "Standard": {
     "goals": 6,
-    "xg": 6.6,
+    "xg": 6.56,
     "shots": 73,
     "share": 0.214
    },
@@ -306,8 +299,8 @@
   "goals": 28,
   "opp_zones": {
    "left": 38.1,
-   "center": 27.2,
-   "right": 34.6
+   "center": 27.1,
+   "right": 34.7
   },
   "metrics": [
    {
@@ -320,7 +313,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.925,
+    "value": 1.9357,
     "fmt": "dec2",
     "rank": 12
    },
@@ -352,14 +345,14 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.3879,
+    "value": 0.3864,
     "fmt": "dec2",
     "rank": 10
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.4757,
+    "value": 0.4736,
     "fmt": "dec2",
     "rank": 15
    },
@@ -399,7 +392,7 @@
    "goals": 5,
    "assists": 2,
    "rating": 6.92,
-   "xg90": 0.44,
+   "xg90": 0.45,
    "xa90": 0.06,
    "why": [
     "Gefoult worden (100. Perzentil)",
@@ -443,7 +436,7 @@
    "minutes": 1218,
    "goals": 2,
    "assists": 1,
-   "rating": 7.14,
+   "rating": 7.15,
    "xg90": 0.07,
    "xa90": 0.14,
    "why": [

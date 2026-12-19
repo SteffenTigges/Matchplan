@@ -24,7 +24,7 @@
      {
       "key": "possession",
       "label": "Ballbesitz Ø",
-      "value": 0.5779,
+      "value": 0.5786,
       "fmt": "pct",
       "rank": 3
      }
@@ -48,7 +48,7 @@
      {
       "key": "field_tilt",
       "label": "Field Tilt",
-      "value": 0.6092,
+      "value": 0.6128,
       "fmt": "pct",
       "rank": 3
      }
@@ -60,7 +60,7 @@
      {
       "key": "opp_half_share",
       "label": "Anteil Pässe in der gegn. Hälfte",
-      "value": 0.4375,
+      "value": 0.4394,
       "fmt": "pct",
       "rank": 5
      }
@@ -87,7 +87,7 @@
   {
    "key": "xg_per_shot",
    "label": "xG pro Schuss",
-   "value": 0.136,
+   "value": 0.1404,
    "fmt": "dec2",
    "rank": 1
   },
@@ -101,7 +101,7 @@
   {
    "key": "dribbles_pg",
    "label": "Erfolgreiche Dribblings pro Spiel",
-   "value": 13.0714,
+   "value": 13.1429,
    "fmt": "dec1",
    "rank": 1
   }
@@ -110,9 +110,9 @@
   {
    "key": "interceptions_pg",
    "label": "Abgefangene Bälle pro Spiel",
-   "value": 8.7857,
+   "value": 8.8571,
    "fmt": "dec1",
-   "rank": 17
+   "rank": 16
   }
  ],
  "matchplan": [
@@ -149,7 +149,7 @@
     {
      "key": "possession",
      "label": "Ballbesitz Ø",
-     "value": 0.5779,
+     "value": 0.5786,
      "fmt": "pct",
      "rank": 3
     }
@@ -190,7 +190,7 @@
     {
      "key": "possession",
      "label": "Ballbesitz Ø",
-     "value": 0.5779,
+     "value": 0.5786,
      "fmt": "pct",
      "rank": 3
     }
@@ -202,69 +202,69 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.5779,
+    "value": 0.5786,
     "fmt": "pct",
     "rank": 3
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.864,
+    "value": 0.8641,
     "fmt": "pct",
     "rank": 3
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.4375,
+    "value": 0.4394,
     "fmt": "pct",
     "rank": 5
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.5311,
+    "value": 0.5281,
     "fmt": "pct",
     "rank": 2
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2726,
+    "value": 0.2672,
     "fmt": "pct",
-    "rank": 4
+    "rank": 7
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.6092,
+    "value": 0.6128,
     "fmt": "pct",
     "rank": 3
    }
   ],
   "zones": {
-   "left": 36.1,
-   "center": 28.1,
-   "right": 35.8
+   "left": 36.0,
+   "center": 28.3,
+   "right": 35.7
   }
  },
  "scoring": {
   "situations": {
    "Spielaufbau": {
     "goals": 27,
-    "xg": 23.34,
-    "shots": 172,
+    "xg": 23.73,
+    "shots": 174,
     "share": 0.711
    },
    "Konter": {
     "goals": 3,
-    "xg": 4.82,
-    "shots": 19,
+    "xg": 5.51,
+    "shots": 20,
     "share": 0.079
    },
    "Standard": {
     "goals": 5,
-    "xg": 8.19,
+    "xg": 8.2,
     "shots": 79,
     "share": 0.132
    },
@@ -284,7 +284,7 @@
    11
   ],
   "goals": 38,
-  "inside_box": 0.711,
+  "inside_box": 0.71,
   "metrics": [
    {
     "key": "goals_pg",
@@ -296,28 +296,28 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 2.6529,
+    "value": 2.7679,
     "fmt": "dec2",
     "rank": 2
    },
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 4.0,
+    "value": 4.2143,
     "fmt": "dec1",
     "rank": 3
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.136,
+    "value": 0.1404,
     "fmt": "dec2",
     "rank": 1
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 0.86,
+    "value": -0.75,
     "fmt": "signed1",
     "rank": 8
    }
@@ -327,7 +327,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 12,
-    "xg": 14.21,
+    "xg": 14.3,
     "shots": 118,
     "share": 0.545
    },
@@ -360,8 +360,8 @@
   ],
   "goals": 23,
   "opp_zones": {
-   "left": 36.8,
-   "center": 27.3,
+   "left": 36.7,
+   "center": 27.4,
    "right": 35.9
   },
   "metrics": [
@@ -375,9 +375,9 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.6829,
+    "value": 1.6871,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 6
    },
    {
     "key": "shots_against_pg",
@@ -435,11 +435,11 @@
    "id": 1314412,
    "name": "Rômulo",
    "pos": "ST",
-   "minutes": 719,
+   "minutes": 724,
    "goals": 6,
    "assists": 0,
    "rating": 7.43,
-   "xg90": 0.77,
+   "xg90": 0.85,
    "xa90": 0.27,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -450,12 +450,12 @@
    "id": 704523,
    "name": "Christopher Nkunku",
    "pos": "ST",
-   "minutes": 646,
-   "goals": 6,
+   "minutes": 731,
+   "goals": 8,
    "assists": 3,
-   "rating": 7.29,
-   "xg90": 0.54,
-   "xa90": 0.27,
+   "rating": 7.44,
+   "xg90": 0.59,
+   "xa90": 0.35,
    "why": [
     "Gelbe Karten (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
@@ -465,11 +465,11 @@
    "id": 1482733,
    "name": "Tidiam Gomis",
    "pos": "ST",
-   "minutes": 600,
+   "minutes": 606,
    "goals": 3,
    "assists": 4,
    "rating": 6.99,
-   "xg90": 0.6,
+   "xg90": 0.61,
    "xa90": 0.2,
    "why": [
     "Angekommene Pässe (100. Perzentil)",
@@ -477,33 +477,33 @@
    ]
   },
   {
-   "id": 1248482,
-   "name": "Antonio Nusa",
-   "pos": "LW",
-   "minutes": 957,
-   "goals": 5,
-   "assists": 7,
-   "rating": 7.82,
-   "xg90": 0.31,
-   "xa90": 0.36,
-   "why": [
-    "Rote Karten (100. Perzentil)",
-    "Penalty goals (97. Perzentil)"
-   ]
-  },
-  {
    "id": 1430151,
    "name": "Brajan Gruda",
    "pos": "RW",
-   "minutes": 723,
+   "minutes": 813,
    "goals": 1,
    "assists": 5,
-   "rating": 7.58,
-   "xg90": 0.18,
+   "rating": 7.62,
+   "xg90": 0.19,
    "xa90": 0.49,
    "why": [
     "Zweikämpfe gewonnen (100. Perzentil)",
     "Luftzweikampfquote (100. Perzentil)"
+   ]
+  },
+  {
+   "id": 1248482,
+   "name": "Antonio Nusa",
+   "pos": "LW",
+   "minutes": 1041,
+   "goals": 5,
+   "assists": 8,
+   "rating": 7.87,
+   "xg90": 0.3,
+   "xa90": 0.37,
+   "why": [
+    "Rote Karten (100. Perzentil)",
+    "Penalty goals (97. Perzentil)"
    ]
   }
  ],
@@ -511,104 +511,104 @@
   "Abwehr": {
    "id": 806669,
    "name": "David Raum",
-   "rating": 7.43,
-   "minutes": 990
+   "rating": 7.56,
+   "minutes": 1080
   },
   "Angriff": {
    "id": 1248482,
    "name": "Antonio Nusa",
-   "rating": 7.82,
-   "minutes": 957
+   "rating": 7.87,
+   "minutes": 1041
   },
   "Mittelfeld": {
    "id": 1310001,
    "name": "Ezechiel Banzuzi",
-   "rating": 7.22,
-   "minutes": 912
+   "rating": 7.24,
+   "minutes": 984
   }
  },
  "load": [
   {
    "id": 278856,
    "name": "Willi Orbán",
-   "minutes": 180,
-   "full": false
-  },
-  {
-   "id": 1314412,
-   "name": "Rômulo",
-   "minutes": 161,
-   "full": false
+   "minutes": 270,
+   "full": true
   },
   {
    "id": 1274060,
    "name": "Neil El Aynaoui",
-   "minutes": 135,
-   "full": false
-  },
-  {
-   "id": 1248482,
-   "name": "Antonio Nusa",
-   "minutes": 124,
+   "minutes": 225,
    "full": false
   },
   {
    "id": 1430151,
    "name": "Brajan Gruda",
-   "minutes": 124,
+   "minutes": 214,
    "full": false
   },
   {
-   "id": 1174726,
-   "name": "Rocco Reitz",
-   "minutes": 117,
-   "full": false
-  },
-  {
-   "id": 704523,
-   "name": "Christopher Nkunku",
-   "minutes": 93,
-   "full": false
-  },
-  {
-   "id": 73409,
-   "name": "Ørjan Håskjold Nyland",
-   "minutes": 90,
+   "id": 1248482,
+   "name": "Antonio Nusa",
+   "minutes": 208,
    "full": false
   },
   {
    "id": 681383,
    "name": "Benjamin Henrichs",
-   "minutes": 90,
-   "full": false
-  },
-  {
-   "id": 1529161,
-   "name": "Max Finkgräfe",
-   "minutes": 90,
+   "minutes": 180,
    "full": false
   },
   {
    "id": 806669,
    "name": "David Raum",
-   "minutes": 90,
-   "full": false
-  },
-  {
-   "id": 883087,
-   "name": "Ridle Baku",
-   "minutes": 90,
+   "minutes": 180,
    "full": false
   },
   {
    "id": 972200,
    "name": "Maarten Vandevoordt",
-   "minutes": 90,
+   "minutes": 180,
+   "full": false
+  },
+  {
+   "id": 704523,
+   "name": "Christopher Nkunku",
+   "minutes": 178,
+   "full": false
+  },
+  {
+   "id": 747718,
+   "name": "Christoph Baumgartner",
+   "minutes": 177,
+   "full": false
+  },
+  {
+   "id": 1314412,
+   "name": "Rômulo",
+   "minutes": 166,
    "full": false
   },
   {
    "id": 1310001,
    "name": "Ezechiel Banzuzi",
+   "minutes": 162,
+   "full": false
+  },
+  {
+   "id": 1174726,
+   "name": "Rocco Reitz",
+   "minutes": 135,
+   "full": false
+  },
+  {
+   "id": 1253852,
+   "name": "Castello Lukeba",
+   "minutes": 120,
+   "full": false
+  },
+  {
+   "id": 73409,
+   "name": "Ørjan Håskjold Nyland",
    "minutes": 90,
    "full": false
   }

@@ -73,14 +73,14 @@
   {
    "key": "xg_per_shot",
    "label": "xG pro Schuss",
-   "value": 0.129,
+   "value": 0.1292,
    "fmt": "dec2",
    "rank": 3
   },
   {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
-   "value": 18.5714,
+   "value": 18.5,
    "fmt": "dec1",
    "rank": 3
   },
@@ -96,16 +96,9 @@
   {
    "key": "won_mid_pg",
    "label": "Ballgewinne im Mittelfeld pro Spiel",
-   "value": 17.0,
+   "value": 17.07,
    "fmt": "dec1",
    "rank": 17
-  },
-  {
-   "key": "points_minus_xpoints",
-   "label": "Punkte minus xPunkte",
-   "value": -4.1762,
-   "fmt": "signed1",
-   "rank": 16
   }
  ],
  "matchplan": [
@@ -163,7 +156,7 @@
     {
      "key": "xg_per_shot",
      "label": "xG pro Schuss",
-     "value": 0.129,
+     "value": 0.1292,
      "fmt": "dec2",
      "rank": 3
     }
@@ -182,28 +175,28 @@
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8317,
+    "value": 0.8322,
     "fmt": "pct",
     "rank": 5
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.362,
+    "value": 0.3623,
     "fmt": "pct",
     "rank": 11
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4382,
+    "value": 0.4359,
     "fmt": "pct",
-    "rank": 9
+    "rank": 10
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2613,
+    "value": 0.2602,
     "fmt": "pct",
     "rank": 10
    },
@@ -216,28 +209,28 @@
    }
   ],
   "zones": {
-   "left": 42.3,
+   "left": 42.2,
    "center": 26.9,
-   "right": 30.8
+   "right": 30.9
   }
  },
  "scoring": {
   "situations": {
    "Spielaufbau": {
     "goals": 11,
-    "xg": 10.88,
-    "shots": 104,
+    "xg": 10.94,
+    "shots": 105,
     "share": 0.524
    },
    "Konter": {
     "goals": 6,
-    "xg": 7.94,
-    "shots": 32,
+    "xg": 7.9,
+    "shots": 31,
     "share": 0.286
    },
    "Standard": {
     "goals": 3,
-    "xg": 4.97,
+    "xg": 4.98,
     "shots": 57,
     "share": 0.143
    },
@@ -269,9 +262,9 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.7964,
+    "value": 1.7993,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 8
    },
    {
     "key": "big_chances_pg",
@@ -283,14 +276,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.129,
+    "value": 0.1292,
     "fmt": "dec2",
     "rank": 3
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -3.15,
+    "value": -3.19,
     "fmt": "signed1",
     "rank": 13
    }
@@ -300,7 +293,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 12,
-    "xg": 15.16,
+    "xg": 15.53,
     "shots": 148,
     "share": 0.667
    },
@@ -312,7 +305,7 @@
    },
    "Standard": {
     "goals": 6,
-    "xg": 5.22,
+    "xg": 5.31,
     "shots": 70,
     "share": 0.333
    },
@@ -333,8 +326,8 @@
   ],
   "goals": 20,
   "opp_zones": {
-   "left": 35.9,
-   "center": 27.1,
+   "left": 35.8,
+   "center": 27.2,
    "right": 37.0
   },
   "metrics": [
@@ -348,9 +341,9 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.6057,
+    "value": 1.6371,
     "fmt": "dec2",
-    "rank": 6
+    "rank": 5
    },
    {
     "key": "shots_against_pg",
@@ -362,7 +355,7 @@
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 2.2143,
+    "value": 2.2857,
     "fmt": "dec1",
     "rank": 4
    },
@@ -380,14 +373,14 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.355,
+    "value": 0.3564,
     "fmt": "dec2",
     "rank": 11
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.3857,
+    "value": 0.3914,
     "fmt": "dec2",
     "rank": 8
    },
@@ -426,7 +419,7 @@
    "minutes": 886,
    "goals": 3,
    "assists": 1,
-   "rating": 6.88,
+   "rating": 6.87,
    "xg90": 0.42,
    "xa90": 0.13,
    "why": [
@@ -472,8 +465,8 @@
    "goals": 0,
    "assists": 3,
    "rating": 7.38,
-   "xg90": 0.01,
-   "xa90": 0.18,
+   "xg90": 0.02,
+   "xa90": 0.19,
    "why": [
     "Rote Karten (100. Perzentil)",
     "Defensivaktionen (95. Perzentil)"
