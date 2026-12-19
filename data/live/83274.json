@@ -4,12 +4,12 @@
  "home": "RBL",
  "away": "BVB",
  "kickoff": "2026-12-19T17:30:00Z",
- "updated_at": "2026-12-19T18:14:41+00:00",
+ "updated_at": "2026-12-19T18:15:44+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "43'",
+  "minute": "41'",
   "reason": null,
   "score": [
    1,
@@ -17,15 +17,6 @@
   ]
  },
  "events": [
-  {
-   "min": 43,
-   "plus": null,
-   "home": true,
-   "type": "card",
-   "card": "yellow",
-   "player": "Ezechiel Banzuzi",
-   "player_id": 1310001
-  },
   {
    "min": 36,
    "plus": null,
@@ -53,15 +44,15 @@
  ],
  "stats": {
   "BallPossesion": [
-   63,
-   37
+   64,
+   36
   ],
   "expected_goals": [
-   1.54,
+   1.41,
    0.27
   ],
   "total_shots": [
-   10,
+   9,
    3
   ],
   "ShotsOnTarget": [
@@ -82,11 +73,11 @@
   ],
   "accurate_passes": [
    {
-    "n": 235,
+    "n": 233,
     "pct": 86
    },
    {
-    "n": 120,
+    "n": 116,
     "pct": 74
    }
   ],
@@ -95,7 +86,7 @@
    0
   ],
   "corners": [
-   5,
+   4,
    1
   ],
   "blocked_shots": [
@@ -107,11 +98,11 @@
    3
   ],
   "expected_goals_open_play": [
-   1.3,
+   1.2,
    0.1
   ],
   "expected_goals_set_play": [
-   0.24,
+   0.21,
    0.16
   ],
   "expected_goals_on_target": [
@@ -119,16 +110,16 @@
    0.0
   ],
   "passes": [
-   274,
-   162
+   270,
+   156
   ],
   "own_half_passes": [
    126,
-   70
+   67
   ],
   "opposition_half_passes": [
-   109,
-   50
+   107,
+   49
   ],
   "long_balls_accurate": [
    {
@@ -136,14 +127,14 @@
     "pct": 75
    },
    {
-    "n": 7,
-    "pct": 37
+    "n": 6,
+    "pct": 35
    }
   ],
   "accurate_crosses": [
    {
     "n": 2,
-    "pct": 25
+    "pct": 29
    },
    {
     "n": 0,
@@ -167,8 +158,8 @@
    2
   ],
   "clearances": [
-   7,
-   24
+   6,
+   23
   ],
   "keeper_saves": [
    0,
@@ -176,16 +167,16 @@
   ],
   "duel_won": [
    20,
-   17
+   16
   ],
   "ground_duels_won": [
    {
     "n": 15,
-    "pct": 56
+    "pct": 58
    },
    {
-    "n": 12,
-    "pct": 44
+    "n": 11,
+    "pct": 42
    }
   ],
   "aerials_won": [
@@ -213,7 +204,7 @@
    1
   ],
   "fouls": [
-   5,
+   4,
    6
   ]
  },
@@ -388,7 +379,7 @@
   ],
   [
    42,
-   16
+   null
   ],
   [
    43,
@@ -737,8 +728,8 @@
    "min": 41,
    "x": 92.8,
    "y": 25.186875,
-   "xg": 0.09488416463136673,
-   "xgot": 0,
+   "xg": 0.0678,
+   "xgot": null,
    "situation": "RegularPlay",
    "type": "RightFoot",
    "result": "blocked",
@@ -750,8 +741,8 @@
    "min": 41,
    "x": 84.286893204,
    "y": 21.9673885388,
-   "xg": 0.03255145251750946,
-   "xgot": 0,
+   "xg": 0.0207,
+   "xgot": null,
    "situation": "FromCorner",
    "type": "LeftFoot",
    "result": "miss",
@@ -760,14 +751,14 @@
  ],
  "zones": {
   "home": {
-   "left": 40,
-   "center": 25,
-   "right": 35
+   "left": 41,
+   "center": 26,
+   "right": 33
   },
   "away": {
-   "left": 44,
-   "center": 32,
-   "right": 24
+   "left": 42,
+   "center": 33,
+   "right": 25
   }
  },
  "lineups": {
@@ -834,7 +825,7 @@
      "id": 747718,
      "name": "Christoph Baumgartner",
      "pos_id": 75,
-     "rating": 6.4,
+     "rating": 6.3,
      "captain": false,
      "x": 0.5,
      "y": 0.613
@@ -852,7 +843,7 @@
      "id": 1430151,
      "name": "Brajan Gruda",
      "pos_id": 103,
-     "rating": 7.5,
+     "rating": 7.4,
      "captain": false,
      "x": 0.21,
      "y": 0.87
@@ -886,7 +877,7 @@
      "id": 743381,
      "name": "Alexander Meyer",
      "pos_id": 11,
-     "rating": 6.4,
+     "rating": 6.1,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -895,7 +886,7 @@
      "id": 1479742,
      "name": "Joane Gadou",
      "pos_id": 33,
-     "rating": 5.9,
+     "rating": 5.8,
      "captain": false,
      "x": 0.21,
      "y": 0.357
@@ -913,7 +904,7 @@
      "id": 1002058,
      "name": "Nico Schlotterbeck",
      "pos_id": 37,
-     "rating": 6.3,
+     "rating": 6.4,
      "captain": true,
      "x": 0.79,
      "y": 0.357
@@ -958,7 +949,7 @@
      "id": 1047667,
      "name": "Maximilian Beier",
      "pos_id": 79,
-     "rating": 6.1,
+     "rating": 6,
      "captain": false,
      "x": 0.89,
      "y": 0.613
@@ -1002,7 +993,7 @@
    "team": "RBL",
    "name": "Willi Orbán",
    "keeper": false,
-   "rating": 6.18,
+   "rating": 6.15,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
@@ -1030,7 +1021,7 @@
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 16,
+   "touches": 14,
    "touches_box": 0,
    "dribbles": 0,
    "final_third_passes": 1,
@@ -1069,7 +1060,7 @@
    "team": "BVB",
    "name": "Waldemar Anton",
    "keeper": false,
-   "rating": 5.02,
+   "rating": 4.99,
    "goals": 0,
    "assists": 0,
    "xg": 0.08,
@@ -1087,7 +1078,7 @@
    "team": "RBL",
    "name": "Benjamin Henrichs",
    "keeper": false,
-   "rating": 6.42,
+   "rating": 6.41,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
@@ -1106,7 +1097,7 @@
    "team": "RBL",
    "name": "Christopher Nkunku",
    "keeper": false,
-   "rating": 7.5,
+   "rating": 7.49,
    "goals": 1,
    "assists": 0,
    "xg": 0.29,
@@ -1126,9 +1117,9 @@
    "team": "BVB",
    "name": "Alexander Meyer",
    "keeper": true,
-   "rating": 6.43,
+   "rating": 6.1,
    "recoveries": 3,
-   "touches": 21,
+   "touches": 18,
    "tackles": 0,
    "final_third_passes": 1,
    "interceptions": 0
@@ -1138,14 +1129,14 @@
    "team": "RBL",
    "name": "Christoph Baumgartner",
    "keeper": false,
-   "rating": 6.36,
+   "rating": 6.28,
    "goals": 0,
    "assists": 0,
    "xg": 0.68,
    "xa": 0.21,
    "shots": 2,
    "key_passes": 0,
-   "touches": 30,
+   "touches": 29,
    "touches_box": 6,
    "dribbles": 0,
    "final_third_passes": 2,
@@ -1179,12 +1170,12 @@
    "team": "RBL",
    "name": "David Raum",
    "keeper": false,
-   "rating": 7.44,
+   "rating": 7.41,
    "goals": 0,
    "assists": 0,
    "xa": 0.47,
    "key_passes": 2,
-   "touches": 58,
+   "touches": 57,
    "touches_box": 2,
    "dribbles": 0,
    "final_third_passes": 3,
@@ -1210,7 +1201,7 @@
    "team": "BVB",
    "name": "Nico Schlotterbeck",
    "keeper": false,
-   "rating": 6.28,
+   "rating": 6.38,
    "goals": 0,
    "assists": 0,
    "xg": 0.08,
@@ -1230,12 +1221,12 @@
    "team": "BVB",
    "name": "Maximilian Beier",
    "keeper": false,
-   "rating": 6.06,
+   "rating": 5.96,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 27,
+   "touches": 25,
    "touches_box": 0,
    "final_third_passes": 2,
    "tackles": 1,
@@ -1249,20 +1240,20 @@
    "team": "BVB",
    "name": "Fábio Silva",
    "keeper": false,
-   "rating": 6,
+   "rating": 5.98,
    "goals": 0,
    "assists": 0,
    "xg": 0.1,
    "xa": 0.01,
    "shots": 1,
    "key_passes": 0,
-   "touches": 19,
+   "touches": 17,
    "touches_box": 1,
    "dribbles": 0,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 3,
-   "duels_won": 3,
+   "duels_won": 2,
    "duels_lost": 5
   },
   {
@@ -1305,7 +1296,7 @@
    "team": "RBL",
    "name": "Antonio Nusa",
    "keeper": false,
-   "rating": 8.03,
+   "rating": 8.02,
    "goals": 0,
    "assists": 1,
    "xg": 0.02,
@@ -1355,14 +1346,14 @@
    "team": "RBL",
    "name": "Neil El Aynaoui",
    "keeper": false,
-   "rating": 6.38,
+   "rating": 6.37,
    "goals": 0,
    "assists": 0,
-   "xg": 0.09,
+   "xg": 0.07,
    "xa": 0.01,
    "shots": 1,
    "key_passes": 0,
-   "touches": 44,
+   "touches": 43,
    "touches_box": 2,
    "final_third_passes": 3,
    "tackles": 0,
@@ -1394,14 +1385,14 @@
    "team": "RBL",
    "name": "Ezechiel Banzuzi",
    "keeper": false,
-   "rating": 6.86,
+   "rating": 6.91,
    "goals": 0,
    "assists": 0,
    "xg": 0.39,
    "xa": 0.01,
    "shots": 2,
    "key_passes": 0,
-   "touches": 22,
+   "touches": 20,
    "touches_box": 4,
    "dribbles": 0,
    "final_third_passes": 1,
@@ -1409,7 +1400,7 @@
    "interceptions": 3,
    "recoveries": 2,
    "duels_won": 4,
-   "duels_lost": 3
+   "duels_lost": 2
   },
   {
    "id": 1314412,
@@ -1422,20 +1413,19 @@
    "team": "RBL",
    "name": "Brajan Gruda",
    "keeper": false,
-   "rating": 7.54,
+   "rating": 7.36,
    "goals": 0,
    "assists": 0,
-   "xg": 0.03,
+   "xg": 0.02,
    "xa": 0.18,
-   "shots": 1,
    "key_passes": 3,
-   "touches": 37,
+   "touches": 35,
    "touches_box": 6,
    "dribbles": 2,
-   "final_third_passes": 2,
+   "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 2,
-   "recoveries": 2,
+   "recoveries": 1,
    "duels_won": 3,
    "duels_lost": 3
   },
@@ -1444,16 +1434,16 @@
    "team": "BVB",
    "name": "Joane Gadou",
    "keeper": false,
-   "rating": 5.9,
+   "rating": 5.8,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 25,
+   "touches": 24,
    "touches_box": 0,
    "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 1,
-   "recoveries": 1,
+   "recoveries": 0,
    "duels_won": 1,
    "duels_lost": 2
   },
