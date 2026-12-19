@@ -4,12 +4,12 @@
  "home": "FCA",
  "away": "SCP",
  "kickoff": "2026-12-19T14:30:00Z",
- "updated_at": "2026-12-19T16:22:33+00:00",
+ "updated_at": "2026-12-19T16:23:35+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "85'",
+  "minute": "95'",
   "reason": null,
   "score": [
    3,
@@ -17,6 +17,51 @@
   ]
  },
  "events": [
+  {
+   "min": 90,
+   "plus": null,
+   "home": null,
+   "type": "added",
+   "text": "+ 4 minutes added"
+  },
+  {
+   "min": 86,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Rodrigo Ribeiro",
+   "in_id": 1343749,
+   "out": "Michael Gregoritsch",
+   "out_id": 198316
+  },
+  {
+   "min": 86,
+   "plus": null,
+   "home": true,
+   "type": "sub",
+   "in": "Jeffrey Gouweleeuw",
+   "in_id": 245315,
+   "out": "Yannik Keitel",
+   "out_id": 844431
+  },
+  {
+   "min": 85,
+   "plus": null,
+   "home": false,
+   "type": "card",
+   "card": "yellowred",
+   "player": "Stefano Marino",
+   "player_id": 1321553
+  },
+  {
+   "min": 85,
+   "plus": null,
+   "home": true,
+   "type": "card",
+   "card": "yellow",
+   "player": "Hennes Behrens",
+   "player_id": 1678681
+  },
   {
    "min": 82,
    "plus": null,
@@ -207,24 +252,24 @@
  ],
  "stats": {
   "BallPossesion": [
-   50,
-   50
+   48,
+   52
   ],
   "expected_goals": [
-   1.97,
-   1.4
+   2.15,
+   1.42
   ],
   "total_shots": [
-   16,
-   8
+   17,
+   9
   ],
   "ShotsOnTarget": [
    6,
-   6
+   7
   ],
   "touches_opp_box": [
-   29,
-   12
+   31,
+   15
   ],
   "big_chance": [
    4,
@@ -236,17 +281,17 @@
   ],
   "accurate_passes": [
    {
-    "n": 354,
-    "pct": 82
+    "n": 372,
+    "pct": 81
    },
    {
-    "n": 356,
+    "n": 411,
     "pct": 81
    }
   ],
   "yellow_cards": [
-   1,
-   1
+   2,
+   0
   ],
   "corners": [
    6,
@@ -257,12 +302,12 @@
    1
   ],
   "shots_inside_box": [
-   10,
+   11,
    5
   ],
   "expected_goals_open_play": [
-   1.5,
-   1.4
+   1.68,
+   1.42
   ],
   "expected_goals_set_play": [
    0.47,
@@ -270,28 +315,28 @@
   ],
   "expected_goals_on_target": [
    1.49,
-   2.24
+   2.27
   ],
   "passes": [
-   432,
-   438
+   461,
+   506
   ],
   "own_half_passes": [
-   187,
-   200
+   194,
+   218
   ],
   "opposition_half_passes": [
-   167,
-   156
+   178,
+   193
   ],
   "long_balls_accurate": [
    {
-    "n": 17,
-    "pct": 43
+    "n": 20,
+    "pct": 42
    },
    {
-    "n": 23,
-    "pct": 48
+    "n": 26,
+    "pct": 46
    }
   ],
   "accurate_crosses": [
@@ -301,73 +346,73 @@
    },
    {
     "n": 1,
-    "pct": 17
+    "pct": 9
    }
   ],
   "Offsides": [
    1,
-   2
+   3
   ],
   "tackles": [
-   17,
+   19,
    14
   ],
   "interceptions": [
    17,
-   9
+   12
   ],
   "shot_blocks": [
    1,
    1
   ],
   "clearances": [
-   13,
-   30
+   20,
+   32
   ],
   "keeper_saves": [
-   4,
+   5,
    6
   ],
   "duel_won": [
-   51,
-   38
+   57,
+   42
   ],
   "ground_duels_won": [
    {
-    "n": 36,
+    "n": 39,
     "pct": 62
    },
    {
-    "n": 22,
+    "n": 24,
     "pct": 38
    }
   ],
   "aerials_won": [
    {
-    "n": 15,
-    "pct": 48
+    "n": 18,
+    "pct": 50
    },
    {
-    "n": 16,
-    "pct": 52
+    "n": 18,
+    "pct": 50
    }
   ],
   "dribbles_succeeded": [
    {
-    "n": 7,
-    "pct": 54
+    "n": 8,
+    "pct": 57
    },
    {
-    "n": 6,
-    "pct": 38
+    "n": 7,
+    "pct": 41
    }
   ],
   "red_cards": [
    0,
-   0
+   1
   ],
   "fouls": [
-   3,
+   4,
    12
   ]
  },
@@ -714,35 +759,39 @@
   ],
   [
    84,
-   null
+   49
   ],
   [
    85,
-   null
+   3
   ],
   [
    86,
-   null
+   8
   ],
   [
    87,
-   null
+   -49
   ],
   [
    88,
-   null
+   -92
   ],
   [
    89,
-   null
+   -92
   ],
   [
    90,
-   null
+   -41
+  ],
+  [
+   90.5,
+   -16
   ],
   [
    90.75,
-   null
+   0
   ]
  ],
  "shots": [
@@ -1070,18 +1119,44 @@
    "type": "RightFoot",
    "result": "goal",
    "own_goal": false
+  },
+  {
+   "team": "FCA",
+   "player": "Rodrigo Ribeiro",
+   "min": 90,
+   "x": 95.9298245603,
+   "y": 31.4075,
+   "xg": 0.18349504470825195,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "miss",
+   "own_goal": false
+  },
+  {
+   "team": "SCP",
+   "player": "Laurin Ulrich",
+   "min": 90,
+   "x": 78.4305825256,
+   "y": 35.60125,
+   "xg": 0.01776614785194397,
+   "xgot": 0.034821268171072006,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "saved",
+   "own_goal": false
   }
  ],
  "zones": {
   "home": {
    "left": 32,
-   "center": 34,
-   "right": 34
+   "center": 35,
+   "right": 33
   },
   "away": {
-   "left": 38,
-   "center": 27,
-   "right": 35
+   "left": 33,
+   "center": 28,
+   "right": 39
   }
  },
  "lineups": {
@@ -1094,7 +1169,7 @@
      "id": 926445,
      "name": "Finn Dahmen",
      "pos_id": 11,
-     "rating": 6.7,
+     "rating": 7.4,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -1103,7 +1178,7 @@
      "id": 1539619,
      "name": "Juma Bah",
      "pos_id": 33,
-     "rating": 7.4,
+     "rating": 7.7,
      "captain": false,
      "x": 0.21,
      "y": 0.292
@@ -1121,7 +1196,7 @@
      "id": 1300329,
      "name": "Calvin Brackelmann",
      "pos_id": 37,
-     "rating": 7.7,
+     "rating": 7.8,
      "captain": false,
      "x": 0.79,
      "y": 0.292
@@ -1166,7 +1241,7 @@
      "id": 1310103,
      "name": "Anton Kade",
      "pos_id": 84,
-     "rating": 7.3,
+     "rating": 7.4,
      "captain": false,
      "x": 0.3,
      "y": 0.678
@@ -1200,7 +1275,7 @@
      "id": 1257826,
      "name": "Nahuel Noll",
      "pos_id": 11,
-     "rating": 6.5,
+     "rating": 6.7,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -1209,7 +1284,7 @@
      "id": 767790,
      "name": "Felix Götze",
      "pos_id": 33,
-     "rating": 5.9,
+     "rating": 6,
      "captain": true,
      "x": 0.21,
      "y": 0.292
@@ -1236,7 +1311,7 @@
      "id": 1520469,
      "name": "Jano ter Horst",
      "pos_id": 62,
-     "rating": 5.6,
+     "rating": 5.9,
      "captain": false,
      "x": 0.125,
      "y": 0.485
@@ -1245,7 +1320,7 @@
      "id": 1362492,
      "name": "Santiago Castañeda",
      "pos_id": 64,
-     "rating": 5.8,
+     "rating": 6.1,
      "captain": false,
      "x": 0.375,
      "y": 0.485
@@ -1272,7 +1347,7 @@
      "id": 1321553,
      "name": "Stefano Marino",
      "pos_id": 84,
-     "rating": 6,
+     "rating": 5.1,
      "captain": false,
      "x": 0.3,
      "y": 0.678
@@ -1311,7 +1386,7 @@
    "xa": 0.22,
    "shots": 5,
    "key_passes": 2,
-   "touches": 34,
+   "touches": 35,
    "touches_box": 6,
    "final_third_passes": 9,
    "tackles": 0,
@@ -1324,14 +1399,24 @@
    "id": 245315,
    "team": "FCA",
    "name": "Jeffrey Gouweleeuw",
-   "keeper": false
+   "keeper": false,
+   "rating": 6.34,
+   "goals": 0,
+   "assists": 0,
+   "key_passes": 0,
+   "touches": 4,
+   "touches_box": 0,
+   "tackles": 1,
+   "interceptions": 0,
+   "recoveries": 0,
+   "duels_won": 2
   },
   {
    "id": 556029,
    "team": "FCA",
    "name": "Marius Wolf",
    "keeper": false,
-   "rating": 7.03,
+   "rating": 7.02,
    "goals": 0,
    "assists": 0,
    "xg": 0.05,
@@ -1353,7 +1438,7 @@
    "team": "SCP",
    "name": "Tom Baack",
    "keeper": false,
-   "rating": 6.43,
+   "rating": 6.44,
    "goals": 0,
    "assists": 0,
    "xa": 0.04,
@@ -1401,7 +1486,7 @@
    "team": "SCP",
    "name": "Steffen Tigges",
    "keeper": false,
-   "rating": 7.46,
+   "rating": 7.47,
    "goals": 1,
    "assists": 0,
    "xg": 0.15,
@@ -1422,17 +1507,17 @@
    "team": "SCP",
    "name": "Felix Götze",
    "keeper": false,
-   "rating": 5.86,
+   "rating": 5.98,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
    "key_passes": 0,
-   "touches": 61,
+   "touches": 77,
    "touches_box": 0,
-   "final_third_passes": 8,
+   "final_third_passes": 11,
    "tackles": 2,
    "interceptions": 0,
-   "recoveries": 5,
+   "recoveries": 6,
    "duels_won": 2,
    "duels_lost": 3
   },
@@ -1441,12 +1526,12 @@
    "team": "SCP",
    "name": "Raphael Obermair",
    "keeper": false,
-   "rating": 6.71,
+   "rating": 6.72,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
    "key_passes": 0,
-   "touches": 75,
+   "touches": 79,
    "touches_box": 0,
    "final_third_passes": 11,
    "tackles": 2,
@@ -1460,7 +1545,7 @@
    "team": "FCA",
    "name": "Yannik Keitel",
    "keeper": false,
-   "rating": 6.72,
+   "rating": 6.71,
    "goals": 0,
    "assists": 0,
    "xg": 0.1,
@@ -1481,11 +1566,11 @@
    "team": "FCA",
    "name": "Finn Dahmen",
    "keeper": true,
-   "rating": 6.72,
-   "recoveries": 8,
-   "touches": 44,
+   "rating": 7.43,
+   "recoveries": 11,
+   "touches": 51,
    "tackles": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "interceptions": 0
   },
   {
@@ -1493,13 +1578,14 @@
    "team": "SCP",
    "name": "Oliver Batista Meier",
    "keeper": false,
-   "rating": 6.25,
+   "rating": 6.24,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 20,
+   "touches": 22,
    "touches_box": 1,
    "dribbles": 1,
+   "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
@@ -1511,22 +1597,22 @@
    "team": "SCP",
    "name": "Marvin Pieringer",
    "keeper": false,
-   "rating": 7.12,
+   "rating": 6.93,
    "goals": 1,
    "assists": 0,
    "xg": 0.56,
    "xa": 0.01,
    "shots": 3,
    "key_passes": 0,
-   "touches": 20,
-   "touches_box": 3,
+   "touches": 24,
+   "touches_box": 5,
    "dribbles": 0,
    "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
    "duels_won": 3,
-   "duels_lost": 4
+   "duels_lost": 6
   },
   {
    "id": 970587,
@@ -1539,7 +1625,7 @@
    "team": "FCA",
    "name": "Han-Noah Massengo",
    "keeper": false,
-   "rating": 7.36,
+   "rating": 7.35,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
@@ -1559,27 +1645,28 @@
    "team": "SCP",
    "name": "Rayan Philippe",
    "keeper": false,
-   "rating": 6.85,
+   "rating": 6.96,
    "goals": 0,
    "assists": 1,
-   "xa": 0.07,
+   "xa": 0.1,
    "key_passes": 1,
-   "touches": 2,
+   "touches": 10,
    "touches_box": 0,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0
+   "recoveries": 0,
+   "duels_won": 1
   },
   {
    "id": 1132818,
    "team": "FCA",
    "name": "Seol Young-Woo",
    "keeper": false,
-   "rating": 6.23,
+   "rating": 6.24,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 6,
+   "touches": 8,
    "touches_box": 1,
    "tackles": 0,
    "interceptions": 1,
@@ -1590,40 +1677,41 @@
    "team": "FCA",
    "name": "Fabian Rieder",
    "keeper": false,
-   "rating": 6.63,
+   "rating": 6.62,
    "goals": 0,
    "assists": 0,
    "xg": 0.05,
    "xa": 0.23,
    "shots": 1,
    "key_passes": 1,
-   "touches": 65,
+   "touches": 66,
    "touches_box": 1,
    "dribbles": 0,
    "final_third_passes": 8,
    "tackles": 1,
    "interceptions": 0,
-   "recoveries": 6,
+   "recoveries": 7,
    "duels_won": 1,
-   "duels_lost": 5
+   "duels_lost": 6
   },
   {
    "id": 1185609,
    "team": "FCA",
    "name": "Robin Fellhauer",
    "keeper": false,
-   "rating": 6.12,
+   "rating": 6.36,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
    "key_passes": 1,
-   "touches": 18,
+   "touches": 24,
    "touches_box": 1,
    "dribbles": 0,
    "final_third_passes": 3,
-   "tackles": 0,
+   "tackles": 1,
    "interceptions": 0,
-   "recoveries": 0,
+   "recoveries": 2,
+   "duels_won": 1,
    "duels_lost": 2
   },
   {
@@ -1631,12 +1719,12 @@
    "team": "SCP",
    "name": "Nahuel Noll",
    "keeper": true,
-   "rating": 6.51,
+   "rating": 6.66,
    "xa": 0.02,
-   "recoveries": 13,
-   "touches": 61,
+   "recoveries": 14,
+   "touches": 72,
    "tackles": 0,
-   "final_third_passes": 9,
+   "final_third_passes": 11,
    "interceptions": 0
   },
   {
@@ -1644,16 +1732,19 @@
    "team": "SCP",
    "name": "Gabriel Vidović",
    "keeper": false,
-   "rating": 5.89,
+   "rating": 6.11,
    "goals": 0,
    "assists": 0,
+   "xa": 0.01,
    "key_passes": 0,
-   "touches": 7,
+   "touches": 17,
    "touches_box": 0,
-   "dribbles": 0,
+   "dribbles": 1,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
+   "duels_won": 1,
    "duels_lost": 3
   },
   {
@@ -1667,18 +1758,18 @@
    "team": "FCA",
    "name": "Calvin Brackelmann",
    "keeper": false,
-   "rating": 7.71,
+   "rating": 7.83,
    "goals": 0,
    "assists": 0,
    "xa": 0.19,
    "key_passes": 2,
-   "touches": 64,
+   "touches": 69,
    "touches_box": 2,
    "final_third_passes": 7,
    "tackles": 5,
    "interceptions": 3,
    "recoveries": 6,
-   "duels_won": 6,
+   "duels_won": 7,
    "duels_lost": 3
   },
   {
@@ -1686,14 +1777,14 @@
    "team": "FCA",
    "name": "Anton Kade",
    "keeper": false,
-   "rating": 7.34,
+   "rating": 7.35,
    "goals": 0,
    "assists": 0,
    "xg": 0.44,
-   "xa": 0.08,
+   "xa": 0.09,
    "shots": 4,
    "key_passes": 0,
-   "touches": 38,
+   "touches": 42,
    "touches_box": 6,
    "dribbles": 0,
    "final_third_passes": 4,
@@ -1701,14 +1792,14 @@
    "interceptions": 0,
    "recoveries": 2,
    "duels_won": 3,
-   "duels_lost": 3
+   "duels_lost": 4
   },
   {
    "id": 1321553,
    "team": "SCP",
    "name": "Stefano Marino",
    "keeper": false,
-   "rating": 6.04,
+   "rating": 5.07,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
@@ -1734,25 +1825,40 @@
    "id": 1343749,
    "team": "FCA",
    "name": "Rodrigo Ribeiro",
-   "keeper": false
+   "keeper": false,
+   "rating": 5.91,
+   "goals": 0,
+   "assists": 0,
+   "xg": 0.18,
+   "xa": 0.04,
+   "shots": 1,
+   "key_passes": 0,
+   "touches": 7,
+   "touches_box": 2,
+   "final_third_passes": 1,
+   "tackles": 0,
+   "interceptions": 0,
+   "recoveries": 1,
+   "duels_won": 1,
+   "duels_lost": 1
   },
   {
    "id": 1362492,
    "team": "SCP",
    "name": "Santiago Castañeda",
    "keeper": false,
-   "rating": 5.78,
+   "rating": 6.11,
    "goals": 0,
    "assists": 0,
-   "xa": 0.01,
-   "key_passes": 0,
-   "touches": 59,
-   "touches_box": 0,
-   "final_third_passes": 1,
+   "xa": 0.02,
+   "key_passes": 1,
+   "touches": 74,
+   "touches_box": 1,
+   "final_third_passes": 2,
    "tackles": 2,
-   "interceptions": 2,
+   "interceptions": 3,
    "recoveries": 4,
-   "duels_won": 5,
+   "duels_won": 7,
    "duels_lost": 2
   },
   {
@@ -1760,46 +1866,50 @@
    "team": "SCP",
    "name": "Laurin Ulrich",
    "keeper": false,
-   "rating": 6.01,
+   "rating": 5.99,
    "goals": 0,
    "assists": 0,
+   "xg": 0.02,
+   "xa": 0.08,
+   "shots": 1,
    "key_passes": 0,
-   "touches": 5,
+   "touches": 16,
    "touches_box": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0
+   "recoveries": 1,
+   "duels_lost": 2
   },
   {
    "id": 1415373,
    "team": "SCP",
    "name": "Tjark Scheller",
    "keeper": false,
-   "rating": 6.05,
+   "rating": 6.1,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 73,
+   "touches": 83,
    "touches_box": 0,
-   "final_third_passes": 4,
+   "final_third_passes": 5,
    "tackles": 0,
    "interceptions": 2,
-   "recoveries": 10,
-   "duels_lost": 3
+   "recoveries": 12,
+   "duels_lost": 5
   },
   {
    "id": 1453218,
    "team": "FCA",
    "name": "Mert Kömür",
    "keeper": false,
-   "rating": 6.02,
+   "rating": 6.2,
    "goals": 0,
    "assists": 0,
-   "xa": 0.01,
-   "key_passes": 0,
-   "touches": 1,
+   "xa": 0.53,
+   "key_passes": 1,
+   "touches": 7,
    "touches_box": 1,
    "tackles": 0,
    "interceptions": 0,
@@ -1810,18 +1920,18 @@
    "team": "SCP",
    "name": "Jano ter Horst",
    "keeper": false,
-   "rating": 5.58,
+   "rating": 5.87,
    "goals": 0,
    "assists": 0,
    "xa": 0.08,
    "key_passes": 2,
-   "touches": 31,
+   "touches": 39,
    "touches_box": 1,
    "dribbles": 1,
    "final_third_passes": 1,
    "tackles": 1,
-   "interceptions": 0,
-   "recoveries": 4,
+   "interceptions": 2,
+   "recoveries": 5,
    "duels_won": 4,
    "duels_lost": 5
   },
@@ -1830,7 +1940,7 @@
    "team": "SCP",
    "name": "Jonah Sticker",
    "keeper": false,
-   "rating": 5.97,
+   "rating": 5.98,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
@@ -1849,26 +1959,27 @@
    "team": "FCA",
    "name": "Juma Bah",
    "keeper": false,
-   "rating": 7.42,
+   "rating": 7.69,
    "goals": 0,
    "assists": 0,
    "xa": 0.26,
    "key_passes": 1,
-   "touches": 64,
+   "touches": 71,
    "touches_box": 2,
+   "dribbles": 1,
    "final_third_passes": 5,
    "tackles": 5,
    "interceptions": 2,
-   "recoveries": 5,
-   "duels_won": 8,
-   "duels_lost": 4
+   "recoveries": 6,
+   "duels_won": 9,
+   "duels_lost": 5
   },
   {
    "id": 1580112,
    "team": "SCP",
    "name": "Deniz Zeitler",
    "keeper": false,
-   "rating": 7.09,
+   "rating": 7.1,
    "goals": 0,
    "assists": 0,
    "xg": 0.75,
@@ -1895,7 +2006,7 @@
    "assists": 0,
    "xa": 0.12,
    "key_passes": 1,
-   "touches": 53,
+   "touches": 56,
    "touches_box": 1,
    "dribbles": 2,
    "final_third_passes": 5,

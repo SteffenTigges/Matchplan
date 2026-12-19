@@ -4,12 +4,12 @@
  "home": "M05",
  "away": "KOE",
  "kickoff": "2026-12-19T14:30:00Z",
- "updated_at": "2026-12-19T16:22:33+00:00",
+ "updated_at": "2026-12-19T16:23:35+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "83'",
+  "minute": "94'",
   "reason": null,
   "score": [
    2,
@@ -17,6 +17,52 @@
   ]
  },
  "events": [
+  {
+   "min": 90,
+   "plus": 2,
+   "home": true,
+   "type": "sub",
+   "in": "Benedict Hollerbach",
+   "in_id": 1185568,
+   "out": "Phillip Tietz",
+   "out_id": 686315
+  },
+  {
+   "min": 90,
+   "plus": null,
+   "home": null,
+   "type": "added",
+   "text": "+ 3 minutes added"
+  },
+  {
+   "min": 90,
+   "plus": null,
+   "home": false,
+   "type": "card",
+   "card": "yellow",
+   "player": "René Wagner",
+   "player_id": 1729612
+  },
+  {
+   "min": 84,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Gideon Mensah",
+   "in_id": 771630,
+   "out": "Borna Sosa",
+   "out_id": 622091
+  },
+  {
+   "min": 84,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Malek El Mala",
+   "in_id": 1640790,
+   "out": "Jan Thielmann",
+   "out_id": 1119643
+  },
   {
    "min": 80,
    "plus": null,
@@ -181,15 +227,15 @@
  ],
  "stats": {
   "BallPossesion": [
-   50,
-   50
+   49,
+   51
   ],
   "expected_goals": [
-   1.09,
+   1.23,
    0.53
   ],
   "total_shots": [
-   15,
+   19,
    7
   ],
   "ShotsOnTarget": [
@@ -197,8 +243,8 @@
    4
   ],
   "touches_opp_box": [
-   37,
-   16
+   41,
+   19
   ],
   "big_chance": [
    1,
@@ -210,11 +256,11 @@
   ],
   "accurate_passes": [
    {
-    "n": 334,
+    "n": 374,
     "pct": 82
    },
    {
-    "n": 357,
+    "n": 400,
     "pct": 84
    }
   ],
@@ -223,23 +269,23 @@
    2
   ],
   "corners": [
-   9,
-   3
+   10,
+   4
   ],
   "blocked_shots": [
-   3,
+   5,
    1
   ],
   "shots_inside_box": [
-   10,
+   11,
    5
   ],
   "expected_goals_open_play": [
-   0.72,
+   0.76,
    0.21
   ],
   "expected_goals_set_play": [
-   0.38,
+   0.47,
    0.32
   ],
   "expected_goals_on_target": [
@@ -247,35 +293,35 @@
    1.53
   ],
   "passes": [
-   406,
-   427
+   454,
+   478
   ],
   "own_half_passes": [
-   148,
-   236
+   160,
+   263
   ],
   "opposition_half_passes": [
-   186,
-   121
+   214,
+   137
   ],
   "long_balls_accurate": [
    {
-    "n": 18,
-    "pct": 35
+    "n": 19,
+    "pct": 34
    },
    {
-    "n": 14,
+    "n": 16,
     "pct": 44
    }
   ],
   "accurate_crosses": [
    {
-    "n": 5,
-    "pct": 22
+    "n": 6,
+    "pct": 24
    },
    {
-    "n": 2,
-    "pct": 40
+    "n": 4,
+    "pct": 50
    }
   ],
   "Offsides": [
@@ -283,57 +329,57 @@
    2
   ],
   "tackles": [
-   15,
-   17
+   19,
+   20
   ],
   "interceptions": [
    3,
-   5
+   7
   ],
   "shot_blocks": [
-   1,
-   4
+   3,
+   6
   ],
   "clearances": [
-   18,
-   36
+   23,
+   38
   ],
   "keeper_saves": [
    2,
    3
   ],
   "duel_won": [
-   49,
-   44
+   54,
+   53
   ],
   "ground_duels_won": [
    {
-    "n": 26,
-    "pct": 46
+    "n": 31,
+    "pct": 48
    },
    {
-    "n": 31,
+    "n": 35,
     "pct": 53
    }
   ],
   "aerials_won": [
    {
     "n": 23,
-    "pct": 64
+    "pct": 58
    },
    {
-    "n": 13,
-    "pct": 37
+    "n": 18,
+    "pct": 44
    }
   ],
   "dribbles_succeeded": [
    {
     "n": 5,
-    "pct": 38
+    "pct": 33
    },
    {
     "n": 5,
-    "pct": 36
+    "pct": 31
    }
   ],
   "red_cards": [
@@ -341,8 +387,8 @@
    0
   ],
   "fouls": [
-   10,
-   6
+   11,
+   7
   ]
  },
  "momentum": [
@@ -680,43 +726,47 @@
   ],
   [
    82,
-   null
+   -8
   ],
   [
    83,
-   null
+   27
   ],
   [
    84,
-   null
+   22
   ],
   [
    85,
-   null
+   43
   ],
   [
    86,
-   null
+   16
   ],
   [
    87,
-   null
+   11
   ],
   [
    88,
-   null
+   -33
   ],
   [
    89,
-   null
+   -54
   ],
   [
    90,
-   null
+   -30
+  ],
+  [
+   90.5,
+   -16
   ],
   [
    90.75,
-   null
+   0
   ]
  ],
  "shots": [
@@ -1005,25 +1055,90 @@
    "type": "RightFoot",
    "result": "blocked",
    "own_goal": false
+  },
+  {
+   "team": "M05",
+   "player": "Rael Nakuzola",
+   "min": 83,
+   "x": 77.1917475744,
+   "y": 39.292857143999996,
+   "xg": 0.03251727297902107,
+   "xgot": 0,
+   "situation": "IndividualPlay",
+   "type": "LeftFoot",
+   "result": "blocked",
+   "own_goal": false
+  },
+  {
+   "team": "M05",
+   "player": "Danny da Costa",
+   "min": 85,
+   "x": 82.7101941752,
+   "y": 28.454999999,
+   "xg": 0.04344252496957779,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "blocked",
+   "own_goal": false
+  },
+  {
+   "team": "M05",
+   "player": "Rael Nakuzola",
+   "min": 86,
+   "x": 85.81617647,
+   "y": 45.542165601099995,
+   "xg": 0.025784000754356384,
+   "xgot": 0,
+   "situation": "FromCorner",
+   "type": "LeftFoot",
+   "result": "miss",
+   "own_goal": false
+  },
+  {
+   "team": "M05",
+   "player": "Phillip Tietz",
+   "min": 86,
+   "x": 95.640350876,
+   "y": 22.6680254818,
+   "xg": 0.03234490007162094,
+   "xgot": 0,
+   "situation": "FromCorner",
+   "type": "RightFoot",
+   "result": "miss",
+   "own_goal": false
+  },
+  {
+   "team": "KOE",
+   "player": "Luka Lochoshvili",
+   "min": 90,
+   "x": 96.8947368413,
+   "y": 36.05875,
+   "xg": 0.109,
+   "xgot": null,
+   "situation": "SetPiece",
+   "type": "Header",
+   "result": "miss",
+   "own_goal": false
   }
  ],
  "zones": {
   "home": {
-   "left": 33,
-   "center": 28,
+   "left": 34,
+   "center": 27,
    "right": 39
   },
   "away": {
-   "left": 38,
-   "center": 28,
-   "right": 34
+   "left": 37,
+   "center": 27,
+   "right": 36
   }
  },
  "lineups": {
   "home": {
    "team": "M05",
    "formation": "3-5-2",
-   "rating": 6.8,
+   "rating": 7,
    "players": [
     {
      "id": 556505,
@@ -1047,7 +1162,7 @@
      "id": 1362417,
      "name": "Fabio Gruber",
      "pos_id": 35,
-     "rating": 6.6,
+     "rating": 6.8,
      "captain": false,
      "x": 0.5,
      "y": 0.357
@@ -1056,7 +1171,7 @@
      "id": 557325,
      "name": "Stefan Posch",
      "pos_id": 37,
-     "rating": 7.6,
+     "rating": 7.7,
      "captain": false,
      "x": 0.79,
      "y": 0.357
@@ -1092,7 +1207,7 @@
      "id": 614449,
      "name": "Nadiem Amiri",
      "pos_id": 77,
-     "rating": 7,
+     "rating": 7.2,
      "captain": false,
      "x": 0.695,
      "y": 0.613
@@ -1110,7 +1225,7 @@
      "id": 686315,
      "name": "Phillip Tietz",
      "pos_id": 104,
-     "rating": 7.5,
+     "rating": 7.8,
      "captain": false,
      "x": 0.3,
      "y": 0.87
@@ -1129,13 +1244,13 @@
   "away": {
    "team": "KOE",
    "formation": "4-2-2-2",
-   "rating": 6.9,
+   "rating": 6.8,
    "players": [
     {
      "id": 41087,
      "name": "Ron-Robert Zieler",
      "pos_id": 11,
-     "rating": 6.8,
+     "rating": 6.9,
      "captain": true,
      "x": 0.5,
      "y": 0.1
@@ -1144,7 +1259,7 @@
      "id": 936140,
      "name": "Sebastian Sebulonsen",
      "pos_id": 32,
-     "rating": 7.5,
+     "rating": 7.6,
      "captain": false,
      "x": 0.125,
      "y": 0.292
@@ -1162,7 +1277,7 @@
      "id": 784175,
      "name": "Luka Lochoshvili",
      "pos_id": 36,
-     "rating": 6.8,
+     "rating": 7.1,
      "captain": false,
      "x": 0.625,
      "y": 0.292
@@ -1171,7 +1286,7 @@
      "id": 622091,
      "name": "Borna Sosa",
      "pos_id": 38,
-     "rating": 6.2,
+     "rating": 6.3,
      "captain": false,
      "x": 0.875,
      "y": 0.292
@@ -1239,9 +1354,9 @@
    "team": "KOE",
    "name": "Ron-Robert Zieler",
    "keeper": true,
-   "rating": 6.78,
+   "rating": 6.9,
    "recoveries": 7,
-   "touches": 31,
+   "touches": 35,
    "tackles": 0,
    "interceptions": 0
   },
@@ -1256,16 +1371,16 @@
    "team": "M05",
    "name": "Danny da Costa",
    "keeper": false,
-   "rating": 7.21,
+   "rating": 7.22,
    "goals": 0,
    "assists": 0,
-   "xg": 0.03,
+   "xg": 0.07,
    "xa": 0.07,
-   "shots": 1,
+   "shots": 2,
    "key_passes": 2,
-   "touches": 54,
+   "touches": 57,
    "touches_box": 1,
-   "final_third_passes": 13,
+   "final_third_passes": 14,
    "tackles": 3,
    "interceptions": 0,
    "recoveries": 2,
@@ -1301,18 +1416,18 @@
    "team": "M05",
    "name": "Phillipp Mwene",
    "keeper": false,
-   "rating": 6.99,
+   "rating": 6.97,
    "goals": 0,
    "assists": 1,
    "xa": 0.39,
    "key_passes": 2,
-   "touches": 37,
+   "touches": 45,
    "touches_box": 2,
-   "final_third_passes": 3,
+   "final_third_passes": 4,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_lost": 3
+   "duels_lost": 4
   },
   {
    "id": 495222,
@@ -1362,11 +1477,11 @@
    "team": "M05",
    "name": "Robin Zentner",
    "keeper": true,
-   "rating": 6.21,
+   "rating": 6.24,
    "xa": 0.18,
-   "recoveries": 6,
+   "recoveries": 7,
    "key_passes": 1,
-   "touches": 30,
+   "touches": 35,
    "tackles": 0,
    "final_third_passes": 9,
    "interceptions": 0
@@ -1376,20 +1491,20 @@
    "team": "M05",
    "name": "Stefan Posch",
    "keeper": false,
-   "rating": 7.6,
+   "rating": 7.72,
    "goals": 1,
    "assists": 0,
    "xg": 0.2,
    "xa": 0.01,
    "shots": 3,
    "key_passes": 0,
-   "touches": 63,
+   "touches": 71,
    "touches_box": 3,
    "final_third_passes": 7,
-   "tackles": 3,
+   "tackles": 4,
    "interceptions": 0,
    "recoveries": 3,
-   "duels_won": 6,
+   "duels_won": 7,
    "duels_lost": 5
   },
   {
@@ -1397,20 +1512,20 @@
    "team": "M05",
    "name": "Nadiem Amiri",
    "keeper": false,
-   "rating": 6.99,
+   "rating": 7.19,
    "goals": 0,
    "assists": 0,
    "xg": 0.03,
-   "xa": 0.36,
+   "xa": 0.38,
    "shots": 1,
    "key_passes": 2,
-   "touches": 83,
+   "touches": 90,
    "touches_box": 0,
    "dribbles": 0,
-   "final_third_passes": 14,
+   "final_third_passes": 15,
    "tackles": 0,
    "interceptions": 1,
-   "recoveries": 8,
+   "recoveries": 10,
    "duels_won": 1,
    "duels_lost": 6
   },
@@ -1419,16 +1534,16 @@
    "team": "KOE",
    "name": "Borna Sosa",
    "keeper": false,
-   "rating": 6.24,
+   "rating": 6.25,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
    "xa": 0.15,
    "shots": 1,
    "key_passes": 2,
-   "touches": 79,
+   "touches": 83,
    "touches_box": 0,
-   "final_third_passes": 6,
+   "final_third_passes": 7,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 0,
@@ -1439,23 +1554,35 @@
    "id": 626890,
    "team": "KOE",
    "name": "Marius Bülter",
-   "keeper": false
+   "keeper": false,
+   "rating": 6.37,
+   "goals": 0,
+   "assists": 0,
+   "xa": 0.03,
+   "key_passes": 0,
+   "touches": 6,
+   "touches_box": 2,
+   "final_third_passes": 1,
+   "tackles": 1,
+   "interceptions": 0,
+   "recoveries": 1,
+   "duels_won": 2
   },
   {
    "id": 686315,
    "team": "M05",
    "name": "Phillip Tietz",
    "keeper": false,
-   "rating": 7.45,
+   "rating": 7.79,
    "goals": 1,
    "assists": 0,
-   "xg": 0.48,
+   "xg": 0.51,
    "xa": 0.11,
-   "shots": 3,
-   "key_passes": 0,
-   "touches": 33,
-   "touches_box": 10,
-   "final_third_passes": 3,
+   "shots": 4,
+   "key_passes": 1,
+   "touches": 39,
+   "touches_box": 12,
+   "final_third_passes": 4,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
@@ -1466,7 +1593,18 @@
    "id": 771630,
    "team": "KOE",
    "name": "Gideon Mensah",
-   "keeper": false
+   "keeper": false,
+   "rating": 6.29,
+   "goals": 0,
+   "assists": 0,
+   "key_passes": 0,
+   "touches": 6,
+   "touches_box": 0,
+   "final_third_passes": 1,
+   "tackles": 0,
+   "interceptions": 0,
+   "recoveries": 1,
+   "duels_won": 2
   },
   {
    "id": 772193,
@@ -1495,18 +1633,19 @@
    "team": "KOE",
    "name": "Luka Lochoshvili",
    "keeper": false,
-   "rating": 6.8,
+   "rating": 7.07,
    "goals": 0,
    "assists": 0,
+   "xg": 0.11,
    "key_passes": 0,
-   "touches": 83,
+   "touches": 90,
    "touches_box": 0,
    "final_third_passes": 3,
-   "tackles": 2,
-   "interceptions": 2,
+   "tackles": 3,
+   "interceptions": 3,
    "recoveries": 1,
-   "duels_won": 7,
-   "duels_lost": 3
+   "duels_won": 9,
+   "duels_lost": 4
   },
   {
    "id": 921197,
@@ -1519,40 +1658,41 @@
    "team": "KOE",
    "name": "Linton Maina",
    "keeper": false,
-   "rating": 6.89,
+   "rating": 6.92,
    "goals": 0,
    "assists": 1,
-   "xa": 0.01,
+   "xa": 0.03,
    "key_passes": 1,
-   "touches": 10,
+   "touches": 16,
    "touches_box": 1,
+   "dribbles": 0,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0,
+   "recoveries": 1,
    "duels_won": 1,
-   "duels_lost": 1
+   "duels_lost": 2
   },
   {
    "id": 936140,
    "team": "KOE",
    "name": "Sebastian Sebulonsen",
    "keeper": false,
-   "rating": 7.48,
+   "rating": 7.55,
    "goals": 1,
    "assists": 0,
    "xg": 0.06,
    "xa": 0.02,
    "shots": 1,
    "key_passes": 0,
-   "touches": 62,
+   "touches": 70,
    "touches_box": 1,
    "dribbles": 0,
-   "final_third_passes": 6,
-   "tackles": 2,
+   "final_third_passes": 8,
+   "tackles": 3,
    "interceptions": 0,
    "recoveries": 3,
-   "duels_won": 5,
-   "duels_lost": 4
+   "duels_won": 7,
+   "duels_lost": 5
   },
   {
    "id": 992060,
@@ -1577,14 +1717,14 @@
    "team": "KOE",
    "name": "Ísak Jóhannesson",
    "keeper": false,
-   "rating": 7.08,
+   "rating": 7.13,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
    "key_passes": 1,
-   "touches": 37,
+   "touches": 41,
    "touches_box": 0,
-   "final_third_passes": 6,
+   "final_third_passes": 7,
    "tackles": 3,
    "interceptions": 0,
    "recoveries": 4,
@@ -1596,11 +1736,11 @@
    "team": "KOE",
    "name": "Jan Thielmann",
    "keeper": false,
-   "rating": 6.4,
+   "rating": 6.3,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 17,
+   "touches": 18,
    "touches_box": 0,
    "final_third_passes": 1,
    "tackles": 3,
@@ -1614,20 +1754,20 @@
    "team": "M05",
    "name": "Ransford Königsdörffer",
    "keeper": false,
-   "rating": 6.04,
+   "rating": 6.3,
    "goals": 0,
    "assists": 0,
-   "xa": 0.01,
-   "key_passes": 0,
-   "touches": 7,
+   "xa": 0.02,
+   "key_passes": 1,
+   "touches": 14,
    "touches_box": 2,
    "dribbles": 0,
    "final_third_passes": 1,
-   "tackles": 0,
+   "tackles": 1,
    "interceptions": 0,
    "recoveries": 0,
-   "duels_won": 1,
-   "duels_lost": 1
+   "duels_won": 2,
+   "duels_lost": 2
   },
   {
    "id": 1134759,
@@ -1640,19 +1780,21 @@
    "team": "M05",
    "name": "Paul Nebel",
    "keeper": false,
-   "rating": 6.24,
+   "rating": 6.01,
    "goals": 0,
    "assists": 0,
    "xg": 0.01,
-   "xa": 0.01,
+   "xa": 0.03,
    "shots": 1,
    "key_passes": 0,
-   "touches": 11,
-   "touches_box": 1,
-   "tackles": 1,
+   "touches": 18,
+   "touches_box": 2,
+   "dribbles": 0,
+   "tackles": 2,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_won": 1
+   "duels_won": 2,
+   "duels_lost": 4
   },
   {
    "id": 1185568,
@@ -1665,21 +1807,21 @@
    "team": "M05",
    "name": "Eric Martel",
    "keeper": false,
-   "rating": 8.06,
+   "rating": 8.14,
    "goals": 0,
    "assists": 1,
    "xg": 0.03,
-   "xa": 0.06,
+   "xa": 0.07,
    "shots": 1,
    "key_passes": 3,
-   "touches": 66,
+   "touches": 71,
    "touches_box": 4,
-   "final_third_passes": 6,
+   "final_third_passes": 8,
    "tackles": 3,
    "interceptions": 1,
-   "recoveries": 3,
+   "recoveries": 5,
    "duels_won": 8,
-   "duels_lost": 3
+   "duels_lost": 4
   },
   {
    "id": 1347994,
@@ -1692,19 +1834,19 @@
    "team": "M05",
    "name": "Fabio Gruber",
    "keeper": false,
-   "rating": 6.58,
+   "rating": 6.8,
    "goals": 0,
    "assists": 0,
    "xa": 0.12,
    "key_passes": 0,
-   "touches": 53,
+   "touches": 60,
    "touches_box": 2,
    "dribbles": 1,
    "final_third_passes": 6,
-   "tackles": 2,
+   "tackles": 3,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_won": 7,
+   "duels_won": 8,
    "duels_lost": 3
   },
   {
@@ -1734,17 +1876,17 @@
    "team": "KOE",
    "name": "Jahmai Simpson-Pusey",
    "keeper": false,
-   "rating": 7.95,
+   "rating": 8.02,
    "goals": 0,
    "assists": 1,
    "xa": 0.02,
    "key_passes": 1,
-   "touches": 88,
+   "touches": 94,
    "touches_box": 0,
    "dribbles": 1,
    "final_third_passes": 2,
    "tackles": 1,
-   "interceptions": 1,
+   "interceptions": 2,
    "recoveries": 3,
    "duels_won": 7
   },
@@ -1753,46 +1895,57 @@
    "team": "KOE",
    "name": "Paul Okon-Engstler",
    "keeper": false,
-   "rating": 7.07,
+   "rating": 7.05,
    "goals": 0,
    "assists": 0,
-   "xa": 0.01,
+   "xa": 0.03,
    "key_passes": 0,
-   "touches": 77,
+   "touches": 88,
    "touches_box": 0,
    "final_third_passes": 9,
    "tackles": 3,
    "interceptions": 0,
-   "recoveries": 6,
+   "recoveries": 8,
    "duels_won": 4,
-   "duels_lost": 4
+   "duels_lost": 5
   },
   {
    "id": 1613676,
    "team": "KOE",
    "name": "Saïd El Mala",
    "keeper": false,
-   "rating": 7.68,
+   "rating": 7.71,
    "goals": 1,
    "assists": 0,
    "xg": 0.22,
-   "xa": 0.02,
+   "xa": 0.17,
    "shots": 2,
    "key_passes": 1,
-   "touches": 30,
+   "touches": 34,
    "touches_box": 7,
    "dribbles": 1,
    "tackles": 1,
    "interceptions": 1,
    "recoveries": 3,
-   "duels_won": 4,
+   "duels_won": 5,
    "duels_lost": 8
   },
   {
    "id": 1640790,
    "team": "KOE",
    "name": "Malek El Mala",
-   "keeper": false
+   "keeper": false,
+   "rating": 5.91,
+   "goals": 0,
+   "assists": 0,
+   "key_passes": 0,
+   "touches": 2,
+   "touches_box": 1,
+   "dribbles": 0,
+   "tackles": 0,
+   "interceptions": 0,
+   "recoveries": 0,
+   "duels_lost": 1
   },
   {
    "id": 1665352,
@@ -1823,18 +1976,21 @@
    "team": "M05",
    "name": "Rael Nakuzola",
    "keeper": false,
-   "rating": 6.93,
+   "rating": 7.48,
    "goals": 0,
    "assists": 0,
-   "key_passes": 1,
-   "touches": 45,
-   "touches_box": 1,
+   "xg": 0.06,
+   "xa": 0.03,
+   "shots": 2,
+   "key_passes": 3,
+   "touches": 58,
+   "touches_box": 2,
    "dribbles": 2,
-   "final_third_passes": 3,
+   "final_third_passes": 5,
    "tackles": 2,
    "interceptions": 0,
-   "recoveries": 2,
-   "duels_won": 8,
+   "recoveries": 3,
+   "duels_won": 9,
    "duels_lost": 3
   }
  ]
