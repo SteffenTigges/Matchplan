@@ -50,13 +50,6 @@
  "strengths": [],
  "weaknesses": [
   {
-   "key": "against_pg",
-   "label": "Gegentore pro Spiel",
-   "value": 2.6154,
-   "fmt": "dec2",
-   "rank": 18
-  },
-  {
    "key": "xga_setplay_pg",
    "label": "Zugelassene xG nach Standards pro Spiel",
    "value": 0.6777,
@@ -75,6 +68,13 @@
    "label": "Luftzweikämpfe gewonnen",
    "value": 0.447,
    "fmt": "pct",
+   "rank": 18
+  },
+  {
+   "key": "fouls_pg",
+   "label": "Fouls pro Spiel",
+   "value": 13.5385,
+   "fmt": "dec1",
    "rank": 18
   }
  ],
@@ -352,7 +352,7 @@
     "label": "Gegentore pro Spiel",
     "value": 2.6154,
     "fmt": "dec2",
-    "rank": 18
+    "rank": 17
    },
    {
     "key": "xga_pg",

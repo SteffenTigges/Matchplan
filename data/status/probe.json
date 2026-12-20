@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-20T18:27:36+00:00",
-  "ok_count": 6,
+  "checked_at": "2026-12-20T19:20:13+00:00",
+  "ok_count": 5,
   "total": 9,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 734,
-      "bytes": 409620,
+      "elapsed_ms": 664,
+      "bytes": 410240,
       "error": null,
       "purpose": "Spielplan, Ergebnisse, Tabelle",
       "sample": null
@@ -21,8 +21,8 @@
       "url": "https://www.fotmob.com/leagues/54/overview/bundesliga",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 31,
-      "bytes": 1298157,
+      "elapsed_ms": 82,
+      "bytes": 1298119,
       "error": null,
       "purpose": "Spielstatistik, Noten, Kader",
       "sample": null
@@ -33,7 +33,7 @@
       "url": "https://understat.com/league/Bundesliga/2026",
       "ok": false,
       "status": 200,
-      "elapsed_ms": 430,
+      "elapsed_ms": 480,
       "bytes": 26719,
       "error": "Inhalt unerwartet",
       "purpose": "xG pro Schuss, Schusskarten",
@@ -45,8 +45,8 @@
       "url": "https://www.bundesliga.com/en/bundesliga/stats/players/distance",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 33,
-      "bytes": 1048807,
+      "elapsed_ms": 95,
+      "bytes": 1049505,
       "error": null,
       "purpose": "Laufdaten, Match Facts",
       "sample": null
@@ -55,13 +55,13 @@
       "key": "ligainsider",
       "name": "Ligainsider",
       "url": "https://www.ligainsider.de/borussia-moenchengladbach/5/",
-      "ok": true,
+      "ok": false,
       "status": 200,
-      "elapsed_ms": 434,
-      "bytes": 265151,
-      "error": null,
+      "elapsed_ms": 551,
+      "bytes": 102550,
+      "error": "Inhalt unerwartet",
       "purpose": "Voraussichtliche Aufstellungen, Ausfälle",
-      "sample": null
+      "sample": "<!DOCTYPE HTML> <html lang=\"de\" xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\"> <head> <!--link rel=\"stylesheet\" href=\"https://cdn.consentmanager.mgr.cons"
     },
     {
       "key": "ligainsider_img",
@@ -69,7 +69,7 @@
       "url": "https://cdn.ligainsider.de/images/teams/small/fc-bayern-muenchen-wappen.png",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 430,
+      "elapsed_ms": 457,
       "bytes": 0,
       "error": null,
       "purpose": "Spielerfotos, Wappen",
@@ -80,12 +80,12 @@
       "name": "Transfermarkt",
       "url": "https://www.transfermarkt.de/bundesliga/startseite/wettbewerb/L1",
       "ok": false,
-      "status": 403,
-      "elapsed_ms": 18,
-      "bytes": 919,
-      "error": "HTTP 403",
+      "status": 202,
+      "elapsed_ms": 172,
+      "bytes": 0,
+      "error": "HTTP 202",
       "purpose": "Karrieren, Marktwerte",
-      "sample": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+      "sample": ""
     },
     {
       "key": "clubelo",
@@ -95,7 +95,7 @@
       "status": null,
       "elapsed_ms": null,
       "bytes": null,
-      "error": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /Bayern (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7fcae0fb2a20>, 'Connection to api.clubelo.com timed out. (connect timeout=30)'))",
+      "error": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /Bayern (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7ffbfa8dfd40>, 'Connection to api.clubelo.com timed out. (connect timeout=30)'))",
       "purpose": "Elo-Stärke der Teams",
       "sample": null
     },
@@ -105,7 +105,7 @@
       "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 1154,
+      "elapsed_ms": 1296,
       "bytes": 56066,
       "error": null,
       "purpose": "Quoten, historische Ergebnisse",
