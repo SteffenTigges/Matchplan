@@ -23,36 +23,36 @@
    "group": "Torwartspiel",
    "key": "saves",
    "title": "Paraden",
-   "value": 4,
-   "per90": 4,
-   "pct": 59.25925925925925,
+   "value": 10,
+   "per90": 5,
+   "pct": 79.3103448275862,
    "fmt": "number"
   },
   {
    "group": "Torwartspiel",
    "key": "save_percentage",
    "title": "Paradenquote",
-   "value": 66.7,
-   "per90": 66.66666666666667,
-   "pct": 51.85185185185185,
+   "value": 71.4,
+   "per90": 71.42857142857143,
+   "pct": 55.172413793103445,
    "fmt": "percent"
   },
   {
    "group": "Torwartspiel",
    "key": "goals_conceded",
    "title": "Gegentore",
-   "value": 2,
+   "value": 4,
    "per90": 2,
-   "pct": 18.51851851851852,
+   "pct": 20.689655172413794,
    "fmt": "number"
   },
   {
    "group": "Torwartspiel",
    "key": "goals_prevented",
    "title": "Verhinderte Tore",
-   "value": 0.01,
-   "per90": 0.014100000000000001,
-   "pct": 44.44444444444444,
+   "value": 0.5,
+   "per90": 0.2481500000000001,
+   "pct": 55.172413793103445,
    "fmt": "fraction"
   },
   {
@@ -77,54 +77,63 @@
    "group": "Torwartspiel",
    "key": "keeper_sweeper",
    "title": "Acted as sweeper",
-   "value": 1,
+   "value": 2,
    "per90": 1,
-   "pct": 77.77777777777779,
+   "pct": 75.86206896551724,
+   "fmt": "number"
+  },
+  {
+   "group": "Torwartspiel",
+   "key": "keeper_high_claim",
+   "title": "High claims",
+   "value": 1,
+   "per90": 0.5,
+   "pct": 17.24137931034483,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "successful_passes",
    "title": "Angekommene Pässe",
-   "value": 19,
-   "per90": 19,
-   "pct": 11.11111111111111,
+   "value": 37,
+   "per90": 18.5,
+   "pct": 13.793103448275861,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "successful_passes_accuracy",
    "title": "Passquote",
-   "value": 65.5,
-   "per90": 65.51724137931035,
-   "pct": 37.03703703703704,
+   "value": 61.7,
+   "per90": 61.666666666666664,
+   "pct": 27.586206896551722,
    "fmt": "percent"
   },
   {
    "group": "Distribution",
    "key": "long_balls_accurate",
    "title": "Lange Bälle angekommen",
-   "value": 5,
-   "per90": 5,
-   "pct": 7.4074074074074066,
+   "value": 13,
+   "per90": 6.499999999999999,
+   "pct": 55.172413793103445,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "long_ball_succeeeded_accuracy",
    "title": "Quote lange Bälle",
-   "value": 33.3,
-   "per90": 33.333333333333336,
-   "pct": 22.22222222222222,
+   "value": 36.1,
+   "per90": 36.111111111111114,
+   "pct": 44.827586206896555,
    "fmt": "percent"
   },
   {
    "group": "Distribution",
    "key": "expected_assists",
    "title": "xA",
-   "value": 0.0,
-   "per90": 0.0012228,
-   "pct": 18.51851851851852,
+   "value": 0.01,
+   "per90": 0.0058039,
+   "pct": 72.41379310344827,
    "fmt": "fraction"
   },
   {
@@ -152,50 +161,50 @@
    {
     "key": "keeper_sweeper_actions",
     "title": "Sweeper actions",
-    "value": 0.42
+    "value": 0.61
    },
    {
     "key": "goals_conceded",
     "title": "Goals conceded",
-    "value": 0.05
+    "value": 0.53
    },
    {
     "key": "save_percentage",
     "title": "Save percentage",
-    "value": 1
+    "value": 0.89
    },
    {
     "key": "keeper_high_claim",
     "title": "High claims",
-    "value": 0.22
+    "value": 0.4
    },
    {
     "key": "clean_sheet",
     "title": "Clean sheets",
-    "value": 0.16
+    "value": 0.11
    },
    {
     "key": "long_ball_succeeeded_accuracy",
     "title": "Long ball percentage",
-    "value": 1
+    "value": 0.13
    }
   ]
  },
  "seasons": [
   {
    "season": "2026/2027",
-   "apps": 2,
+   "apps": 3,
    "goals": 0,
    "assists": 0,
-   "rating": 7.12,
+   "rating": 7.27,
    "competitions": [
     {
      "league": "Bundesliga",
      "league_id": 54,
-     "apps": 1,
+     "apps": 2,
      "goals": 0,
      "assists": 0,
-     "rating": 7.14
+     "rating": 7.36
     },
     {
      "league": "DFB Pokal",
@@ -541,7 +550,7 @@
     "team": "Borussia Dortmund",
     "start": "2022-07-01",
     "end": null,
-    "apps": 27,
+    "apps": 28,
     "goals": 0,
     "kind": null
    },
@@ -644,5 +653,5 @@
   }
  ],
  "v": 2,
- "fetched_at": "2026-12-13T01:08:18+00:00"
+ "fetched_at": "2026-12-20T15:14:18+00:00"
 }
