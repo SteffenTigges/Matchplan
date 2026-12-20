@@ -4,19 +4,34 @@
  "home": "SCF",
  "away": "VFB",
  "kickoff": "2026-12-20T14:30:00Z",
- "updated_at": "2026-12-20T15:44:39+00:00",
+ "updated_at": "2026-12-20T15:45:41+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "HT",
+  "minute": "55'",
   "reason": null,
   "score": [
    1,
-   0
+   1
   ]
  },
  "events": [
+  {
+   "min": 48,
+   "plus": null,
+   "home": false,
+   "type": "goal",
+   "player": "Maximilian Mittelstädt",
+   "player_id": 614384,
+   "assist": "Chris Führich",
+   "score": [
+    1,
+    1
+   ],
+   "own_goal": false,
+   "penalty": false
+  },
   {
    "min": 45,
    "plus": null,
@@ -58,41 +73,41 @@
  ],
  "stats": {
   "BallPossesion": [
-   47,
-   53
+   49,
+   51
   ],
   "expected_goals": [
-   1.63,
-   0.27
+   1.74,
+   0.92
   ],
   "total_shots": [
-   12,
-   5
+   14,
+   8
   ],
   "ShotsOnTarget": [
-   3,
-   1
+   4,
+   3
   ],
   "touches_opp_box": [
-   20,
-   16
+   23,
+   20
   ],
   "big_chance": [
    3,
-   0
+   1
   ],
   "big_chance_missed_title": [
    2,
-   0
+   1
   ],
   "accurate_passes": [
    {
-    "n": 194,
-    "pct": 85
+    "n": 237,
+    "pct": 82
    },
    {
-    "n": 211,
-    "pct": 85
+    "n": 248,
+    "pct": 84
    }
   ],
   "yellow_cards": [
@@ -104,45 +119,45 @@
    3
   ],
   "blocked_shots": [
-   8,
+   9,
    1
   ],
   "shots_inside_box": [
-   10,
-   4
+   11,
+   7
   ],
   "expected_goals_open_play": [
-   1.24,
-   0.27
+   1.36,
+   0.92
   ],
   "expected_goals_set_play": [
    0.39,
    0.0
   ],
   "expected_goals_on_target": [
-   1.58,
-   0.16
+   1.62,
+   0.74
   ],
   "passes": [
-   229,
-   249
+   290,
+   296
   ],
   "own_half_passes": [
-   132,
-   47
+   148,
+   65
   ],
   "opposition_half_passes": [
-   62,
-   164
+   89,
+   183
   ],
   "long_balls_accurate": [
    {
     "n": 11,
-    "pct": 48
+    "pct": 37
    },
    {
     "n": 17,
-    "pct": 50
+    "pct": 41
    }
   ],
   "accurate_crosses": [
@@ -151,8 +166,8 @@
     "pct": 14
    },
    {
-    "n": 5,
-    "pct": 26
+    "n": 6,
+    "pct": 30
    }
   ],
   "Offsides": [
@@ -160,57 +175,57 @@
    0
   ],
   "tackles": [
-   4,
-   5
+   6,
+   6
   ],
   "interceptions": [
    2,
-   5
+   7
   ],
   "shot_blocks": [
    1,
-   8
+   9
   ],
   "clearances": [
-   19,
-   18
+   20,
+   21
   ],
   "keeper_saves": [
-   1,
-   2
+   2,
+   3
   ],
   "duel_won": [
-   20,
-   14
+   27,
+   19
   ],
   "ground_duels_won": [
    {
-    "n": 7,
-    "pct": 41
+    "n": 10,
+    "pct": 43
    },
    {
-    "n": 10,
-    "pct": 59
+    "n": 13,
+    "pct": 57
    }
   ],
   "aerials_won": [
    {
-    "n": 13,
-    "pct": 72
+    "n": 17,
+    "pct": 74
    },
    {
-    "n": 4,
-    "pct": 24
+    "n": 6,
+    "pct": 26
    }
   ],
   "dribbles_succeeded": [
    {
-    "n": 3,
-    "pct": 38
+    "n": 4,
+    "pct": 40
    },
    {
-    "n": 3,
-    "pct": 43
+    "n": 5,
+    "pct": 56
    }
   ],
   "red_cards": [
@@ -413,39 +428,39 @@
   ],
   [
    46,
-   null
+   5
   ],
   [
    47,
-   null
+   -5
   ],
   [
    48,
-   null
+   -98
   ],
   [
    49,
-   null
+   -100
   ],
   [
    50,
-   null
+   -43
   ],
   [
    51,
-   null
+   60
   ],
   [
    52,
-   null
+   65
   ],
   [
    53,
-   null
+   -22
   ],
   [
    54,
-   null
+   -27
   ],
   [
    55,
@@ -817,17 +832,82 @@
    "type": "LeftFoot",
    "result": "saved",
    "own_goal": false
+  },
+  {
+   "team": "VFB",
+   "player": "Ermedin Demirović",
+   "min": 48,
+   "x": 101.77586206919999,
+   "y": 30.416249999999994,
+   "xg": 0.48407381772994995,
+   "xgot": 0.5290276408195496,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "saved",
+   "own_goal": false
+  },
+  {
+   "team": "VFB",
+   "player": "Maximilian Mittelstädt",
+   "min": 48,
+   "x": 102.9137931036,
+   "y": 47.3638216529,
+   "xg": 0.027989469468593597,
+   "xgot": 0.04914088174700737,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "goal",
+   "own_goal": false
+  },
+  {
+   "team": "SCF",
+   "player": "Yuito Suzuki",
+   "min": 50,
+   "x": 91,
+   "y": 27.278333333000003,
+   "xg": 0.09685412049293518,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "blocked",
+   "own_goal": false
+  },
+  {
+   "team": "SCF",
+   "player": "Jan-Niklas Beste",
+   "min": 52,
+   "x": 78.2053398072,
+   "y": 29.463571426999998,
+   "xg": 0.02020339109003544,
+   "xgot": 0.03807187080383301,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "saved",
+   "own_goal": false
+  },
+  {
+   "team": "VFB",
+   "player": "Ermedin Demirović",
+   "min": 53,
+   "x": 92.3,
+   "y": 38.116190478,
+   "xg": 0.141029492020607,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "miss",
+   "own_goal": false
   }
  ],
  "zones": {
   "home": {
-   "left": 31,
-   "center": 31,
-   "right": 38
+   "left": 29,
+   "center": 32,
+   "right": 39
   },
   "away": {
-   "left": 43,
-   "center": 38,
+   "left": 41,
+   "center": 40,
    "right": 19
   }
  },
@@ -835,13 +915,13 @@
   "home": {
    "team": "SCF",
    "formation": "4-2-3-1",
-   "rating": 7,
+   "rating": 6.8,
    "players": [
     {
      "id": 1352996,
      "name": "Mio Backhaus",
      "pos_id": 11,
-     "rating": 6.6,
+     "rating": 6.2,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -850,7 +930,7 @@
      "id": 307209,
      "name": "Lukas Kübler",
      "pos_id": 32,
-     "rating": 7.8,
+     "rating": 7.4,
      "captain": false,
      "x": 0.125,
      "y": 0.292
@@ -859,7 +939,7 @@
      "id": 303912,
      "name": "Matthias Ginter",
      "pos_id": 34,
-     "rating": 7.2,
+     "rating": 7,
      "captain": false,
      "x": 0.375,
      "y": 0.292
@@ -868,7 +948,7 @@
      "id": 643724,
      "name": "Philipp Lienhart",
      "pos_id": 36,
-     "rating": 6.6,
+     "rating": 6.2,
      "captain": false,
      "x": 0.625,
      "y": 0.292
@@ -877,7 +957,7 @@
      "id": 1281090,
      "name": "Philipp Treu",
      "pos_id": 38,
-     "rating": 6.8,
+     "rating": 6.5,
      "captain": false,
      "x": 0.875,
      "y": 0.292
@@ -886,7 +966,7 @@
      "id": 602523,
      "name": "Maximilian Eggestein",
      "pos_id": 64,
-     "rating": 6.6,
+     "rating": 6.3,
      "captain": true,
      "x": 0.3,
      "y": 0.485
@@ -895,7 +975,7 @@
      "id": 1269497,
      "name": "Yannik Engelhardt",
      "pos_id": 66,
-     "rating": 6.6,
+     "rating": 6.5,
      "captain": false,
      "x": 0.7,
      "y": 0.485
@@ -904,7 +984,7 @@
      "id": 864157,
      "name": "Jan-Niklas Beste",
      "pos_id": 83,
-     "rating": 6.8,
+     "rating": 7.1,
      "captain": false,
      "x": 0.162,
      "y": 0.678
@@ -913,7 +993,7 @@
      "id": 1134467,
      "name": "Yuito Suzuki",
      "pos_id": 85,
-     "rating": 8.1,
+     "rating": 7.9,
      "captain": false,
      "x": 0.5,
      "y": 0.678
@@ -931,7 +1011,7 @@
      "id": 556524,
      "name": "Lucas Höler",
      "pos_id": 115,
-     "rating": 7.2,
+     "rating": 6.9,
      "captain": false,
      "x": 0.5,
      "y": 0.87
@@ -941,13 +1021,13 @@
   "away": {
    "team": "VFB",
    "formation": "4-2-3-1",
-   "rating": 6.3,
+   "rating": 6.8,
    "players": [
     {
      "id": 1478098,
      "name": "Dennis Seimen",
      "pos_id": 11,
-     "rating": 6.4,
+     "rating": 6.7,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -956,7 +1036,7 @@
      "id": 1192406,
      "name": "Lorenz Assignon",
      "pos_id": 32,
-     "rating": 5.8,
+     "rating": 6.1,
      "captain": false,
      "x": 0.125,
      "y": 0.292
@@ -965,7 +1045,7 @@
      "id": 1487877,
      "name": "Finn Jeltsch",
      "pos_id": 34,
-     "rating": 6.1,
+     "rating": 6.5,
      "captain": false,
      "x": 0.375,
      "y": 0.292
@@ -974,7 +1054,7 @@
      "id": 1270002,
      "name": "Luca Jaquez",
      "pos_id": 36,
-     "rating": 6.6,
+     "rating": 6.9,
      "captain": false,
      "x": 0.625,
      "y": 0.292
@@ -983,7 +1063,7 @@
      "id": 614384,
      "name": "Maximilian Mittelstädt",
      "pos_id": 38,
-     "rating": 6.7,
+     "rating": 8,
      "captain": false,
      "x": 0.875,
      "y": 0.292
@@ -992,7 +1072,7 @@
      "id": 684983,
      "name": "Atakan Karazor",
      "pos_id": 64,
-     "rating": 6.1,
+     "rating": 6.4,
      "captain": false,
      "x": 0.3,
      "y": 0.485
@@ -1001,7 +1081,7 @@
      "id": 1071186,
      "name": "Angelo Stiller",
      "pos_id": 66,
-     "rating": 6.2,
+     "rating": 6.7,
      "captain": false,
      "x": 0.7,
      "y": 0.485
@@ -1010,7 +1090,7 @@
      "id": 1164506,
      "name": "Tiago Tomás",
      "pos_id": 83,
-     "rating": 6,
+     "rating": 6.6,
      "captain": false,
      "x": 0.162,
      "y": 0.678
@@ -1019,7 +1099,7 @@
      "id": 1340895,
      "name": "Bilal El Khannouss",
      "pos_id": 85,
-     "rating": 6.5,
+     "rating": 7.1,
      "captain": false,
      "x": 0.5,
      "y": 0.678
@@ -1028,7 +1108,7 @@
      "id": 892679,
      "name": "Chris Führich",
      "pos_id": 87,
-     "rating": 6.7,
+     "rating": 7.8,
      "captain": false,
      "x": 0.837,
      "y": 0.678
@@ -1037,7 +1117,7 @@
      "id": 840241,
      "name": "Ermedin Demirović",
      "pos_id": 115,
-     "rating": 5.8,
+     "rating": 6.2,
      "captain": true,
      "x": 0.5,
      "y": 0.87
@@ -1051,20 +1131,20 @@
    "team": "SCF",
    "name": "Matthias Ginter",
    "keeper": false,
-   "rating": 7.22,
+   "rating": 7.02,
    "goals": 0,
    "assists": 0,
    "xg": 0.17,
    "xa": 0.08,
    "shots": 1,
    "key_passes": 1,
-   "touches": 43,
+   "touches": 55,
    "touches_box": 2,
-   "final_third_passes": 1,
+   "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 2,
-   "duels_won": 6,
+   "duels_won": 8,
    "duels_lost": 2
   },
   {
@@ -1072,12 +1152,12 @@
    "team": "SCF",
    "name": "Lukas Kübler",
    "keeper": false,
-   "rating": 7.75,
+   "rating": 7.42,
    "goals": 0,
    "assists": 1,
    "xa": 0.24,
    "key_passes": 1,
-   "touches": 39,
+   "touches": 45,
    "touches_box": 1,
    "final_third_passes": 2,
    "tackles": 1,
@@ -1097,21 +1177,21 @@
    "team": "SCF",
    "name": "Vincenzo Grifo",
    "keeper": false,
-   "rating": 6.81,
+   "rating": 6.76,
    "goals": 0,
    "assists": 0,
    "xg": 0.02,
-   "xa": 0.02,
+   "xa": 0.07,
    "shots": 1,
-   "key_passes": 2,
-   "touches": 22,
+   "key_passes": 3,
+   "touches": 29,
    "touches_box": 4,
    "dribbles": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 2,
-   "duels_lost": 1
+   "duels_lost": 2
   },
   {
    "id": 522236,
@@ -1124,35 +1204,36 @@
    "team": "SCF",
    "name": "Lucas Höler",
    "keeper": false,
-   "rating": 7.21,
+   "rating": 6.91,
    "goals": 0,
    "assists": 0,
    "xg": 0.14,
    "xa": 0.27,
    "shots": 2,
    "key_passes": 3,
-   "touches": 20,
+   "touches": 24,
    "touches_box": 5,
    "dribbles": 0,
    "tackles": 1,
    "interceptions": 1,
    "recoveries": 1,
    "duels_won": 4,
-   "duels_lost": 3
+   "duels_lost": 5
   },
   {
    "id": 602523,
    "team": "SCF",
    "name": "Maximilian Eggestein",
    "keeper": false,
-   "rating": 6.62,
+   "rating": 6.31,
    "goals": 0,
    "assists": 0,
    "xg": 0.68,
    "shots": 4,
    "key_passes": 0,
-   "touches": 23,
+   "touches": 28,
    "touches_box": 3,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 2,
@@ -1163,17 +1244,19 @@
    "team": "VFB",
    "name": "Maximilian Mittelstädt",
    "keeper": false,
-   "rating": 6.73,
-   "goals": 0,
+   "rating": 7.95,
+   "goals": 1,
    "assists": 0,
-   "xa": 0.25,
+   "xg": 0.03,
+   "xa": 0.26,
+   "shots": 1,
    "key_passes": 2,
-   "touches": 50,
-   "touches_box": 1,
-   "final_third_passes": 6,
+   "touches": 56,
+   "touches_box": 2,
+   "final_third_passes": 7,
    "tackles": 1,
    "interceptions": 1,
-   "recoveries": 2,
+   "recoveries": 3,
    "duels_won": 1,
    "duels_lost": 1
   },
@@ -1188,12 +1271,12 @@
    "team": "SCF",
    "name": "Philipp Lienhart",
    "keeper": false,
-   "rating": 6.55,
+   "rating": 6.19,
    "goals": 0,
    "assists": 0,
-   "xa": 0.05,
+   "xa": 0.06,
    "key_passes": 0,
-   "touches": 41,
+   "touches": 48,
    "touches_box": 0,
    "final_third_passes": 3,
    "tackles": 0,
@@ -1213,12 +1296,12 @@
    "team": "VFB",
    "name": "Atakan Karazor",
    "keeper": false,
-   "rating": 6.11,
+   "rating": 6.39,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 34,
+   "touches": 40,
    "touches_box": 1,
    "final_third_passes": 2,
    "tackles": 0,
@@ -1237,22 +1320,22 @@
    "team": "VFB",
    "name": "Ermedin Demirović",
    "keeper": false,
-   "rating": 5.76,
+   "rating": 6.2,
    "goals": 0,
    "assists": 0,
-   "xg": 0.03,
+   "xg": 0.65,
    "xa": 0.01,
-   "shots": 1,
+   "shots": 3,
    "key_passes": 0,
-   "touches": 16,
-   "touches_box": 1,
+   "touches": 19,
+   "touches_box": 3,
    "dribbles": 0,
    "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0,
    "duels_won": 1,
-   "duels_lost": 7
+   "duels_lost": 9
   },
   {
    "id": 852347,
@@ -1265,20 +1348,20 @@
    "team": "SCF",
    "name": "Jan-Niklas Beste",
    "keeper": false,
-   "rating": 6.84,
+   "rating": 7.06,
    "goals": 0,
    "assists": 0,
-   "xg": 0.05,
-   "xa": 0.12,
-   "shots": 1,
+   "xg": 0.07,
+   "xa": 0.13,
+   "shots": 2,
    "key_passes": 1,
-   "touches": 32,
+   "touches": 42,
    "touches_box": 1,
-   "dribbles": 1,
-   "tackles": 1,
+   "dribbles": 2,
+   "tackles": 3,
    "interceptions": 0,
    "recoveries": 2,
-   "duels_won": 2,
+   "duels_won": 5,
    "duels_lost": 5
   },
   {
@@ -1286,20 +1369,20 @@
    "team": "VFB",
    "name": "Chris Führich",
    "keeper": false,
-   "rating": 6.66,
+   "rating": 7.83,
    "goals": 0,
-   "assists": 0,
-   "xa": 0.21,
-   "key_passes": 1,
-   "touches": 44,
+   "assists": 1,
+   "xa": 0.23,
+   "key_passes": 2,
+   "touches": 51,
    "touches_box": 5,
-   "dribbles": 2,
+   "dribbles": 3,
    "final_third_passes": 2,
    "tackles": 1,
    "interceptions": 0,
-   "recoveries": 1,
-   "duels_won": 3,
-   "duels_lost": 1
+   "recoveries": 2,
+   "duels_won": 4,
+   "duels_lost": 3
   },
   {
    "id": 928454,
@@ -1324,17 +1407,18 @@
    "team": "VFB",
    "name": "Angelo Stiller",
    "keeper": false,
-   "rating": 6.18,
+   "rating": 6.72,
    "goals": 0,
    "assists": 0,
-   "xa": 0.04,
+   "xa": 0.06,
    "key_passes": 0,
-   "touches": 41,
+   "touches": 55,
    "touches_box": 0,
-   "final_third_passes": 10,
-   "tackles": 0,
-   "interceptions": 1,
-   "recoveries": 1,
+   "final_third_passes": 11,
+   "tackles": 1,
+   "interceptions": 2,
+   "recoveries": 2,
+   "duels_won": 1,
    "duels_lost": 1
   },
   {
@@ -1348,17 +1432,17 @@
    "team": "SCF",
    "name": "Yuito Suzuki",
    "keeper": false,
-   "rating": 8.07,
+   "rating": 7.94,
    "goals": 1,
    "assists": 0,
-   "xg": 0.57,
+   "xg": 0.67,
    "xa": 0.03,
-   "shots": 3,
+   "shots": 4,
    "key_passes": 1,
-   "touches": 25,
-   "touches_box": 4,
+   "touches": 31,
+   "touches_box": 6,
    "dribbles": 2,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 2,
@@ -1369,43 +1453,43 @@
    "team": "VFB",
    "name": "Tiago Tomás",
    "keeper": false,
-   "rating": 6.04,
+   "rating": 6.6,
    "goals": 0,
    "assists": 0,
    "xg": 0.17,
    "xa": 0.02,
    "shots": 3,
    "key_passes": 1,
-   "touches": 16,
+   "touches": 19,
    "touches_box": 3,
-   "dribbles": 0,
+   "dribbles": 1,
    "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 2,
-   "duels_won": 1,
-   "duels_lost": 1
+   "duels_won": 2,
+   "duels_lost": 2
   },
   {
    "id": 1192406,
    "team": "VFB",
    "name": "Lorenz Assignon",
    "keeper": false,
-   "rating": 5.8,
+   "rating": 6.14,
    "goals": 0,
    "assists": 0,
    "xg": 0.07,
-   "xa": 0.01,
+   "xa": 0.02,
    "shots": 1,
    "key_passes": 0,
-   "touches": 20,
+   "touches": 26,
    "touches_box": 3,
    "dribbles": 0,
    "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0,
-   "duels_won": 1,
+   "duels_won": 2,
    "duels_lost": 1
   },
   {
@@ -1419,33 +1503,36 @@
    "team": "SCF",
    "name": "Yannik Engelhardt",
    "keeper": false,
-   "rating": 6.62,
+   "rating": 6.52,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
-   "key_passes": 0,
-   "touches": 20,
-   "touches_box": 0,
-   "final_third_passes": 6,
+   "key_passes": 1,
+   "touches": 27,
+   "touches_box": 1,
+   "dribbles": 0,
+   "final_third_passes": 7,
    "tackles": 0,
    "interceptions": 1,
-   "recoveries": 1
+   "recoveries": 1,
+   "duels_won": 1,
+   "duels_lost": 1
   },
   {
    "id": 1270002,
    "team": "VFB",
    "name": "Luca Jaquez",
    "keeper": false,
-   "rating": 6.56,
+   "rating": 6.87,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 36,
+   "touches": 41,
    "touches_box": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 1,
-   "interceptions": 3,
+   "interceptions": 4,
    "recoveries": 0,
    "duels_won": 3,
    "duels_lost": 2
@@ -1455,18 +1542,18 @@
    "team": "SCF",
    "name": "Philipp Treu",
    "keeper": false,
-   "rating": 6.76,
+   "rating": 6.54,
    "goals": 0,
    "assists": 0,
-   "xa": 0.01,
+   "xa": 0.02,
    "key_passes": 0,
-   "touches": 28,
+   "touches": 35,
    "touches_box": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 1,
    "interceptions": 0,
-   "recoveries": 3,
-   "duels_won": 1,
+   "recoveries": 4,
+   "duels_won": 2,
    "duels_lost": 2
   },
   {
@@ -1486,30 +1573,31 @@
    "team": "VFB",
    "name": "Bilal El Khannouss",
    "keeper": false,
-   "rating": 6.51,
+   "rating": 7.06,
    "goals": 0,
    "assists": 0,
-   "xa": 0.05,
-   "key_passes": 0,
-   "touches": 38,
-   "touches_box": 2,
+   "xa": 0.61,
+   "key_passes": 2,
+   "touches": 44,
+   "touches_box": 3,
    "dribbles": 1,
    "final_third_passes": 3,
    "tackles": 1,
    "interceptions": 0,
-   "recoveries": 3,
+   "recoveries": 4,
    "duels_won": 3,
-   "duels_lost": 2
+   "duels_lost": 4
   },
   {
    "id": 1352996,
    "team": "SCF",
    "name": "Mio Backhaus",
    "keeper": true,
-   "rating": 6.55,
+   "rating": 6.2,
    "recoveries": 7,
-   "touches": 24,
+   "touches": 30,
    "tackles": 0,
+   "final_third_passes": 1,
    "interceptions": 0
   },
   {
@@ -1535,12 +1623,12 @@
    "team": "VFB",
    "name": "Dennis Seimen",
    "keeper": true,
-   "rating": 6.41,
+   "rating": 6.67,
    "xa": 0.01,
-   "recoveries": 6,
-   "touches": 20,
+   "recoveries": 7,
+   "touches": 27,
    "tackles": 0,
-   "final_third_passes": 10,
+   "final_third_passes": 13,
    "interceptions": 0
   },
   {
@@ -1548,18 +1636,18 @@
    "team": "VFB",
    "name": "Finn Jeltsch",
    "keeper": false,
-   "rating": 6.14,
+   "rating": 6.46,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 33,
+   "touches": 36,
    "touches_box": 0,
    "final_third_passes": 3,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_won": 1,
+   "duels_won": 2,
    "duels_lost": 3
   },
   {
