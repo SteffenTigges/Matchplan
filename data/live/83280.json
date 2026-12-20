@@ -4,12 +4,12 @@
  "home": "S04",
  "away": "BMG",
  "kickoff": "2026-12-20T18:30:00Z",
- "updated_at": "2026-12-20T19:35:03+00:00",
+ "updated_at": "2026-12-20T19:36:04+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "HT",
+  "minute": "47'",
   "reason": null,
   "score": [
    1,
@@ -17,6 +17,36 @@
   ]
  },
  "events": [
+  {
+   "min": 46,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Hugo Bolin",
+   "in_id": 1351569,
+   "out": "Florian Neuhaus",
+   "out_id": 764507
+  },
+  {
+   "min": 46,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Robin Hack",
+   "in_id": 884919,
+   "out": "Franck Honorat",
+   "out_id": 501543
+  },
+  {
+   "min": 46,
+   "plus": null,
+   "home": false,
+   "type": "sub",
+   "in": "Jan Leszczyński",
+   "in_id": 1660228,
+   "out": "Ko Itakura",
+   "out_id": 620917
+  },
   {
    "min": 45,
    "plus": null,
@@ -130,7 +160,7 @@
   ],
   "expected_goals_on_target": [
    0.75,
-   1.0
+   0.31
   ],
   "passes": [
    203,
@@ -189,17 +219,17 @@
    1
   ],
   "duel_won": [
-   24,
+   25,
    24
   ],
   "ground_duels_won": [
    {
-    "n": 16,
-    "pct": 52
+    "n": 17,
+    "pct": 53
    },
    {
     "n": 15,
-    "pct": 48
+    "pct": 47
    }
   ],
   "aerials_won": [
@@ -704,7 +734,7 @@
    "x": 101.206896552,
    "y": 25.418125,
    "xg": 0.07779943197965622,
-   "xgot": 0.6857431530952454,
+   "xgot": 0,
    "situation": "RegularPlay",
    "type": "RightFoot",
    "result": "miss",
@@ -746,7 +776,7 @@
      "id": 287894,
      "name": "Loris Karius",
      "pos_id": 11,
-     "rating": 7.2,
+     "rating": 6.8,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -764,7 +794,7 @@
      "id": 725655,
      "name": "Nikola Katić",
      "pos_id": 35,
-     "rating": 7,
+     "rating": 7.1,
      "captain": false,
      "x": 0.5,
      "y": 0.292
@@ -906,7 +936,7 @@
      "id": 764507,
      "name": "Florian Neuhaus",
      "pos_id": 66,
-     "rating": 6.6,
+     "rating": 6.7,
      "captain": false,
      "x": 0.625,
      "y": 0.485
@@ -924,7 +954,7 @@
      "id": 501543,
      "name": "Franck Honorat",
      "pos_id": 84,
-     "rating": 5.8,
+     "rating": 5.7,
      "captain": false,
      "x": 0.3,
      "y": 0.678
@@ -986,7 +1016,7 @@
    "team": "S04",
    "name": "Loris Karius",
    "keeper": true,
-   "rating": 7.2,
+   "rating": 6.75,
    "recoveries": 5,
    "touches": 25,
    "tackles": 0,
@@ -998,7 +1028,7 @@
    "team": "BMG",
    "name": "Tim Kleindienst",
    "keeper": false,
-   "rating": 6.08,
+   "rating": 6.09,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
@@ -1037,7 +1067,7 @@
    "team": "BMG",
    "name": "Franck Honorat",
    "keeper": false,
-   "rating": 5.76,
+   "rating": 5.74,
    "goals": 0,
    "assists": 0,
    "xg": 0.04,
@@ -1051,7 +1081,7 @@
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 2,
-   "duels_lost": 4
+   "duels_lost": 5
   },
   {
    "id": 560976,
@@ -1105,7 +1135,7 @@
    "team": "BMG",
    "name": "Ko Itakura",
    "keeper": false,
-   "rating": 5.38,
+   "rating": 5.39,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
@@ -1135,18 +1165,18 @@
    "team": "S04",
    "name": "Nikola Katić",
    "keeper": false,
-   "rating": 7.02,
+   "rating": 7.06,
    "goals": 0,
    "assists": 0,
    "xa": 0.05,
    "key_passes": 0,
-   "touches": 40,
+   "touches": 41,
    "touches_box": 2,
    "final_third_passes": 1,
    "tackles": 1,
    "interceptions": 1,
    "recoveries": 3,
-   "duels_won": 5,
+   "duels_won": 6,
    "duels_lost": 3
   },
   {
@@ -1154,7 +1184,7 @@
    "team": "BMG",
    "name": "Florian Neuhaus",
    "keeper": false,
-   "rating": 6.64,
+   "rating": 6.65,
    "goals": 0,
    "assists": 0,
    "xg": 0.04,
