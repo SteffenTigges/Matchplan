@@ -4,19 +4,34 @@
  "home": "FCU",
  "away": "TSG",
  "kickoff": "2026-12-20T16:30:00Z",
- "updated_at": "2026-12-20T16:53:35+00:00",
+ "updated_at": "2026-12-20T16:54:37+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "14'",
+  "minute": "24'",
   "reason": null,
   "score": [
    0,
-   1
+   2
   ]
  },
  "events": [
+  {
+   "min": 14,
+   "plus": null,
+   "home": false,
+   "type": "goal",
+   "player": "Adam Hložek",
+   "player_id": 969870,
+   "assist": null,
+   "score": [
+    0,
+    2
+   ],
+   "own_goal": false,
+   "penalty": false
+  },
   {
    "min": 6,
    "plus": null,
@@ -35,24 +50,24 @@
  ],
  "stats": {
   "BallPossesion": [
-   20,
-   80
+   25,
+   75
   ],
   "expected_goals": [
-   0.0,
-   0.61
+   0.02,
+   1.27
   ],
   "total_shots": [
-   0,
-   5
+   1,
+   7
   ],
   "ShotsOnTarget": [
    0,
-   2
+   4
   ],
   "touches_opp_box": [
-   null,
-   7
+   2,
+   10
   ],
   "big_chance": [
    0,
@@ -64,12 +79,12 @@
   ],
   "accurate_passes": [
    {
-    "n": 8,
-    "pct": 36
+    "n": 23,
+    "pct": 46
    },
    {
-    "n": 82,
-    "pct": 85
+    "n": 142,
+    "pct": 86
    }
   ],
   "yellow_cards": [
@@ -81,16 +96,16 @@
    0
   ],
   "blocked_shots": [
-   0,
+   1,
    1
   ],
   "shots_inside_box": [
    0,
-   4
+   6
   ],
   "expected_goals_open_play": [
-   0.0,
-   0.59
+   0.02,
+   1.24
   ],
   "expected_goals_set_play": [
    0.0,
@@ -98,34 +113,34 @@
   ],
   "expected_goals_on_target": [
    0.0,
-   1.5
+   2.57
   ],
   "passes": [
-   22,
-   97
+   50,
+   166
   ],
   "own_half_passes": [
-   4,
-   37
+   10,
+   77
   ],
   "opposition_half_passes": [
-   4,
-   45
+   13,
+   65
   ],
   "long_balls_accurate": [
    {
-    "n": 2,
-    "pct": 25
+    "n": 4,
+    "pct": 27
    },
    {
-    "n": 6,
+    "n": 9,
     "pct": 60
    }
   ],
   "accurate_crosses": [
    {
-    "n": 0,
-    "pct": 0
+    "n": 1,
+    "pct": 17
    },
    {
     "n": 1,
@@ -134,56 +149,59 @@
   ],
   "Offsides": [
    0,
-   0
+   1
   ],
   "tackles": [
-   2,
+   4,
    0
   ],
   "interceptions": [
-   0,
-   3
+   1,
+   4
   ],
   "shot_blocks": [
    1,
-   0
+   1
   ],
   "clearances": [
-   6,
-   3
+   7,
+   8
   ],
   "keeper_saves": [
-   1,
-   0
+   2,
+   1
   ],
   "duel_won": [
-   5,
-   7
+   9,
+   13
   ],
   "ground_duels_won": [
    {
-    "n": 2,
-    "pct": 40
+    "n": 5,
+    "pct": 56
    },
    {
-    "n": 3,
-    "pct": 60
+    "n": 5,
+    "pct": 50
    }
   ],
   "aerials_won": [
    {
-    "n": 3,
-    "pct": 43
+    "n": 4,
+    "pct": 31
    },
    {
-    "n": 4,
-    "pct": 57
+    "n": 8,
+    "pct": 62
    }
   ],
   "dribbles_succeeded": [
-   0,
    {
     "n": 1,
+    "pct": 100
+   },
+   {
+    "n": 2,
     "pct": 50
    }
   ],
@@ -192,7 +210,7 @@
    0
   ],
   "fouls": [
-   2,
+   3,
    0
   ]
  },
@@ -247,39 +265,39 @@
   ],
   [
    12,
-   -5
+   -11
   ],
   [
    13,
-   null
+   -54
   ],
   [
    14,
-   null
+   -3
   ],
   [
    15,
-   null
+   14
   ],
   [
    16,
-   null
+   35
   ],
   [
    17,
-   null
+   -22
   ],
   [
    18,
-   null
+   -27
   ],
   [
    19,
-   null
+   -5
   ],
   [
    20,
-   null
+   -11
   ],
   [
    21,
@@ -631,31 +649,70 @@
    "type": "RightFoot",
    "result": "miss",
    "own_goal": false
+  },
+  {
+   "team": "FCU",
+   "player": "Marvin Friedrich",
+   "min": 14,
+   "x": 85.4941176464,
+   "y": 43.3001273835,
+   "xg": 0.022229766473174095,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "blocked",
+   "own_goal": false
+  },
+  {
+   "team": "TSG",
+   "player": "Fisnik Asllani",
+   "min": 14,
+   "x": 98.92105263139999,
+   "y": 45.8224203783,
+   "xg": 0.05701849237084389,
+   "xgot": 0.10087345540523529,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "saved",
+   "own_goal": false
+  },
+  {
+   "team": "TSG",
+   "player": "Adam Hložek",
+   "min": 14,
+   "x": 101.0172413796,
+   "y": 36.8975,
+   "xg": 0.6349948048591614,
+   "xgot": 0.9703453183174133,
+   "situation": "RegularPlay",
+   "type": "LeftFoot",
+   "result": "goal",
+   "own_goal": false
   }
  ],
  "zones": {
   "home": {
-   "left": 20,
-   "center": 5,
-   "right": 75
+   "left": 31,
+   "center": 29,
+   "right": 40
   },
   "away": {
-   "left": 23,
-   "center": 40,
-   "right": 37
+   "left": 20,
+   "center": 36,
+   "right": 44
   }
  },
  "lineups": {
   "home": {
    "team": "FCU",
    "formation": "3-5-2",
-   "rating": 5.8,
+   "rating": 5.7,
    "players": [
     {
      "id": 186557,
      "name": "Frederik Rønnow",
      "pos_id": 11,
-     "rating": 6.1,
+     "rating": 5.1,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -664,7 +721,7 @@
      "id": 1231677,
      "name": "Zeno Van Den Bosch",
      "pos_id": 33,
-     "rating": 5.7,
+     "rating": 5.5,
      "captain": false,
      "x": 0.21,
      "y": 0.357
@@ -673,7 +730,7 @@
      "id": 1199947,
      "name": "Leopold Querfeld",
      "pos_id": 35,
-     "rating": 5.9,
+     "rating": 5.7,
      "captain": false,
      "x": 0.5,
      "y": 0.357
@@ -682,7 +739,7 @@
      "id": 530858,
      "name": "Marvin Friedrich",
      "pos_id": 37,
-     "rating": 5.8,
+     "rating": 5.5,
      "captain": false,
      "x": 0.79,
      "y": 0.357
@@ -691,7 +748,7 @@
      "id": 166733,
      "name": "Christopher Trimmel",
      "pos_id": 71,
-     "rating": 5.8,
+     "rating": 6,
      "captain": true,
      "x": 0.11,
      "y": 0.613
@@ -700,7 +757,7 @@
      "id": 949673,
      "name": "Jeong Woo-Yeong",
      "pos_id": 73,
-     "rating": 5.9,
+     "rating": 5.8,
      "captain": false,
      "x": 0.305,
      "y": 0.613
@@ -709,7 +766,7 @@
      "id": 792756,
      "name": "Michel Aebischer",
      "pos_id": 75,
-     "rating": 5.8,
+     "rating": 6.1,
      "captain": false,
      "x": 0.5,
      "y": 0.613
@@ -718,7 +775,7 @@
      "id": 1403332,
      "name": "Aljoscha Kemlein",
      "pos_id": 77,
-     "rating": null,
+     "rating": 5.6,
      "captain": false,
      "x": 0.695,
      "y": 0.613
@@ -727,7 +784,7 @@
      "id": 1282582,
      "name": "Tom Rothe",
      "pos_id": 79,
-     "rating": 5.7,
+     "rating": 5.6,
      "captain": false,
      "x": 0.89,
      "y": 0.613
@@ -736,7 +793,7 @@
      "id": 1047670,
      "name": "Andrej Ilić",
      "pos_id": 104,
-     "rating": 5.6,
+     "rating": 5.7,
      "captain": false,
      "x": 0.3,
      "y": 0.87
@@ -745,7 +802,7 @@
      "id": 783585,
      "name": "Emmanuel Latte Lath",
      "pos_id": 106,
-     "rating": 5.8,
+     "rating": 5.7,
      "captain": false,
      "x": 0.7,
      "y": 0.87
@@ -755,7 +812,7 @@
   "away": {
    "team": "TSG",
    "formation": "4-1-3-2",
-   "rating": 6.4,
+   "rating": 6.7,
    "players": [
     {
      "id": 178778,
@@ -770,7 +827,7 @@
      "id": 307317,
      "name": "Vladimír Coufal",
      "pos_id": 32,
-     "rating": 6.3,
+     "rating": 6.5,
      "captain": false,
      "x": 0.125,
      "y": 0.292
@@ -779,7 +836,7 @@
      "id": 1225995,
      "name": "Robin Hranác",
      "pos_id": 34,
-     "rating": 6.3,
+     "rating": 6.5,
      "captain": false,
      "x": 0.375,
      "y": 0.292
@@ -788,7 +845,7 @@
      "id": 727817,
      "name": "Koki Machida",
      "pos_id": 36,
-     "rating": 6.6,
+     "rating": 6.8,
      "captain": false,
      "x": 0.625,
      "y": 0.292
@@ -797,7 +854,7 @@
      "id": 1445416,
      "name": "Mats Rots",
      "pos_id": 38,
-     "rating": 6,
+     "rating": 6.1,
      "captain": false,
      "x": 0.875,
      "y": 0.292
@@ -806,7 +863,7 @@
      "id": 1478148,
      "name": "Leon Avdullahu",
      "pos_id": 65,
-     "rating": 6.3,
+     "rating": 6.5,
      "captain": false,
      "x": 0.5,
      "y": 0.485
@@ -815,7 +872,7 @@
      "id": 1073498,
      "name": "Patrick Wimmer",
      "pos_id": 83,
-     "rating": 6.2,
+     "rating": 6.4,
      "captain": false,
      "x": 0.21,
      "y": 0.678
@@ -824,7 +881,7 @@
      "id": 1338957,
      "name": "Bambasé Conté",
      "pos_id": 85,
-     "rating": 6.2,
+     "rating": 6.5,
      "captain": false,
      "x": 0.5,
      "y": 0.678
@@ -833,7 +890,7 @@
      "id": 1353000,
      "name": "Adam Daghim",
      "pos_id": 87,
-     "rating": 7.4,
+     "rating": 7.7,
      "captain": false,
      "x": 0.79,
      "y": 0.678
@@ -842,7 +899,7 @@
      "id": 969870,
      "name": "Adam Hložek",
      "pos_id": 104,
-     "rating": 6.3,
+     "rating": 7.4,
      "captain": false,
      "x": 0.3,
      "y": 0.87
@@ -851,7 +908,7 @@
      "id": 1219540,
      "name": "Fisnik Asllani",
      "pos_id": 106,
-     "rating": 6.6,
+     "rating": 6.8,
      "captain": false,
      "x": 0.7,
      "y": 0.87
@@ -865,16 +922,19 @@
    "team": "FCU",
    "name": "Christopher Trimmel",
    "keeper": false,
-   "rating": 5.75,
+   "rating": 5.99,
    "goals": 0,
    "assists": 0,
+   "xa": 0.15,
    "key_passes": 0,
-   "touches": 4,
-   "touches_box": 0,
+   "touches": 8,
+   "touches_box": 1,
+   "dribbles": 1,
    "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 1
+   "recoveries": 1,
+   "duels_won": 1
   },
   {
    "id": 173461,
@@ -888,8 +948,8 @@
    "name": "Oliver Baumann",
    "keeper": true,
    "rating": 6.05,
-   "recoveries": 1,
-   "touches": 8,
+   "recoveries": 2,
+   "touches": 13,
    "tackles": 0,
    "final_third_passes": 1,
    "interceptions": 0
@@ -899,11 +959,11 @@
    "team": "FCU",
    "name": "Frederik Rønnow",
    "keeper": true,
-   "rating": 6.09,
-   "recoveries": 1,
-   "touches": 4,
+   "rating": 5.13,
+   "recoveries": 2,
+   "touches": 9,
    "tackles": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 4,
    "interceptions": 0
   },
   {
@@ -917,29 +977,32 @@
    "team": "TSG",
    "name": "Vladimír Coufal",
    "keeper": false,
-   "rating": 6.32,
+   "rating": 6.49,
    "goals": 0,
    "assists": 0,
-   "xa": 0.01,
+   "xa": 0.02,
    "key_passes": 0,
-   "touches": 17,
+   "touches": 30,
    "touches_box": 0,
-   "final_third_passes": 3,
+   "final_third_passes": 4,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 1
+   "recoveries": 2
   },
   {
    "id": 530858,
    "team": "FCU",
    "name": "Marvin Friedrich",
    "keeper": false,
-   "rating": 5.81,
+   "rating": 5.52,
    "goals": 0,
    "assists": 0,
+   "xg": 0.02,
+   "shots": 1,
    "key_passes": 0,
-   "touches": 4,
+   "touches": 10,
    "touches_box": 0,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0
@@ -961,48 +1024,51 @@
    "team": "TSG",
    "name": "Koki Machida",
    "keeper": false,
-   "rating": 6.61,
+   "rating": 6.75,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 14,
+   "touches": 20,
    "touches_box": 0,
    "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 2,
    "recoveries": 1,
-   "duels_won": 2
+   "duels_won": 5
   },
   {
    "id": 783585,
    "team": "FCU",
    "name": "Emmanuel Latte Lath",
    "keeper": false,
-   "rating": 5.77,
+   "rating": 5.74,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 2,
-   "touches_box": 0,
+   "touches": 6,
+   "touches_box": 1,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 1
+   "recoveries": 1,
+   "duels_lost": 1
   },
   {
    "id": 792756,
    "team": "FCU",
    "name": "Michel Aebischer",
    "keeper": false,
-   "rating": 5.82,
+   "rating": 6.13,
    "goals": 0,
    "assists": 0,
-   "key_passes": 0,
-   "touches": 6,
+   "xa": 0.02,
+   "key_passes": 1,
+   "touches": 11,
    "touches_box": 0,
    "final_third_passes": 1,
-   "tackles": 0,
+   "tackles": 1,
    "interceptions": 0,
-   "recoveries": 2
+   "recoveries": 2,
+   "duels_won": 1
   },
   {
    "id": 836726,
@@ -1015,32 +1081,32 @@
    "team": "FCU",
    "name": "Jeong Woo-Yeong",
    "keeper": false,
-   "rating": 5.85,
+   "rating": 5.76,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 3,
+   "touches": 6,
    "touches_box": 0,
-   "tackles": 1,
+   "tackles": 2,
    "interceptions": 0,
    "recoveries": 0,
-   "duels_won": 2,
-   "duels_lost": 1
+   "duels_won": 3,
+   "duels_lost": 3
   },
   {
    "id": 969870,
    "team": "TSG",
    "name": "Adam Hložek",
    "keeper": false,
-   "rating": 6.32,
-   "goals": 0,
+   "rating": 7.41,
+   "goals": 1,
    "assists": 0,
-   "xg": 0.16,
+   "xg": 0.8,
    "xa": 0.07,
-   "shots": 1,
+   "shots": 2,
    "key_passes": 0,
-   "touches": 3,
-   "touches_box": 1,
+   "touches": 9,
+   "touches_box": 3,
    "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
@@ -1058,34 +1124,37 @@
    "team": "FCU",
    "name": "Andrej Ilić",
    "keeper": false,
-   "rating": 5.57,
+   "rating": 5.67,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 3,
+   "touches": 5,
    "touches_box": 0,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0,
-   "duels_lost": 2
+   "recoveries": 1,
+   "duels_won": 1,
+   "duels_lost": 4
   },
   {
    "id": 1073498,
    "team": "TSG",
    "name": "Patrick Wimmer",
    "keeper": false,
-   "rating": 6.17,
+   "rating": 6.37,
    "goals": 0,
    "assists": 0,
    "xg": 0.05,
+   "xa": 0.04,
    "shots": 2,
-   "key_passes": 0,
-   "touches": 7,
+   "key_passes": 1,
+   "touches": 8,
    "touches_box": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0,
-   "duels_won": 1
+   "duels_won": 1,
+   "duels_lost": 1
   },
   {
    "id": 1124825,
@@ -1110,14 +1179,14 @@
    "team": "FCU",
    "name": "Leopold Querfeld",
    "keeper": false,
-   "rating": 5.85,
+   "rating": 5.65,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 6,
+   "touches": 8,
    "touches_box": 0,
    "tackles": 1,
-   "interceptions": 0,
+   "interceptions": 1,
    "recoveries": 1,
    "duels_won": 2,
    "duels_lost": 1
@@ -1127,54 +1196,56 @@
    "team": "TSG",
    "name": "Fisnik Asllani",
    "keeper": false,
-   "rating": 6.58,
+   "rating": 6.75,
    "goals": 0,
    "assists": 0,
-   "xg": 0.15,
-   "shots": 1,
+   "xg": 0.21,
+   "xa": 0.12,
+   "shots": 2,
    "key_passes": 0,
-   "touches": 13,
-   "touches_box": 3,
+   "touches": 20,
+   "touches_box": 4,
    "dribbles": 1,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 1,
    "recoveries": 0,
-   "duels_won": 1
+   "duels_won": 2
   },
   {
    "id": 1225995,
    "team": "TSG",
    "name": "Robin Hranác",
    "keeper": false,
-   "rating": 6.33,
+   "rating": 6.53,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 11,
+   "touches": 20,
    "touches_box": 0,
+   "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 1,
-   "duels_won": 1
+   "recoveries": 2,
+   "duels_won": 2
   },
   {
    "id": 1231677,
    "team": "FCU",
    "name": "Zeno Van Den Bosch",
    "keeper": false,
-   "rating": 5.69,
+   "rating": 5.49,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 5,
+   "touches": 6,
    "touches_box": 0,
    "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0,
+   "recoveries": 1,
    "duels_won": 1,
-   "duels_lost": 2
+   "duels_lost": 3
   },
   {
    "id": 1242198,
@@ -1187,13 +1258,13 @@
    "team": "FCU",
    "name": "Tom Rothe",
    "keeper": false,
-   "rating": 5.73,
+   "rating": 5.63,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 5,
+   "touches": 10,
    "touches_box": 0,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0
@@ -1203,52 +1274,55 @@
    "team": "TSG",
    "name": "Bambasé Conté",
    "keeper": false,
-   "rating": 6.2,
+   "rating": 6.53,
    "goals": 0,
    "assists": 0,
    "xa": 0.03,
    "key_passes": 0,
-   "touches": 10,
+   "touches": 17,
    "touches_box": 0,
-   "dribbles": 0,
+   "dribbles": 1,
+   "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 1,
-   "duels_won": 1,
-   "duels_lost": 1
+   "duels_won": 2,
+   "duels_lost": 2
   },
   {
    "id": 1353000,
    "team": "TSG",
    "name": "Adam Daghim",
    "keeper": false,
-   "rating": 7.4,
+   "rating": 7.66,
    "goals": 1,
    "assists": 0,
    "xg": 0.25,
    "xa": 0.11,
    "shots": 1,
    "key_passes": 1,
-   "touches": 7,
+   "touches": 16,
    "touches_box": 2,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0,
-   "duels_won": 1
+   "recoveries": 2,
+   "duels_won": 1,
+   "duels_lost": 1
   },
   {
    "id": 1403332,
    "team": "FCU",
    "name": "Aljoscha Kemlein",
    "keeper": false,
+   "rating": 5.55,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 0,
+   "touches": 3,
    "touches_box": 0,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0,
+   "recoveries": 1,
    "duels_lost": 1
   },
   {
@@ -1256,18 +1330,18 @@
    "team": "TSG",
    "name": "Mats Rots",
    "keeper": false,
-   "rating": 6.01,
+   "rating": 6.13,
    "goals": 0,
    "assists": 0,
-   "xa": 0.01,
+   "xa": 0.02,
    "key_passes": 1,
-   "touches": 20,
+   "touches": 29,
    "touches_box": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 0,
-   "interceptions": 0,
-   "recoveries": 0,
-   "duels_lost": 3
+   "interceptions": 1,
+   "recoveries": 1,
+   "duels_lost": 5
   },
   {
    "id": 1457957,
@@ -1280,14 +1354,14 @@
    "team": "TSG",
    "name": "Leon Avdullahu",
    "keeper": false,
-   "rating": 6.3,
+   "rating": 6.49,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 15,
+   "touches": 28,
    "touches_box": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 4,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 2
