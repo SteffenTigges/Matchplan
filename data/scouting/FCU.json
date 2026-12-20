@@ -40,7 +40,7 @@
      {
       "key": "possession",
       "label": "Ballbesitz Ø",
-      "value": 0.4121,
+      "value": 0.4129,
       "fmt": "pct",
       "rank": 17
      }
@@ -63,15 +63,22 @@
   "home": "SVW",
   "away": "FCU",
   "kickoff": "2027-01-10T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   0
+  ],
+  "probs": [
+   0.6656,
+   0.1966,
+   0.1378
+  ]
  },
  "strengths": [],
  "weaknesses": [
   {
    "key": "xg_pg",
    "label": "xG pro Spiel",
-   "value": 0.9857,
+   "value": 0.9829,
    "fmt": "dec2",
    "rank": 18
   },
@@ -92,7 +99,7 @@
   {
    "key": "field_tilt",
    "label": "Field Tilt",
-   "value": 0.3382,
+   "value": 0.3378,
    "fmt": "pct",
    "rank": 18
   }
@@ -118,7 +125,7 @@
     {
      "key": "big_chances_against_pg",
      "label": "Zugelassene Großchancen pro Spiel",
-     "value": 3.9286,
+     "value": 4.0,
      "fmt": "dec1",
      "rank": 16
     }
@@ -146,7 +153,7 @@
     {
      "key": "big_chances_against_pg",
      "label": "Zugelassene Großchancen pro Spiel",
-     "value": 3.9286,
+     "value": 4.0,
      "fmt": "dec1",
      "rank": 16
     }
@@ -158,28 +165,28 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.4121,
+    "value": 0.4129,
     "fmt": "pct",
     "rank": 17
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.7369,
+    "value": 0.7364,
     "fmt": "pct",
     "rank": 17
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3335,
+    "value": 0.3331,
     "fmt": "pct",
     "rank": 16
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.3635,
+    "value": 0.3628,
     "fmt": "pct",
     "rank": 17
    },
@@ -188,12 +195,12 @@
     "label": "Flankenquote",
     "value": 0.2728,
     "fmt": "pct",
-    "rank": 5
+    "rank": 4
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.3382,
+    "value": 0.3378,
     "fmt": "pct",
     "rank": 18
    }
@@ -208,19 +215,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 5,
-    "xg": 6.85,
-    "shots": 74,
+    "xg": 6.83,
+    "shots": 75,
     "share": 0.417
    },
    "Konter": {
     "goals": 0,
-    "xg": 0.84,
-    "shots": 11,
+    "xg": 0.75,
+    "shots": 10,
     "share": 0.0
    },
    "Standard": {
     "goals": 7,
-    "xg": 6.12,
+    "xg": 6.19,
     "shots": 73,
     "share": 0.583
    },
@@ -252,7 +259,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 0.9857,
+    "value": 0.9829,
     "fmt": "dec2",
     "rank": 18
    },
@@ -266,14 +273,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.0873,
+    "value": 0.0871,
     "fmt": "dec2",
     "rank": 18
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -1.8,
+    "value": -1.76,
     "fmt": "signed1",
     "rank": 10
    }
@@ -283,13 +290,13 @@
   "situations": {
    "Spielaufbau": {
     "goals": 23,
-    "xg": 18.77,
+    "xg": 18.93,
     "shots": 166,
     "share": 0.639
    },
    "Konter": {
     "goals": 2,
-    "xg": 5.05,
+    "xg": 4.89,
     "shots": 27,
     "share": 0.056
    },
@@ -345,7 +352,7 @@
    {
     "key": "big_chances_against_pg",
     "label": "Zugelassene Großchancen pro Spiel",
-    "value": 3.9286,
+    "value": 4.0,
     "fmt": "dec1",
     "rank": 16
    },
@@ -363,7 +370,7 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.4521,
+    "value": 0.4571,
     "fmt": "dec2",
     "rank": 7
    },
@@ -403,21 +410,6 @@
    ]
   },
   {
-   "id": 1282582,
-   "name": "Tom Rothe",
-   "pos": "LB",
-   "minutes": 905,
-   "goals": 1,
-   "assists": 1,
-   "rating": 6.62,
-   "xg90": 0.09,
-   "xa90": 0.2,
-   "why": [
-    "Rote Karten (100. Perzentil)",
-    "Kopfballschüsse (95. Perzentil)"
-   ]
-  },
-  {
    "id": 304354,
    "name": "Janik Haberer",
    "pos": "RB",
@@ -430,6 +422,21 @@
    "why": [
     "Rote Karten (100. Perzentil)",
     "xGOT (97. Perzentil)"
+   ]
+  },
+  {
+   "id": 1282582,
+   "name": "Tom Rothe",
+   "pos": "LB",
+   "minutes": 905,
+   "goals": 1,
+   "assists": 1,
+   "rating": 6.61,
+   "xg90": 0.09,
+   "xa90": 0.19,
+   "why": [
+    "Rote Karten (100. Perzentil)",
+    "Kopfballschüsse (95. Perzentil)"
    ]
   },
   {
@@ -569,33 +576,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Andrik Markgraf",
-   "kind": "Verletzung",
-   "note": "Andrik Markgraf Kreuzbandriss"
-  },
-  {
-   "name": "Rani Khedira",
-   "kind": "Aufbautraining",
-   "note": "Rani Khedira"
-  },
-  {
-   "name": "Felix Uduokhai",
-   "kind": "Aufbautraining",
-   "note": "Felix Uduokhai"
-  },
-  {
-   "name": "Stanley Nsoki",
-   "kind": "Aufbautraining",
-   "note": "Stanley Nsoki"
-  },
-  {
-   "name": "Josip Juranović",
-   "kind": "Aufbautraining",
-   "note": "Josip Juranović"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,

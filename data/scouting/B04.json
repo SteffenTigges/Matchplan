@@ -41,8 +41,15 @@
   "home": "HSV",
   "away": "B04",
   "kickoff": "2027-01-10T16:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   1,
+   2
+  ],
+  "probs": [
+   0.2497,
+   0.2366,
+   0.5137
+  ]
  },
  "strengths": [
   {
@@ -377,7 +384,7 @@
     "label": "xG nach Standards pro Spiel",
     "value": 0.4521,
     "fmt": "dec2",
-    "rank": 7
+    "rank": 8
    },
    {
     "key": "xga_setplay_pg",
@@ -581,13 +588,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Robert Andrich",
-   "kind": "Verletzung",
-   "note": "Robert Andrich Muskelverletzung Wade"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 7,

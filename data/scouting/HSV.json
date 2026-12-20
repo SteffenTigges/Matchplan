@@ -57,8 +57,15 @@
   "home": "HSV",
   "away": "B04",
   "kickoff": "2027-01-10T16:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   1,
+   2
+  ],
+  "probs": [
+   0.2497,
+   0.2366,
+   0.5137
+  ]
  },
  "strengths": [],
  "weaknesses": [
@@ -104,6 +111,19 @@
      "rank": 17
     }
    ]
+  },
+  {
+   "key": "setpieces",
+   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
+   "evidence": [
+    {
+     "key": "xga_setplay_pg",
+     "label": "Zugelassene xG nach Standards pro Spiel",
+     "value": 0.44,
+     "fmt": "dec2",
+     "rank": 13
+    }
+   ]
   }
  ],
  "findings": [
@@ -117,6 +137,19 @@
      "value": 0.4581,
      "fmt": "pct",
      "rank": 17
+    }
+   ]
+  },
+  {
+   "key": "setpieces",
+   "text": "Standards suchen: Bei ruhenden Bällen lassen sie viel zu.",
+   "evidence": [
+    {
+     "key": "xga_setplay_pg",
+     "label": "Zugelassene xG nach Standards pro Spiel",
+     "value": 0.44,
+     "fmt": "dec2",
+     "rank": 13
     }
    ]
   }
@@ -243,7 +276,7 @@
     "label": "Tore minus xG",
     "value": -3.54,
     "fmt": "signed1",
-    "rank": 14
+    "rank": 13
    }
   ]
  },
@@ -340,7 +373,7 @@
     "label": "Zugelassene xG nach Standards pro Spiel",
     "value": 0.44,
     "fmt": "dec2",
-    "rank": 12
+    "rank": 13
    },
    {
     "key": "corners_pg",
@@ -537,28 +570,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Warmed Omari",
-   "kind": "Verletzung",
-   "note": "Warmed Omari"
-  },
-  {
-   "name": "Nicolai Remberg",
-   "kind": "Verletzung",
-   "note": "Nicolai Remberg"
-  },
-  {
-   "name": "Miro Muheim",
-   "kind": "Aufbautraining",
-   "note": "Miro Muheim"
-  },
-  {
-   "name": "Bilal Nadir",
-   "kind": "Aufbautraining",
-   "note": "Bilal Nadir"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 1,

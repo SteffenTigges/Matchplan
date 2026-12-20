@@ -73,8 +73,15 @@
   "home": "SCP",
   "away": "RBL",
   "kickoff": "2027-01-09T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   1,
+   2
+  ],
+  "probs": [
+   0.2918,
+   0.2015,
+   0.5066
+  ]
  },
  "strengths": [
   {
@@ -99,10 +106,10 @@
    "rank": 1
   },
   {
-   "key": "aerial_rate",
-   "label": "Luftzweikämpfe gewonnen",
-   "value": 0.55,
-   "fmt": "pct",
+   "key": "dribbles_pg",
+   "label": "Erfolgreiche Dribblings pro Spiel",
+   "value": 13.1429,
+   "fmt": "dec1",
    "rank": 1
   }
  ],
@@ -605,23 +612,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Nicolas Seiwald",
-   "kind": "Verletzung",
-   "note": "Nicolas Seiwald"
-  },
-  {
-   "name": "Assan Ouédraogo",
-   "kind": "Aufbautraining",
-   "note": "Assan Ouédraogo"
-  },
-  {
-   "name": "Marc Guiu",
-   "kind": "Aufbautraining",
-   "note": "Marc Guiu"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 5,

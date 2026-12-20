@@ -28,7 +28,7 @@
      {
       "key": "possession",
       "label": "Ballbesitz Ø",
-      "value": 0.5443,
+      "value": 0.5436,
       "fmt": "pct",
       "rank": 4
      }
@@ -52,7 +52,7 @@
      {
       "key": "opp_half_share",
       "label": "Anteil Pässe in der gegn. Hälfte",
-      "value": 0.4505,
+      "value": 0.4503,
       "fmt": "pct",
       "rank": 2
      }
@@ -65,28 +65,35 @@
   "home": "VFB",
   "away": "FCA",
   "kickoff": "2027-01-09T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4791,
+   0.2077,
+   0.3132
+  ]
  },
  "strengths": [
   {
    "key": "opp_half_share",
    "label": "Anteil Pässe in der gegn. Hälfte",
-   "value": 0.4505,
+   "value": 0.4503,
    "fmt": "pct",
    "rank": 2
   },
   {
    "key": "cross_accuracy",
    "label": "Flankenquote",
-   "value": 0.2819,
+   "value": 0.2834,
    "fmt": "pct",
    "rank": 2
   },
   {
    "key": "against_minus_xga",
    "label": "Gegentore minus zugelassene xG",
-   "value": -5.91,
+   "value": -5.85,
    "fmt": "signed1",
    "rank": 3
   }
@@ -102,9 +109,16 @@
   {
    "key": "goals_minus_xg",
    "label": "Tore minus xG",
-   "value": -6.35,
+   "value": -6.37,
    "fmt": "signed1",
    "rank": 17
+  },
+  {
+   "key": "xga_pg",
+   "label": "Zugelassene xG pro Spiel",
+   "value": 2.2036,
+   "fmt": "dec2",
+   "rank": 16
   },
   {
    "key": "tackles_pg",
@@ -150,7 +164,7 @@
     {
      "key": "opp_half_share",
      "label": "Anteil Pässe in der gegn. Hälfte",
-     "value": 0.4505,
+     "value": 0.4503,
      "fmt": "pct",
      "rank": 2
     }
@@ -163,7 +177,7 @@
     {
      "key": "cross_accuracy",
      "label": "Flankenquote",
-     "value": 0.2819,
+     "value": 0.2834,
      "fmt": "pct",
      "rank": 2
     }
@@ -175,44 +189,44 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.5443,
+    "value": 0.5436,
     "fmt": "pct",
     "rank": 4
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8283,
+    "value": 0.8282,
     "fmt": "pct",
-    "rank": 6
+    "rank": 7
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.4505,
+    "value": 0.4503,
     "fmt": "pct",
     "rank": 2
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4305,
+    "value": 0.4296,
     "fmt": "pct",
     "rank": 10
    },
    {
     "key": "cross_accuracy",
     "label": "Flankenquote",
-    "value": 0.2819,
+    "value": 0.2834,
     "fmt": "pct",
     "rank": 2
    },
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.4762,
+    "value": 0.4768,
     "fmt": "pct",
-    "rank": 11
+    "rank": 10
    }
   ],
   "zones": {
@@ -231,13 +245,13 @@
    },
    "Konter": {
     "goals": 1,
-    "xg": 2.44,
+    "xg": 2.5,
     "shots": 14,
     "share": 0.045
    },
    "Standard": {
     "goals": 5,
-    "xg": 7.46,
+    "xg": 7.38,
     "shots": 64,
     "share": 0.227
    },
@@ -269,7 +283,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 2.025,
+    "value": 2.0264,
     "fmt": "dec2",
     "rank": 6
    },
@@ -283,14 +297,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1171,
+    "value": 0.1172,
     "fmt": "dec2",
     "rank": 9
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -6.35,
+    "value": -6.37,
     "fmt": "signed1",
     "rank": 17
    }
@@ -300,19 +314,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 15,
-    "xg": 17.44,
+    "xg": 17.5,
     "shots": 158,
     "share": 0.652
    },
    "Konter": {
     "goals": 5,
-    "xg": 7.52,
+    "xg": 7.46,
     "shots": 34,
     "share": 0.217
    },
    "Standard": {
     "goals": 3,
-    "xg": 6.14,
+    "xg": 6.07,
     "shots": 72,
     "share": 0.13
    },
@@ -348,9 +362,9 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 2.2079,
+    "value": 2.2036,
     "fmt": "dec2",
-    "rank": 15
+    "rank": 16
    },
    {
     "key": "shots_against_pg",
@@ -387,7 +401,7 @@
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.44,
+    "value": 0.435,
     "fmt": "dec2",
     "rank": 12
    },
@@ -441,7 +455,7 @@
    "minutes": 824,
    "goals": 1,
    "assists": 2,
-   "rating": 6.78,
+   "rating": 6.79,
    "xg90": 0.38,
    "xa90": 0.28,
    "why": [
@@ -586,23 +600,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Julian Chabot",
-   "kind": "Verletzung",
-   "note": "Julian Chabot"
-  },
-  {
-   "name": "Yanik Spalt",
-   "kind": "Verletzung",
-   "note": "Yanik Spalt Muskelverletzung Hüftbeuger"
-  },
-  {
-   "name": "Justin Diehl",
-   "kind": "Nicht im Kader",
-   "note": "Justin Diehl Nicht berücksichtigt"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 5,

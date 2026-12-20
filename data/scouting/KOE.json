@@ -59,8 +59,15 @@
   "home": "KOE",
   "away": "SCF",
   "kickoff": "2027-01-09T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4391,
+   0.2568,
+   0.304
+  ]
  },
  "strengths": [
   {
@@ -198,7 +205,7 @@
     "label": "Field Tilt",
     "value": 0.4765,
     "fmt": "pct",
-    "rank": 10
+    "rank": 11
    }
   ],
   "zones": {
@@ -278,7 +285,7 @@
     "label": "Tore minus xG",
     "value": -3.19,
     "fmt": "signed1",
-    "rank": 13
+    "rank": 12
    }
   ]
  },
@@ -572,48 +579,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Timo Hübers",
-   "kind": "Verletzung",
-   "note": "Timo Hübers"
-  },
-  {
-   "name": "Alessio Castro-Montes",
-   "kind": "Verletzung",
-   "note": "Alessio Castro-Montes"
-  },
-  {
-   "name": "Thijs Dallinga",
-   "kind": "Verletzung",
-   "note": "Thijs Dallinga"
-  },
-  {
-   "name": "Marvin Schwäbe",
-   "kind": "Aufbautraining",
-   "note": "Marvin Schwäbe"
-  },
-  {
-   "name": "Ellyes Skhiri",
-   "kind": "Aufbautraining",
-   "note": "Ellyes Skhiri"
-  },
-  {
-   "name": "Joël Schmied",
-   "kind": "Aufbautraining",
-   "note": "Joël Schmied"
-  },
-  {
-   "name": "Luca Waldschmidt",
-   "kind": "Nicht im Kader",
-   "note": "Luca Waldschmidt Nicht berücksichtigt"
-  },
-  {
-   "name": "Rav van den Berg",
-   "kind": "Nicht im Kader",
-   "note": "Rav van den Berg Trainingsrückstand"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 3,

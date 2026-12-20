@@ -36,7 +36,7 @@
      {
       "key": "possession",
       "label": "Ballbesitz Ø",
-      "value": 0.5336,
+      "value": 0.5329,
       "fmt": "pct",
       "rank": 5
      }
@@ -60,7 +60,7 @@
      {
       "key": "field_tilt",
       "label": "Field Tilt",
-      "value": 0.5626,
+      "value": 0.5631,
       "fmt": "pct",
       "rank": 4
      }
@@ -83,8 +83,15 @@
   "home": "TSG",
   "away": "SVE",
   "kickoff": "2027-01-09T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.5924,
+   0.2003,
+   0.2073
+  ]
  },
  "strengths": [
   {
@@ -97,7 +104,7 @@
   {
    "key": "press_ratio",
    "label": "PPDA (Pässe des Gegners pro Ballgewinn)",
-   "value": 5.914,
+   "value": 5.9166,
    "fmt": "dec1",
    "rank": 2
   },
@@ -134,7 +141,7 @@
   {
    "key": "points_minus_xpoints",
    "label": "Punkte minus xPunkte",
-   "value": -4.2551,
+   "value": -4.2907,
    "fmt": "signed1",
    "rank": 16
   }
@@ -219,28 +226,28 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.5336,
+    "value": 0.5329,
     "fmt": "pct",
     "rank": 5
    },
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.8086,
+    "value": 0.8076,
     "fmt": "pct",
     "rank": 10
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.4229,
+    "value": 0.4222,
     "fmt": "pct",
     "rank": 7
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4541,
+    "value": 0.4497,
     "fmt": "pct",
     "rank": 6
    },
@@ -254,7 +261,7 @@
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.5626,
+    "value": 0.5631,
     "fmt": "pct",
     "rank": 4
    }
@@ -269,13 +276,13 @@
   "situations": {
    "Spielaufbau": {
     "goals": 13,
-    "xg": 16.12,
+    "xg": 16.27,
     "shots": 160,
     "share": 0.542
    },
    "Konter": {
     "goals": 6,
-    "xg": 5.27,
+    "xg": 5.12,
     "shots": 20,
     "share": 0.25
    },
@@ -320,7 +327,7 @@
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 3.7857,
+    "value": 3.8571,
     "fmt": "dec1",
     "rank": 4
    },
@@ -344,19 +351,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 15,
-    "xg": 11.79,
-    "shots": 119,
+    "xg": 11.78,
+    "shots": 120,
     "share": 0.625
    },
    "Konter": {
     "goals": 0,
-    "xg": 3.17,
-    "shots": 23,
+    "xg": 3.08,
+    "shots": 22,
     "share": 0.0
    },
    "Standard": {
     "goals": 9,
-    "xg": 5.79,
+    "xg": 5.86,
     "shots": 63,
     "share": 0.375
    },
@@ -392,7 +399,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.5329,
+    "value": 1.53,
     "fmt": "dec2",
     "rank": 4
    },
@@ -431,7 +438,7 @@
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.4157,
+    "value": 0.4207,
     "fmt": "dec2",
     "rank": 10
    },
@@ -456,8 +463,8 @@
    "goals": 5,
    "assists": 1,
    "rating": 7.18,
-   "xg90": 0.75,
-   "xa90": 0.15,
+   "xg90": 0.77,
+   "xa90": 0.16,
    "why": [
     "Gelbe Karten (100. Perzentil)",
     "Rote Karten (100. Perzentil)"
@@ -470,7 +477,7 @@
    "minutes": 750,
    "goals": 2,
    "assists": 4,
-   "rating": 7.38,
+   "rating": 7.39,
    "xg90": 0.57,
    "xa90": 0.19,
    "why": [
@@ -516,7 +523,7 @@
    "goals": 2,
    "assists": 2,
    "rating": 6.97,
-   "xg90": 0.27,
+   "xg90": 0.28,
    "xa90": 0.22,
    "why": [
     "Gelbe Karten (100. Perzentil)",
@@ -528,13 +535,13 @@
   "Angriff": {
    "id": 1219540,
    "name": "Fisnik Asllani",
-   "rating": 7.38,
+   "rating": 7.39,
    "minutes": 750
   },
   "Abwehr": {
    "id": 307317,
    "name": "Vladimír Coufal",
-   "rating": 7.3,
+   "rating": 7.29,
    "minutes": 1146
   },
   "Mittelfeld": {
@@ -630,38 +637,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Wouter Burger",
-   "kind": "5. Gelbe Karte",
-   "note": "Wouter Burger Sperre"
-  },
-  {
-   "name": "Ozan Kabak",
-   "kind": "Rote Karte",
-   "note": "Ozan Kabak Sperre"
-  },
-  {
-   "name": "Bernardo",
-   "kind": "Verletzung",
-   "note": "Bernardo Muskelverletzung Adduktoren"
-  },
-  {
-   "name": "Albian Hajdari",
-   "kind": "Verletzung",
-   "note": "Albian Hajdari"
-  },
-  {
-   "name": "Nathan De Cat",
-   "kind": "Verletzung",
-   "note": "Nathan De Cat Außenmeniskusverletzung"
-  },
-  {
-   "name": "Valentin Gendrey",
-   "kind": "Aufbautraining",
-   "note": "Valentin Gendrey"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 6,

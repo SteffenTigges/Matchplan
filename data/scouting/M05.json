@@ -45,17 +45,17 @@
   "home": "BVB",
   "away": "M05",
   "kickoff": "2027-01-08T19:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4338,
+   0.2553,
+   0.3109
+  ]
  },
  "strengths": [
-  {
-   "key": "inside_box_share",
-   "label": "Anteil Schüsse aus dem Strafraum",
-   "value": 0.7477,
-   "fmt": "pct",
-   "rank": 1
-  },
   {
    "key": "cross_accuracy",
    "label": "Flankenquote",
@@ -69,6 +69,13 @@
    "value": 0.6136,
    "fmt": "dec2",
    "rank": 1
+  },
+  {
+   "key": "inside_box_share",
+   "label": "Anteil Schüsse aus dem Strafraum",
+   "value": 0.7477,
+   "fmt": "pct",
+   "rank": 2
   }
  ],
  "weaknesses": [
@@ -132,19 +139,6 @@
   },
   {
    "key": "strength",
-   "text": "Stark: Anteil Schüsse aus dem Strafraum (Platz 1)",
-   "evidence": [
-    {
-     "key": "inside_box_share",
-     "label": "Anteil Schüsse aus dem Strafraum",
-     "value": 0.7477,
-     "fmt": "pct",
-     "rank": 1
-    }
-   ]
-  },
-  {
-   "key": "strength",
    "text": "Stark: Flankenquote (Platz 1)",
    "evidence": [
     {
@@ -152,6 +146,19 @@
      "label": "Flankenquote",
      "value": 0.3131,
      "fmt": "pct",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "text": "Stark: xG nach Standards pro Spiel (Platz 1)",
+   "evidence": [
+    {
+     "key": "xg_setplay_pg",
+     "label": "xG nach Standards pro Spiel",
+     "value": 0.6136,
+     "fmt": "dec2",
      "rank": 1
     }
    ]
@@ -573,23 +580,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Kacper Potulski",
-   "kind": "Verletzung",
-   "note": "Kacper Potulski"
-  },
-  {
-   "name": "Dominik Kohr",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Dominik Kohr Grippaler Infekt"
-  },
-  {
-   "name": "Kaishu Sano",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Kaishu Sano"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 4,

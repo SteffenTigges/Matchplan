@@ -16,14 +16,21 @@
   "home": "KOE",
   "away": "SCF",
   "kickoff": "2027-01-09T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   1
+  ],
+  "probs": [
+   0.4391,
+   0.2568,
+   0.304
+  ]
  },
  "strengths": [
   {
    "key": "xga_pg",
    "label": "Zugelassene xG pro Spiel",
-   "value": 1.195,
+   "value": 1.1964,
    "fmt": "dec2",
    "rank": 1
   },
@@ -37,15 +44,15 @@
   {
    "key": "duel_rate",
    "label": "Zweikampfquote",
-   "value": 0.5344,
+   "value": 0.5362,
    "fmt": "pct",
    "rank": 1
   },
   {
-   "key": "goals_minus_xg",
-   "label": "Tore minus xG",
-   "value": 4.48,
-   "fmt": "signed1",
+   "key": "aerial_rate",
+   "label": "Luftzweikämpfe gewonnen",
+   "value": 0.5521,
+   "fmt": "pct",
    "rank": 1
   }
  ],
@@ -53,7 +60,7 @@
   {
    "key": "tackles_pg",
    "label": "Tacklings pro Spiel",
-   "value": 14.3571,
+   "value": 14.2857,
    "fmt": "dec1",
    "rank": 18
   },
@@ -74,7 +81,7 @@
     {
      "key": "xga_pg",
      "label": "Zugelassene xG pro Spiel",
-     "value": 1.195,
+     "value": 1.1964,
      "fmt": "dec2",
      "rank": 1
     }
@@ -100,7 +107,7 @@
     {
      "key": "duel_rate",
      "label": "Zweikampfquote",
-     "value": 0.5344,
+     "value": 0.5362,
      "fmt": "pct",
      "rank": 1
     }
@@ -112,7 +119,7 @@
    {
     "key": "possession",
     "label": "Ballbesitz Ø",
-    "value": 0.5079,
+    "value": 0.5086,
     "fmt": "pct",
     "rank": 8
    },
@@ -126,16 +133,16 @@
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3641,
+    "value": 0.364,
     "fmt": "pct",
     "rank": 10
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.4359,
+    "value": 0.4353,
     "fmt": "pct",
-    "rank": 8
+    "rank": 9
    },
    {
     "key": "cross_accuracy",
@@ -147,7 +154,7 @@
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.533,
+    "value": 0.5322,
     "fmt": "pct",
     "rank": 7
    }
@@ -162,19 +169,19 @@
   "situations": {
    "Spielaufbau": {
     "goals": 21,
-    "xg": 13.69,
+    "xg": 13.75,
     "shots": 122,
     "share": 0.75
    },
    "Konter": {
     "goals": 1,
-    "xg": 3.0,
+    "xg": 2.94,
     "shots": 21,
     "share": 0.036
    },
    "Standard": {
     "goals": 5,
-    "xg": 7.39,
+    "xg": 7.31,
     "shots": 68,
     "share": 0.179
    },
@@ -206,7 +213,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.8229,
+    "value": 1.8186,
     "fmt": "dec2",
     "rank": 7
    },
@@ -220,14 +227,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1198,
+    "value": 0.1195,
     "fmt": "dec2",
     "rank": 8
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 4.48,
+    "value": 4.54,
     "fmt": "signed1",
     "rank": 1
    }
@@ -243,13 +250,13 @@
    },
    "Konter": {
     "goals": 1,
-    "xg": 1.57,
+    "xg": 1.63,
     "shots": 12,
     "share": 0.067
    },
    "Standard": {
     "goals": 4,
-    "xg": 3.63,
+    "xg": 3.55,
     "shots": 45,
     "share": 0.267
    },
@@ -285,7 +292,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.195,
+    "value": 1.1964,
     "fmt": "dec2",
     "rank": 1
    },
@@ -317,7 +324,7 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.5329,
+    "value": 0.5279,
     "fmt": "dec2",
     "rank": 4
    },
@@ -360,11 +367,11 @@
    "id": 1134467,
    "name": "Yuito Suzuki",
    "pos": "AM",
-   "minutes": 987,
+   "minutes": 986,
    "goals": 7,
    "assists": 0,
    "rating": 7.34,
-   "xg90": 0.44,
+   "xg90": 0.45,
    "xa90": 0.1,
    "why": [
     "Tore (92. Perzentil)",
@@ -394,7 +401,7 @@
    "goals": 1,
    "assists": 3,
    "rating": 7.41,
-   "xg90": 0.09,
+   "xg90": 0.1,
    "xa90": 0.29,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -421,7 +428,7 @@
   "Abwehr": {
    "id": 303912,
    "name": "Matthias Ginter",
-   "rating": 7.57,
+   "rating": 7.58,
    "minutes": 1260
   },
   "Mittelfeld": {
@@ -465,7 +472,7 @@
   {
    "id": 1134467,
    "name": "Yuito Suzuki",
-   "minutes": 266,
+   "minutes": 265,
    "full": true
   },
   {
@@ -523,18 +530,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Florent Muslija",
-   "kind": "Verletzung",
-   "note": "Florent Muslija Kreuzbandriss"
-  },
-  {
-   "name": "Derry Scherhant",
-   "kind": "Verletzung",
-   "note": "Derry Scherhant"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 6,

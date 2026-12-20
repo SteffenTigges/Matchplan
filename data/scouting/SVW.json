@@ -28,8 +28,15 @@
   "home": "SVW",
   "away": "FCU",
   "kickoff": "2027-01-10T14:30:00Z",
-  "tip": null,
-  "probs": null
+  "tip": [
+   2,
+   0
+  ],
+  "probs": [
+   0.6656,
+   0.1966,
+   0.1378
+  ]
  },
  "strengths": [
   {
@@ -63,17 +70,17 @@
    "rank": 17
   },
   {
+   "key": "box_touches_pg",
+   "label": "Ballaktionen im gegn. Strafraum pro Spiel",
+   "value": 23.6429,
+   "fmt": "dec1",
+   "rank": 16
+  },
+  {
    "key": "field_tilt",
    "label": "Field Tilt",
    "value": 0.4206,
    "fmt": "pct",
-   "rank": 16
-  },
-  {
-   "key": "dribbles_pg",
-   "label": "Erfolgreiche Dribblings pro Spiel",
-   "value": 5.9286,
-   "fmt": "dec1",
    "rank": 16
   }
  ],
@@ -522,58 +529,7 @@
    "full": false
   }
  ],
- "absences": [
-  {
-   "name": "Marco Friedl",
-   "kind": "Gelb-Rote Karte",
-   "note": "Marco Friedl Sperre"
-  },
-  {
-   "name": "Mitchell Weiser",
-   "kind": "Verletzung",
-   "note": "Mitchell Weiser"
-  },
-  {
-   "name": "Olivier Deman",
-   "kind": "Verletzung",
-   "note": "Olivier Deman"
-  },
-  {
-   "name": "Salim Musah",
-   "kind": "Verletzung",
-   "note": "Salim Musah"
-  },
-  {
-   "name": "Moussa Ndiaye",
-   "kind": "Verletzung",
-   "note": "Moussa Ndiaye"
-  },
-  {
-   "name": "Jens Stage",
-   "kind": "Aufbautraining",
-   "note": "Jens Stage"
-  },
-  {
-   "name": "Keke Topp",
-   "kind": "Aufbautraining",
-   "note": "Keke Topp"
-  },
-  {
-   "name": "Youri Regeer",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Youri Regeer"
-  },
-  {
-   "name": "Skelly Alvero",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Skelly Alvero Grippaler Infekt"
-  },
-  {
-   "name": "Kenny Quetant",
-   "kind": "Schwerer angeschlagen ",
-   "note": "Kenny Quetant Grippaler Infekt"
-  }
- ],
+ "absences": [],
  "reaction": {
   "ht_lead": {
    "games": 2,
