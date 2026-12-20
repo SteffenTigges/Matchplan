@@ -4,12 +4,12 @@
  "home": "S04",
  "away": "BMG",
  "kickoff": "2026-12-20T18:30:00Z",
- "updated_at": "2026-12-20T19:13:29+00:00",
+ "updated_at": "2026-12-20T19:14:30+00:00",
  "status": {
   "started": true,
   "finished": false,
   "cancelled": false,
-  "minute": "35'",
+  "minute": "45'",
   "reason": null,
   "score": [
    1,
@@ -53,40 +53,40 @@
  ],
  "stats": {
   "BallPossesion": [
-   59,
-   41
+   56,
+   44
   ],
   "expected_goals": [
    0.52,
-   0.18
+   0.33
   ],
   "total_shots": [
    2,
-   4
+   6
   ],
   "ShotsOnTarget": [
    2,
-   2
+   3
   ],
   "touches_opp_box": [
-   7,
-   5
+   9,
+   8
   ],
   "big_chance": [
    1,
-   1
+   2
   ],
   "big_chance_missed_title": [
    0,
-   1
+   2
   ],
   "accurate_passes": [
    {
-    "n": 125,
-    "pct": 78
+    "n": 145,
+    "pct": 74
    },
    {
-    "n": 83,
+    "n": 114,
     "pct": 73
    }
   ],
@@ -100,15 +100,15 @@
   ],
   "blocked_shots": [
    0,
-   0
+   1
   ],
   "shots_inside_box": [
    1,
-   1
+   3
   ],
   "expected_goals_open_play": [
    0.52,
-   0.02
+   0.16
   ],
   "expected_goals_set_play": [
    0.0,
@@ -116,28 +116,28 @@
   ],
   "expected_goals_on_target": [
    0.75,
-   0.31
+   1.0
   ],
   "passes": [
-   160,
-   114
+   195,
+   157
   ],
   "own_half_passes": [
-   67,
-   50
+   74,
+   71
   ],
   "opposition_half_passes": [
-   58,
-   33
+   71,
+   43
   ],
   "long_balls_accurate": [
    {
-    "n": 6,
-    "pct": 38
+    "n": 7,
+    "pct": 27
    },
    {
-    "n": 8,
-    "pct": 47
+    "n": 12,
+    "pct": 48
    }
   ],
   "accurate_crosses": [
@@ -151,61 +151,61 @@
    }
   ],
   "Offsides": [
-   1,
-   1
-  ],
-  "tackles": [
-   4,
-   7
-  ],
-  "interceptions": [
-   3,
-   5
-  ],
-  "shot_blocks": [
-   0,
-   0
-  ],
-  "clearances": [
-   10,
-   17
-  ],
-  "keeper_saves": [
    2,
    1
   ],
+  "tackles": [
+   5,
+   8
+  ],
+  "interceptions": [
+   5,
+   8
+  ],
+  "shot_blocks": [
+   1,
+   0
+  ],
+  "clearances": [
+   11,
+   23
+  ],
+  "keeper_saves": [
+   3,
+   1
+  ],
   "duel_won": [
-   20,
-   19
+   21,
+   23
   ],
   "ground_duels_won": [
    {
-    "n": 11,
-    "pct": 48
+    "n": 13,
+    "pct": 46
    },
    {
-    "n": 12,
-    "pct": 50
+    "n": 15,
+    "pct": 54
    }
   ],
   "aerials_won": [
    {
-    "n": 9,
-    "pct": 56
+    "n": 8,
+    "pct": 50
    },
    {
-    "n": 7,
-    "pct": 44
+    "n": 8,
+    "pct": 50
    }
   ],
   "dribbles_succeeded": [
    {
-    "n": 2,
-    "pct": 33
+    "n": 3,
+    "pct": 43
    },
    {
-    "n": 1,
-    "pct": 25
+    "n": 2,
+    "pct": 40
    }
   ],
   "red_cards": [
@@ -213,8 +213,8 @@
    0
   ],
   "fouls": [
-   4,
-   5
+   5,
+   6
   ]
  },
  "momentum": [
@@ -336,23 +336,23 @@
   ],
   [
    29,
-   8
+   5
   ],
   [
    30,
-   3
+   0
   ],
   [
    31,
-   -3
+   5
   ],
   [
    32,
-   -11
+   0
   ],
   [
    33,
-   -5
+   5
   ],
   [
    34,
@@ -360,39 +360,39 @@
   ],
   [
    35,
-   null
+   3
   ],
   [
    36,
-   null
+   3
   ],
   [
    37,
-   null
+   16
   ],
   [
    38,
-   null
+   8
   ],
   [
    39,
-   null
+   -14
   ],
   [
    40,
-   null
+   -19
   ],
   [
    41,
-   null
+   -22
   ],
   [
    42,
-   null
+   22
   ],
   [
    43,
-   null
+   22
   ],
   [
    44,
@@ -659,37 +659,63 @@
    "min": 34,
    "x": 78.5432038848,
    "y": 30.797499999999996,
-   "xg": 0.0473,
-   "xgot": null,
+   "xg": 0.028585420921444893,
+   "xgot": 0,
    "situation": "RegularPlay",
    "type": "LeftFoot",
    "result": "miss",
+   "own_goal": false
+  },
+  {
+   "team": "BMG",
+   "player": "Franck Honorat",
+   "min": 38,
+   "x": 91.5,
+   "y": 19.865477709799997,
+   "xg": 0.03654952347278595,
+   "xgot": 0,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "blocked",
+   "own_goal": false
+  },
+  {
+   "team": "BMG",
+   "player": "Joseph Scally",
+   "min": 39,
+   "x": 101.206896552,
+   "y": 25.418125,
+   "xg": 0.07779943197965622,
+   "xgot": 0.6857431530952454,
+   "situation": "RegularPlay",
+   "type": "RightFoot",
+   "result": "saved",
    "own_goal": false
   }
  ],
  "zones": {
   "home": {
-   "left": 45,
-   "center": 28,
-   "right": 27
+   "left": 51,
+   "center": 25,
+   "right": 24
   },
   "away": {
-   "left": 33,
-   "center": 30,
-   "right": 37
+   "left": 30,
+   "center": 38,
+   "right": 32
   }
  },
  "lineups": {
   "home": {
    "team": "S04",
    "formation": "3-4-2-1",
-   "rating": 6.5,
+   "rating": 6.6,
    "players": [
     {
      "id": 287894,
      "name": "Loris Karius",
      "pos_id": 11,
-     "rating": 6.8,
+     "rating": 7.3,
      "captain": false,
      "x": 0.5,
      "y": 0.1
@@ -698,7 +724,7 @@
      "id": 1755657,
      "name": "Mertcan Ayhan",
      "pos_id": 33,
-     "rating": 6.2,
+     "rating": 6.3,
      "captain": false,
      "x": 0.21,
      "y": 0.292
@@ -707,7 +733,7 @@
      "id": 725655,
      "name": "Nikola Katić",
      "pos_id": 35,
-     "rating": 6.6,
+     "rating": 6.8,
      "captain": false,
      "x": 0.5,
      "y": 0.292
@@ -716,7 +742,7 @@
      "id": 794619,
      "name": "Hasan Kuruçay",
      "pos_id": 37,
-     "rating": 6.4,
+     "rating": 7.1,
      "captain": false,
      "x": 0.79,
      "y": 0.292
@@ -743,7 +769,7 @@
      "id": 1155066,
      "name": "Satoshi Tanaka",
      "pos_id": 66,
-     "rating": 6.2,
+     "rating": 6.3,
      "captain": false,
      "x": 0.625,
      "y": 0.485
@@ -752,7 +778,7 @@
      "id": 861668,
      "name": "Dejan Ljubičić",
      "pos_id": 68,
-     "rating": 6.5,
+     "rating": 6.6,
      "captain": false,
      "x": 0.875,
      "y": 0.485
@@ -789,7 +815,7 @@
   "away": {
    "team": "BMG",
    "formation": "3-4-2-1",
-   "rating": 5.9,
+   "rating": 6.1,
    "players": [
     {
      "id": 212873,
@@ -804,7 +830,7 @@
      "id": 566158,
      "name": "Kevin Diks",
      "pos_id": 33,
-     "rating": 6.4,
+     "rating": 6.7,
      "captain": false,
      "x": 0.21,
      "y": 0.292
@@ -813,7 +839,7 @@
      "id": 620917,
      "name": "Ko Itakura",
      "pos_id": 35,
-     "rating": 5.2,
+     "rating": 5.3,
      "captain": false,
      "x": 0.5,
      "y": 0.292
@@ -822,7 +848,7 @@
      "id": 1276331,
      "name": "Fabio Chiarodia",
      "pos_id": 37,
-     "rating": 6.1,
+     "rating": 6.3,
      "captain": false,
      "x": 0.79,
      "y": 0.292
@@ -831,7 +857,7 @@
      "id": 959696,
      "name": "Joseph Scally",
      "pos_id": 62,
-     "rating": 5.7,
+     "rating": 6,
      "captain": false,
      "x": 0.125,
      "y": 0.485
@@ -840,7 +866,7 @@
      "id": 1337143,
      "name": "Zento Uno",
      "pos_id": 64,
-     "rating": 6.3,
+     "rating": 6.2,
      "captain": false,
      "x": 0.375,
      "y": 0.485
@@ -849,7 +875,7 @@
      "id": 764507,
      "name": "Florian Neuhaus",
      "pos_id": 66,
-     "rating": 6,
+     "rating": 6.6,
      "captain": false,
      "x": 0.625,
      "y": 0.485
@@ -867,7 +893,7 @@
      "id": 501543,
      "name": "Franck Honorat",
      "pos_id": 84,
-     "rating": 5.6,
+     "rating": 5.8,
      "captain": false,
      "x": 0.3,
      "y": 0.678
@@ -885,7 +911,7 @@
      "id": 442728,
      "name": "Tim Kleindienst",
      "pos_id": 105,
-     "rating": 5.8,
+     "rating": 6,
      "captain": true,
      "x": 0.5,
      "y": 0.87
@@ -907,9 +933,9 @@
    "keeper": true,
    "rating": 5.73,
    "recoveries": 3,
-   "touches": 21,
+   "touches": 26,
    "tackles": 0,
-   "final_third_passes": 3,
+   "final_third_passes": 5,
    "interceptions": 0
   },
   {
@@ -929,12 +955,11 @@
    "team": "S04",
    "name": "Loris Karius",
    "keeper": true,
-   "rating": 6.81,
-   "recoveries": 4,
-   "touches": 19,
-   "duels_won": 1,
+   "rating": 7.32,
+   "recoveries": 5,
+   "touches": 25,
    "tackles": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "interceptions": 0
   },
   {
@@ -942,17 +967,17 @@
    "team": "BMG",
    "name": "Tim Kleindienst",
    "keeper": false,
-   "rating": 5.79,
+   "rating": 6.02,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
-   "key_passes": 0,
-   "touches": 14,
+   "key_passes": 1,
+   "touches": 22,
    "touches_box": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0,
-   "duels_won": 2,
+   "duels_won": 3,
    "duels_lost": 3
   },
   {
@@ -963,30 +988,33 @@
    "rating": 6.3,
    "goals": 0,
    "assists": 0,
-   "xa": 0.01,
+   "xa": 0.02,
    "key_passes": 0,
-   "touches": 20,
+   "touches": 26,
    "touches_box": 1,
    "dribbles": 0,
    "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
-   "recoveries": 0,
+   "recoveries": 2,
    "duels_won": 2,
-   "duels_lost": 2
+   "duels_lost": 4
   },
   {
    "id": 501543,
    "team": "BMG",
    "name": "Franck Honorat",
    "keeper": false,
-   "rating": 5.62,
+   "rating": 5.78,
    "goals": 0,
    "assists": 0,
-   "key_passes": 0,
-   "touches": 16,
-   "touches_box": 2,
-   "final_third_passes": 2,
+   "xg": 0.04,
+   "xa": 0.09,
+   "shots": 1,
+   "key_passes": 1,
+   "touches": 23,
+   "touches_box": 3,
+   "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 2,
@@ -1003,16 +1031,16 @@
    "team": "BMG",
    "name": "Kevin Diks",
    "keeper": false,
-   "rating": 6.42,
+   "rating": 6.67,
    "goals": 0,
    "assists": 0,
    "xa": 0.27,
    "key_passes": 1,
-   "touches": 25,
+   "touches": 33,
    "touches_box": 1,
    "final_third_passes": 1,
    "tackles": 3,
-   "interceptions": 0,
+   "interceptions": 2,
    "recoveries": 1,
    "duels_won": 5,
    "duels_lost": 2
@@ -1022,15 +1050,15 @@
    "team": "S04",
    "name": "Hwang Hee-Chan",
    "keeper": false,
-   "rating": 7.5,
+   "rating": 7.52,
    "goals": 1,
    "assists": 0,
    "xg": 0.52,
    "xa": 0.01,
    "shots": 2,
    "key_passes": 0,
-   "touches": 23,
-   "touches_box": 4,
+   "touches": 28,
+   "touches_box": 5,
    "dribbles": 1,
    "final_third_passes": 3,
    "tackles": 0,
@@ -1044,12 +1072,13 @@
    "team": "BMG",
    "name": "Ko Itakura",
    "keeper": false,
-   "rating": 5.17,
+   "rating": 5.28,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 20,
+   "touches": 27,
    "touches_box": 0,
+   "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 2,
@@ -1073,18 +1102,18 @@
    "team": "S04",
    "name": "Nikola Katić",
    "keeper": false,
-   "rating": 6.63,
+   "rating": 6.76,
    "goals": 0,
    "assists": 0,
    "xa": 0.05,
    "key_passes": 0,
-   "touches": 34,
+   "touches": 40,
    "touches_box": 2,
    "final_third_passes": 1,
    "tackles": 1,
-   "interceptions": 0,
+   "interceptions": 1,
    "recoveries": 3,
-   "duels_won": 4,
+   "duels_won": 5,
    "duels_lost": 2
   },
   {
@@ -1092,19 +1121,21 @@
    "team": "BMG",
    "name": "Florian Neuhaus",
    "keeper": false,
-   "rating": 5.97,
+   "rating": 6.64,
    "goals": 0,
    "assists": 0,
    "xg": 0.04,
+   "xa": 0.02,
    "shots": 1,
    "key_passes": 0,
-   "touches": 17,
+   "touches": 26,
    "touches_box": 0,
-   "final_third_passes": 2,
-   "tackles": 0,
+   "dribbles": 1,
+   "final_third_passes": 4,
+   "tackles": 1,
    "interceptions": 0,
-   "recoveries": 2,
-   "duels_won": 1,
+   "recoveries": 5,
+   "duels_won": 4,
    "duels_lost": 2
   },
   {
@@ -1124,18 +1155,19 @@
    "team": "S04",
    "name": "Hasan Kuruçay",
    "keeper": false,
-   "rating": 6.36,
+   "rating": 7.07,
    "goals": 0,
    "assists": 0,
-   "xa": 0.01,
+   "xa": 0.02,
    "key_passes": 0,
-   "touches": 27,
+   "touches": 38,
    "touches_box": 0,
-   "final_third_passes": 2,
-   "tackles": 0,
-   "interceptions": 1,
-   "recoveries": 0,
-   "duels_won": 1,
+   "dribbles": 1,
+   "final_third_passes": 3,
+   "tackles": 1,
+   "interceptions": 2,
+   "recoveries": 2,
+   "duels_won": 3,
    "duels_lost": 1
   },
   {
@@ -1149,13 +1181,13 @@
    "team": "S04",
    "name": "Moussa Sylla",
    "keeper": false,
-   "rating": 6.29,
+   "rating": 6.3,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 8,
+   "touches": 10,
    "touches_box": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 0,
    "interceptions": 0,
    "recoveries": 0,
@@ -1167,12 +1199,12 @@
    "team": "S04",
    "name": "Dejan Ljubičić",
    "keeper": false,
-   "rating": 6.54,
+   "rating": 6.55,
    "goals": 0,
    "assists": 0,
    "xa": 0.02,
    "key_passes": 0,
-   "touches": 29,
+   "touches": 32,
    "touches_box": 0,
    "final_third_passes": 2,
    "tackles": 0,
@@ -1204,12 +1236,15 @@
    "team": "BMG",
    "name": "Joseph Scally",
    "keeper": false,
-   "rating": 5.67,
+   "rating": 6.01,
    "goals": 0,
    "assists": 0,
-   "key_passes": 0,
-   "touches": 9,
-   "touches_box": 0,
+   "xg": 0.08,
+   "xa": 0.02,
+   "shots": 1,
+   "key_passes": 1,
+   "touches": 13,
+   "touches_box": 2,
    "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 0,
@@ -1227,19 +1262,19 @@
    "team": "S04",
    "name": "Satoshi Tanaka",
    "keeper": false,
-   "rating": 6.23,
+   "rating": 6.25,
    "goals": 0,
    "assists": 0,
    "xa": 0.03,
    "key_passes": 0,
-   "touches": 20,
-   "touches_box": 0,
+   "touches": 25,
+   "touches_box": 1,
    "dribbles": 0,
    "final_third_passes": 1,
    "tackles": 0,
    "interceptions": 1,
-   "recoveries": 1,
-   "duels_lost": 1
+   "recoveries": 2,
+   "duels_lost": 2
   },
   {
    "id": 1179182,
@@ -1264,14 +1299,14 @@
    "team": "BMG",
    "name": "Jens Castrop",
    "keeper": false,
-   "rating": 6.13,
+   "rating": 6.14,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 20,
+   "touches": 26,
    "touches_box": 0,
-   "final_third_passes": 2,
+   "final_third_passes": 3,
    "tackles": 2,
    "interceptions": 1,
    "recoveries": 3,
@@ -1283,59 +1318,60 @@
    "team": "S04",
    "name": "Soufian El-Faouzi",
    "keeper": false,
-   "rating": 6.7,
+   "rating": 6.65,
    "goals": 0,
    "assists": 0,
-   "xa": 0.03,
+   "xa": 0.05,
    "key_passes": 0,
-   "touches": 27,
+   "touches": 34,
    "touches_box": 0,
    "dribbles": 1,
-   "final_third_passes": 1,
+   "final_third_passes": 2,
    "tackles": 1,
    "interceptions": 0,
    "recoveries": 2,
    "duels_won": 3,
-   "duels_lost": 1
+   "duels_lost": 2
   },
   {
    "id": 1276331,
    "team": "BMG",
    "name": "Fabio Chiarodia",
    "keeper": false,
-   "rating": 6.11,
+   "rating": 6.34,
    "goals": 0,
    "assists": 0,
    "xa": 0.01,
    "key_passes": 0,
-   "touches": 24,
+   "touches": 33,
    "touches_box": 0,
    "final_third_passes": 3,
    "tackles": 1,
-   "interceptions": 1,
-   "recoveries": 2,
+   "interceptions": 2,
+   "recoveries": 3,
    "duels_won": 2,
-   "duels_lost": 2
+   "duels_lost": 1
   },
   {
    "id": 1337143,
    "team": "BMG",
    "name": "Zento Uno",
    "keeper": false,
-   "rating": 6.25,
+   "rating": 6.24,
    "goals": 0,
    "assists": 0,
-   "xg": 0.15,
+   "xg": 0.18,
    "shots": 3,
    "key_passes": 0,
-   "touches": 15,
+   "touches": 20,
    "touches_box": 1,
    "dribbles": 1,
    "final_third_passes": 2,
    "tackles": 0,
    "interceptions": 3,
    "recoveries": 1,
-   "duels_won": 1
+   "duels_won": 1,
+   "duels_lost": 1
   },
   {
    "id": 1351569,
@@ -1360,16 +1396,17 @@
    "team": "S04",
    "name": "Mertcan Ayhan",
    "keeper": false,
-   "rating": 6.15,
+   "rating": 6.31,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 16,
+   "touches": 21,
    "touches_box": 0,
    "dribbles": 0,
+   "final_third_passes": 1,
    "tackles": 1,
    "interceptions": 0,
-   "recoveries": 0,
+   "recoveries": 1,
    "duels_won": 1,
    "duels_lost": 2
   },
@@ -1378,11 +1415,11 @@
    "team": "BMG",
    "name": "Wael Mohya",
    "keeper": false,
-   "rating": 5.76,
+   "rating": 5.84,
    "goals": 0,
    "assists": 0,
    "key_passes": 0,
-   "touches": 10,
+   "touches": 11,
    "touches_box": 0,
    "dribbles": 0,
    "tackles": 1,
