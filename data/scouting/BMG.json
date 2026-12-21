@@ -52,9 +52,9 @@
    2
   ],
   "probs": [
-   0.3018,
-   0.2228,
-   0.4754
+   0.3026,
+   0.2222,
+   0.4752
   ]
  },
  "strengths": [],
@@ -62,14 +62,14 @@
   {
    "key": "duel_rate",
    "label": "Zweikampfquote",
-   "value": 0.4641,
+   "value": 0.4637,
    "fmt": "pct",
    "rank": 18
   },
   {
    "key": "aerial_rate",
    "label": "Luftzweikämpfe gewonnen",
-   "value": 0.4485,
+   "value": 0.4466,
    "fmt": "pct",
    "rank": 18
   },
@@ -112,7 +112,7 @@
     {
      "key": "aerial_rate",
      "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4485,
+     "value": 0.4466,
      "fmt": "pct",
      "rank": 18
     }
@@ -125,7 +125,7 @@
     {
      "key": "xga_setplay_pg",
      "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.6379,
+     "value": 0.64,
      "fmt": "dec2",
      "rank": 17
     }
@@ -169,7 +169,7 @@
     {
      "key": "aerial_rate",
      "label": "Luftzweikämpfe gewonnen",
-     "value": 0.4485,
+     "value": 0.4466,
      "fmt": "pct",
      "rank": 18
     }
@@ -182,7 +182,7 @@
     {
      "key": "xga_setplay_pg",
      "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.6379,
+     "value": 0.64,
      "fmt": "dec2",
      "rank": 17
     }
@@ -201,21 +201,21 @@
    {
     "key": "pass_accuracy",
     "label": "Passquote",
-    "value": 0.7707,
+    "value": 0.7709,
     "fmt": "pct",
     "rank": 16
    },
    {
     "key": "opp_half_share",
     "label": "Anteil Pässe in der gegn. Hälfte",
-    "value": 0.3235,
+    "value": 0.3232,
     "fmt": "pct",
     "rank": 17
    },
    {
     "key": "long_ball_accuracy",
     "label": "Lange Bälle angekommen",
-    "value": 0.3822,
+    "value": 0.3809,
     "fmt": "pct",
     "rank": 16
    },
@@ -236,27 +236,27 @@
   ],
   "zones": {
    "left": 37.1,
-   "center": 28.1,
-   "right": 34.7
+   "center": 28.2,
+   "right": 34.6
   }
  },
  "scoring": {
   "situations": {
    "Spielaufbau": {
     "goals": 10,
-    "xg": 13.47,
+    "xg": 13.67,
     "shots": 129,
     "share": 0.526
    },
    "Konter": {
     "goals": 4,
-    "xg": 2.87,
+    "xg": 2.82,
     "shots": 22,
     "share": 0.211
    },
    "Standard": {
     "goals": 3,
-    "xg": 4.29,
+    "xg": 4.28,
     "shots": 64,
     "share": 0.158
    },
@@ -288,30 +288,30 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.6271,
+    "value": 1.6371,
     "fmt": "dec2",
     "rank": 12
    },
    {
     "key": "big_chances_pg",
     "label": "Großchancen pro Spiel",
-    "value": 2.2857,
+    "value": 2.2143,
     "fmt": "dec1",
     "rank": 15
    },
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1045,
+    "value": 0.1051,
     "fmt": "dec2",
     "rank": 14
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -3.78,
+    "value": -3.92,
     "fmt": "signed1",
-    "rank": 14
+    "rank": 15
    }
   ]
  },
@@ -319,7 +319,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 21,
-    "xg": 18.11,
+    "xg": 18.21,
     "shots": 150,
     "share": 0.583
    },
@@ -331,7 +331,7 @@
    },
    "Standard": {
     "goals": 9,
-    "xg": 9.61,
+    "xg": 9.64,
     "shots": 80,
     "share": 0.25
    },
@@ -367,7 +367,7 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 2.1943,
+    "value": 2.2036,
     "fmt": "dec2",
     "rank": 15
    },
@@ -399,14 +399,14 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.3186,
+    "value": 0.3179,
     "fmt": "dec2",
     "rank": 15
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.6379,
+    "value": 0.64,
     "fmt": "dec2",
     "rank": 17
    },
@@ -430,8 +430,8 @@
    "minutes": 637,
    "goals": 2,
    "assists": 0,
-   "rating": 6.9,
-   "xg90": 0.35,
+   "rating": 6.88,
+   "xg90": 0.34,
    "xa90": 0.22,
    "why": [
     "Rote Karten (100. Perzentil)",
@@ -507,10 +507,10 @@
    "minutes": 839
   },
   "Abwehr": {
-   "id": 959696,
-   "name": "Joseph Scally",
+   "id": 1276331,
+   "name": "Fabio Chiarodia",
    "rating": 6.74,
-   "minutes": 1131
+   "minutes": 794
   },
   "Angriff": {
    "id": 915111,

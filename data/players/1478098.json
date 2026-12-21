@@ -23,36 +23,36 @@
    "group": "Torwartspiel",
    "key": "saves",
    "title": "Paraden",
-   "value": 35,
-   "per90": 4.375,
-   "pct": 70.37037037037037,
+   "value": 41,
+   "per90": 4.555555555555555,
+   "pct": 65.51724137931035,
    "fmt": "number"
   },
   {
    "group": "Torwartspiel",
    "key": "save_percentage",
    "title": "Paradenquote",
-   "value": 72.9,
-   "per90": 72.91666666666667,
-   "pct": 70.37037037037037,
+   "value": 73.2,
+   "per90": 73.21428571428571,
+   "pct": 65.51724137931035,
    "fmt": "percent"
   },
   {
    "group": "Torwartspiel",
    "key": "goals_conceded",
    "title": "Gegentore",
-   "value": 13,
-   "per90": 1.6249999999999998,
-   "pct": 59.25925925925925,
+   "value": 15,
+   "per90": 1.6666666666666665,
+   "pct": 55.172413793103445,
    "fmt": "number"
   },
   {
    "group": "Torwartspiel",
    "key": "goals_prevented",
    "title": "Verhinderte Tore",
-   "value": 1.92,
-   "per90": 0.23972499999999994,
-   "pct": 62.96296296296296,
+   "value": 1.88,
+   "per90": 0.2094,
+   "pct": 51.724137931034484,
    "fmt": "fraction"
   },
   {
@@ -60,8 +60,8 @@
    "key": "clean_sheet_team_title",
    "title": "Spiele ohne Gegentor",
    "value": 3,
-   "per90": 0.375,
-   "pct": 77.77777777777779,
+   "per90": 0.33333333333333337,
+   "pct": 75.86206896551724,
    "fmt": "number"
   },
   {
@@ -69,7 +69,7 @@
    "key": "error_led_to_goal",
    "title": "Error led to goal",
    "value": 3,
-   "per90": 0.375,
+   "per90": 0.33333333333333337,
    "pct": 0,
    "fmt": "number"
   },
@@ -78,8 +78,8 @@
    "key": "keeper_sweeper",
    "title": "Acted as sweeper",
    "value": 7,
-   "per90": 0.875,
-   "pct": 66.66666666666666,
+   "per90": 0.7777777777777777,
+   "pct": 62.06896551724138,
    "fmt": "number"
   },
   {
@@ -87,53 +87,53 @@
    "key": "keeper_high_claim",
    "title": "High claims",
    "value": 9,
-   "per90": 1.125,
-   "pct": 85.18518518518519,
+   "per90": 1,
+   "pct": 62.06896551724138,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "successful_passes",
    "title": "Angekommene Pässe",
-   "value": 165,
-   "per90": 20.625,
-   "pct": 18.51851851851852,
+   "value": 175,
+   "per90": 19.444444444444443,
+   "pct": 20.689655172413794,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "successful_passes_accuracy",
    "title": "Passquote",
-   "value": 61.3,
-   "per90": 61.33828996282528,
-   "pct": 18.51851851851852,
+   "value": 56.6,
+   "per90": 56.63430420711974,
+   "pct": 13.793103448275861,
    "fmt": "percent"
   },
   {
    "group": "Distribution",
    "key": "long_balls_accurate",
    "title": "Lange Bälle angekommen",
-   "value": 48,
-   "per90": 6,
-   "pct": 33.33333333333333,
+   "value": 57,
+   "per90": 6.333333333333334,
+   "pct": 48.275862068965516,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "long_ball_succeeeded_accuracy",
    "title": "Quote lange Bälle",
-   "value": 32.2,
-   "per90": 32.214765100671144,
-   "pct": 7.4074074074074066,
+   "value": 30.3,
+   "per90": 30.319148936170212,
+   "pct": 13.793103448275861,
    "fmt": "percent"
   },
   {
    "group": "Distribution",
    "key": "expected_assists",
    "title": "xA",
-   "value": 0.01,
-   "per90": 0.0008179437499999999,
-   "pct": 7.4074074074074066,
+   "value": 0.02,
+   "per90": 0.002715372222222222,
+   "pct": 48.275862068965516,
    "fmt": "fraction"
   },
   {
@@ -161,17 +161,17 @@
    {
     "key": "keeper_sweeper_actions",
     "title": "Sweeper actions",
-    "value": 0.54
+    "value": 0.49
    },
    {
     "key": "goals_conceded",
     "title": "Goals conceded",
-    "value": 0.36
+    "value": 0.34
    },
    {
     "key": "save_percentage",
     "title": "Save percentage",
-    "value": 0.65
+    "value": 0.75
    },
    {
     "key": "keeper_high_claim",
@@ -181,19 +181,19 @@
    {
     "key": "clean_sheet",
     "title": "Clean sheets",
-    "value": 0.45
+    "value": 0.37
    },
    {
     "key": "long_ball_succeeeded_accuracy",
     "title": "Long ball percentage",
-    "value": 0.82
+    "value": 0.69
    }
   ]
  },
  "seasons": [
   {
    "season": "2026/2027",
-   "apps": 11,
+   "apps": 12,
    "goals": 0,
    "assists": 0,
    "rating": 6.83,
@@ -201,10 +201,10 @@
     {
      "league": "Bundesliga",
      "league_id": 54,
-     "apps": 8,
+     "apps": 9,
      "goals": 0,
      "assists": 0,
-     "rating": 6.85
+     "rating": 6.84
     },
     {
      "league": "Champions League",
@@ -299,7 +299,7 @@
     "team": "VfB Stuttgart",
     "start": "2026-07-01",
     "end": null,
-    "apps": 11,
+    "apps": 12,
     "goals": 0,
     "kind": "Leihende"
    },
@@ -384,5 +384,5 @@
   }
  ],
  "v": 2,
- "fetched_at": "2026-12-14T00:51:09+00:00"
+ "fetched_at": "2026-12-21T13:08:33+00:00"
 }
