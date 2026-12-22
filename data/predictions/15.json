@@ -1,13 +1,13 @@
 {
  "matchday": 15,
  "season": 2026,
- "updated_at": "2026-12-22T12:47:03+00:00",
+ "updated_at": "2026-12-22T21:32:11+00:00",
  "matches": {
   "83282": {
    "home": "BVB",
    "away": "M05",
    "kickoff": "2027-01-08T19:30:00Z",
-   "made_at": "2026-12-22T12:47:03+00:00",
+   "made_at": "2026-12-22T21:32:11+00:00",
    "xg": [
     1.62,
     1.51
@@ -533,7 +533,7 @@
    "home": "VFB",
    "away": "FCA",
    "kickoff": "2027-01-09T14:30:00Z",
-   "made_at": "2026-12-22T12:47:03+00:00",
+   "made_at": "2026-12-22T21:32:11+00:00",
    "xg": [
     2.28,
     2.07
@@ -1063,7 +1063,7 @@
    "home": "TSG",
    "away": "SVE",
    "kickoff": "2027-01-09T14:30:00Z",
-   "made_at": "2026-12-22T12:47:03+00:00",
+   "made_at": "2026-12-22T21:32:11+00:00",
    "xg": [
     2.39,
     1.44
@@ -1545,7 +1545,14 @@
        "minutes_share": 0.019
       }
      ],
-     "away": []
+     "away": [
+      {
+       "name": "Luca Dürholtz",
+       "fm_id": null,
+       "xg_share": 0.0,
+       "minutes_share": 0.0
+      }
+     ]
     }
    }
   },
@@ -1553,7 +1560,7 @@
    "home": "SGE",
    "away": "S04",
    "kickoff": "2027-01-09T14:30:00Z",
-   "made_at": "2026-12-22T12:47:03+00:00",
+   "made_at": "2026-12-22T21:32:11+00:00",
    "xg": [
     2.56,
     1.23
@@ -2034,6 +2041,12 @@
      ],
      "away": [
       {
+       "name": "Ralf Fährmann",
+       "fm_id": null,
+       "xg_share": 0.0,
+       "minutes_share": 0.0
+      },
+      {
        "name": "Junior Dina Ebimbe",
        "fm_id": 1040889,
        "xg_share": 0.032,
@@ -2053,7 +2066,7 @@
    "home": "KOE",
    "away": "SCF",
    "kickoff": "2027-01-09T14:30:00Z",
-   "made_at": "2026-12-22T12:47:03+00:00",
+   "made_at": "2026-12-22T21:32:11+00:00",
    "xg": [
     1.54,
     1.36
@@ -2553,7 +2566,7 @@
    "home": "SCP",
    "away": "RBL",
    "kickoff": "2027-01-09T14:30:00Z",
-   "made_at": "2026-12-22T12:47:03+00:00",
+   "made_at": "2026-12-22T21:32:11+00:00",
    "xg": [
     1.67,
     2.65
@@ -3017,10 +3030,22 @@
        "minutes_share": 0.708
       },
       {
+       "name": "Dominik Bilogrevic",
+       "fm_id": null,
+       "xg_share": 0.0,
+       "minutes_share": 0.0
+      },
+      {
        "name": "Laurin Curda",
        "fm_id": 1426060,
        "xg_share": 0.061,
        "minutes_share": 0.839
+      },
+      {
+       "name": "Samúel Fridjónsson",
+       "fm_id": null,
+       "xg_share": 0.0,
+       "minutes_share": 0.0
       }
      ],
      "away": [
@@ -3038,7 +3063,7 @@
    "home": "BMG",
    "away": "FCB",
    "kickoff": "2027-01-09T17:30:00Z",
-   "made_at": "2026-12-22T12:47:03+00:00",
+   "made_at": "2026-12-22T21:32:11+00:00",
    "xg": [
     1.83,
     1.75
@@ -3131,6 +3156,15 @@
       "p": 0.2843
      },
      {
+      "name": "Neuhaus",
+      "li_id": "florian-neuhaus_10416",
+      "fm_id": 764507,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/florian-neuhaus-gladbach-2627.jpg",
+      "minutes": 80,
+      "lam": 0.2021,
+      "p": 0.183
+     },
+     {
       "name": "Scally",
       "li_id": "joe-scally_23700",
       "fm_id": 959696,
@@ -3165,15 +3199,6 @@
       "minutes": 45,
       "lam": 0.0948,
       "p": 0.0904
-     },
-     {
-      "name": "Neuhaus",
-      "li_id": "florian-neuhaus_10416",
-      "fm_id": 764507,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/florian-neuhaus-gladbach-2627.jpg",
-      "minutes": 35.0,
-      "lam": 0.0884,
-      "p": 0.0846
      },
      {
       "name": "Bolin",
@@ -3212,15 +3237,6 @@
       "p": 0.0449
      },
      {
-      "name": "Sander",
-      "li_id": "philipp-sander_18612",
-      "fm_id": 951918,
-      "photo": "https://cdn.ligainsider.de/images/player/team/minor/philipp-sander-gladbach-2627.jpg",
-      "minutes": 80,
-      "lam": 0.0376,
-      "p": 0.0369
-     },
-     {
       "name": "Honorat",
       "li_id": "franck-honorat_23248",
       "fm_id": 501543,
@@ -3228,6 +3244,15 @@
       "minutes": 17.5,
       "lam": 0.0309,
       "p": 0.0304
+     },
+     {
+      "name": "Sander",
+      "li_id": "philipp-sander_18612",
+      "fm_id": 951918,
+      "photo": "https://cdn.ligainsider.de/images/player/team/minor/philipp-sander-gladbach-2627.jpg",
+      "minutes": 35.0,
+      "lam": 0.0164,
+      "p": 0.0163
      },
      {
       "name": "Batz",
@@ -3395,8 +3420,8 @@
       "name": "Uno"
      },
      {
-      "li_id": "philipp-sander_18612",
-      "name": "Sander"
+      "li_id": "florian-neuhaus_10416",
+      "name": "Neuhaus"
      },
      {
       "li_id": "jens-castrop_24405",
@@ -3544,7 +3569,7 @@
    "home": "SVW",
    "away": "FCU",
    "kickoff": "2027-01-10T14:30:00Z",
-   "made_at": "2026-12-22T12:47:03+00:00",
+   "made_at": "2026-12-22T21:32:11+00:00",
    "xg": [
     2.31,
     0.95
@@ -4047,6 +4072,12 @@
     "absences": {
      "home": [
       {
+       "name": "Keke Topp",
+       "fm_id": null,
+       "xg_share": 0.0,
+       "minutes_share": 0.0
+      },
+      {
        "name": "Salim Musah",
        "fm_id": 1646629,
        "xg_share": 0.0,
@@ -4060,12 +4091,6 @@
       },
       {
        "name": "Jens Stage",
-       "fm_id": null,
-       "xg_share": 0.0,
-       "minutes_share": 0.0
-      },
-      {
-       "name": "Keke Topp",
        "fm_id": null,
        "xg_share": 0.0,
        "minutes_share": 0.0
@@ -4092,7 +4117,7 @@
    "home": "HSV",
    "away": "B04",
    "kickoff": "2027-01-10T16:30:00Z",
-   "made_at": "2026-12-22T12:47:03+00:00",
+   "made_at": "2026-12-22T21:32:11+00:00",
    "xg": [
     1.27,
     2.03
@@ -4550,6 +4575,12 @@
     "absences": {
      "home": [
       {
+       "name": "Berkay Özcan",
+       "fm_id": null,
+       "xg_share": 0.0,
+       "minutes_share": 0.0
+      },
+      {
        "name": "Warmed Omari",
        "fm_id": 1202595,
        "xg_share": 0.007,
@@ -4560,6 +4591,12 @@
        "fm_id": 1188890,
        "xg_share": 0.016,
        "minutes_share": 0.343
+      },
+      {
+       "name": "Jairo Samperio",
+       "fm_id": null,
+       "xg_share": 0.0,
+       "minutes_share": 0.0
       }
      ],
      "away": []
