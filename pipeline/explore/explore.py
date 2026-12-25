@@ -2,24 +2,24 @@ import json, sys
 sys.path.insert(0, ".")
 from matchplan_data.probe import http_fetch
 
-for u in ("https://pub.fotmob.com/prod/db/api/heatmap/match/5881265",
-          "https://www.fotmob.com/api/data/heatmap/match/5881265/heatmaps?heatmapUrl=https%3A%2F%2Fpub.fotmob.com%2Fprod%2Fdb%2Fapi%2Fheatmap%2Fmatch%2F5881265",
-          "https://pub.fotmob.com/prod/db/api/passnetwork/match/5881265",
-          "https://www.fotmob.com/api/data/passnetwork?matchId=5881265",
-          "https://www.fotmob.com/api/data/matchPassNetwork?matchId=5881265",
-          "https://pub.fotmob.com/prod/db/api/pass-network/match/5881265"):
+sb = http_fetch("https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219-20261221")
+print("scoreboard", sb.status, len(sb.text))
+evs = json.loads(sb.text).get("events", []) if sb.status == 200 else []
+print([(e["id"], e["name"]) for e in evs[:3]])
+if evs:
+    r = http_fetch(f"https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event={evs[0]['id']}")
+    d = json.loads(r.text)
+    print("summary keys", list(d))
+    bs = d.get("boxscore", {})
+    print("team stats", [(s.get("name"), s.get("displayValue")) for s in (bs.get("teams") or [{}])[0].get("statistics", [])][:40])
+    ro = d.get("rosters") or []
+    if ro:
+        p = ro[0]["roster"][0]
+        print("roster entry keys", list(p), json.dumps({k: p.get(k) for k in ("position", "formationPlace", "starter", "subbedIn", "subbedOut")})[:300])
+        print("player stats", [(s.get("name"), s.get("value")) for s in p.get("stats", [])][:30])
+        print("formation", ro[0].get("formation"))
+    ke = d.get("keyEvents") or d.get("commentary") or []
+    print("keyEvents", len(ke), json.dumps(ke[:2])[:600])
+for u in ("https://www.espn.com/robots.txt", "https://site.api.espn.com/robots.txt"):
     r = http_fetch(u)
-    print("\n===", u, r.status, len(r.text), r.content_type)
-    if r.status == 200:
-        t = r.text
-        try:
-            d = json.loads(t)
-            def shape(x, depth=0):
-                if depth > 3: return "…"
-                if isinstance(x, dict): return {k: shape(v, depth + 1) for k, v in list(x.items())[:12]}
-                if isinstance(x, list): return [shape(x[0], depth + 1), f"len={len(x)}"] if x else []
-                return type(x).__name__
-            print(json.dumps(shape(d))[:1500])
-            print(json.dumps(d)[:1500])
-        except Exception:
-            print(t[:600])
+    print(u, r.status, r.text[:800])
