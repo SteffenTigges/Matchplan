@@ -21,9 +21,9 @@
    1
   ],
   "probs": [
-   0.4076,
-   0.263,
-   0.3294
+   0.4063,
+   0.2625,
+   0.3312
   ]
  },
  "strengths": [
@@ -169,20 +169,20 @@
   "situations": {
    "Spielaufbau": {
     "goals": 21,
-    "xg": 13.75,
-    "shots": 122,
+    "xg": 13.69,
+    "shots": 121,
     "share": 0.75
    },
    "Konter": {
     "goals": 1,
-    "xg": 2.94,
-    "shots": 21,
+    "xg": 3.0,
+    "shots": 22,
     "share": 0.036
    },
    "Standard": {
     "goals": 5,
-    "xg": 7.31,
-    "shots": 68,
+    "xg": 7.25,
+    "shots": 67,
     "share": 0.179
    },
    "Elfmeter": {
@@ -201,7 +201,7 @@
    9
   ],
   "goals": 30,
-  "inside_box": 0.685,
+  "inside_box": 0.684,
   "metrics": [
    {
     "key": "goals_pg",
@@ -213,7 +213,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.8186,
+    "value": 1.8171,
     "fmt": "dec2",
     "rank": 7
    },
@@ -227,14 +227,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1195,
+    "value": 0.12,
     "fmt": "dec2",
     "rank": 8
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": 4.54,
+    "value": 4.56,
     "fmt": "signed1",
     "rank": 1
    }
@@ -324,7 +324,7 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.5279,
+    "value": 0.5264,
     "fmt": "dec2",
     "rank": 4
    },
@@ -572,6 +572,276 @@
    0,
    4
   ]
+ },
+ "trends": {
+  "rows": [
+   {
+    "md": 1,
+    "opp": "SVW",
+    "gk_long_share": 0.355,
+    "gk_passes": 31,
+    "team_long_share": 0.072,
+    "own_half_share": 0.454,
+    "press": 7.607,
+    "zones": {
+     "left": 34,
+     "center": 26,
+     "right": 40
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 2,
+    "opp": "SCP",
+    "gk_long_share": 0.571,
+    "gk_passes": 42,
+    "team_long_share": 0.174,
+    "own_half_share": 0.426,
+    "press": 7.293,
+    "zones": {
+     "left": 41,
+     "center": 34,
+     "right": 25
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 3,
+    "opp": "BMG",
+    "gk_long_share": 0.321,
+    "gk_passes": 28,
+    "team_long_share": 0.055,
+    "own_half_share": 0.372,
+    "press": 7.842,
+    "zones": {
+     "left": 38,
+     "center": 32,
+     "right": 30
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 4,
+    "opp": "SGE",
+    "gk_long_share": 0.405,
+    "gk_passes": 42,
+    "team_long_share": 0.092,
+    "own_half_share": 0.511,
+    "press": 5.167,
+    "zones": {
+     "left": 40,
+     "center": 25,
+     "right": 35
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 5,
+    "opp": "S04",
+    "gk_long_share": 0.452,
+    "gk_passes": 42,
+    "team_long_share": 0.142,
+    "own_half_share": 0.539,
+    "press": 5.205,
+    "zones": {
+     "left": 42,
+     "center": 24,
+     "right": 34
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 6,
+    "opp": "B04",
+    "gk_long_share": 0.25,
+    "gk_passes": 40,
+    "team_long_share": 0.069,
+    "own_half_share": 0.452,
+    "press": 7.871,
+    "zones": {
+     "left": 42,
+     "center": 30,
+     "right": 28
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 7,
+    "opp": "FCB",
+    "gk_long_share": 0.478,
+    "gk_passes": 46,
+    "team_long_share": 0.107,
+    "own_half_share": 0.506,
+    "press": 6.722,
+    "zones": {
+     "left": 27,
+     "center": 36,
+     "right": 37
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 8,
+    "opp": "FCA",
+    "gk_long_share": 0.426,
+    "gk_passes": 47,
+    "team_long_share": 0.127,
+    "own_half_share": 0.489,
+    "press": 4.902,
+    "zones": {
+     "left": 34,
+     "center": 28,
+     "right": 38
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 9,
+    "opp": "FCU",
+    "gk_long_share": 0.407,
+    "gk_passes": 27,
+    "team_long_share": 0.078,
+    "own_half_share": 0.393,
+    "press": 7.25,
+    "zones": {
+     "left": 35,
+     "center": 28,
+     "right": 37
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 10,
+    "opp": "SVE",
+    "gk_long_share": 0.538,
+    "gk_passes": 39,
+    "team_long_share": 0.136,
+    "own_half_share": 0.488,
+    "press": 5.659,
+    "zones": {
+     "left": 47,
+     "center": 27,
+     "right": 26
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 11,
+    "opp": "RBL",
+    "gk_long_share": 0.391,
+    "gk_passes": 46,
+    "team_long_share": 0.116,
+    "own_half_share": 0.517,
+    "press": 5.561,
+    "zones": {
+     "left": 27,
+     "center": 22,
+     "right": 51
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 12,
+    "opp": "TSG",
+    "gk_long_share": 0.513,
+    "gk_passes": 39,
+    "team_long_share": 0.096,
+    "own_half_share": 0.341,
+    "press": 4.686,
+    "zones": {
+     "left": 38,
+     "center": 27,
+     "right": 35
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 13,
+    "opp": "M05",
+    "gk_long_share": 0.441,
+    "gk_passes": 34,
+    "team_long_share": 0.109,
+    "own_half_share": 0.556,
+    "press": 7.0,
+    "zones": {
+     "left": 38,
+     "center": 23,
+     "right": 39
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 14,
+    "opp": "VFB",
+    "gk_long_share": 0.512,
+    "gk_passes": 41,
+    "team_long_share": 0.108,
+    "own_half_share": 0.492,
+    "press": 5.947,
+    "zones": {
+     "left": 33,
+     "center": 28,
+     "right": 39
+    },
+    "formation": "4-2-3-1"
+   }
+  ],
+  "items": [
+   {
+    "key": "gk_long_share",
+    "label": "Lange Bälle des Torwarts",
+    "before": 0.418,
+    "after": 0.489,
+    "fmt": "pct"
+   },
+   {
+    "key": "team_long_share",
+    "label": "Anteil langer Bälle (Team)",
+    "before": 0.106,
+    "after": 0.104,
+    "fmt": "pct"
+   },
+   {
+    "key": "own_half_share",
+    "label": "Pässe in der eigenen Hälfte",
+    "before": 0.468,
+    "after": 0.463,
+    "fmt": "pct"
+   },
+   {
+    "key": "press",
+    "label": "Gegnerische Pässe pro Defensivaktion",
+    "before": 6.46,
+    "after": 5.88,
+    "fmt": "dec1"
+   }
+  ],
+  "recent_md": [
+   12,
+   13,
+   14
+  ],
+  "zones": {
+   "before": {
+    "left": 37.0,
+    "center": 28.4,
+    "right": 34.6
+   },
+   "after": {
+    "left": 36.3,
+    "center": 26.0,
+    "right": 37.7
+   }
+  },
+  "formation": {
+   "before": "4-2-3-1",
+   "recent": [
+    "4-2-3-1",
+    "4-2-3-1",
+    "4-2-3-1"
+   ],
+   "changed": false
+  }
  },
  "season": 2026
 }

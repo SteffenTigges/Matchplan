@@ -50,9 +50,9 @@
    1
   ],
   "probs": [
-   0.3983,
-   0.2516,
-   0.3502
+   0.3978,
+   0.2518,
+   0.3504
   ]
  },
  "strengths": [
@@ -66,7 +66,7 @@
   {
    "key": "xg_setplay_pg",
    "label": "xG nach Standards pro Spiel",
-   "value": 0.6136,
+   "value": 0.6164,
    "fmt": "dec2",
    "rank": 1
   },
@@ -82,7 +82,7 @@
   {
    "key": "against_minus_xga",
    "label": "Gegentore minus zugelassene xG",
-   "value": 6.16,
+   "value": 6.18,
    "fmt": "signed1",
    "rank": 18
   },
@@ -103,7 +103,7 @@
   {
    "key": "points_minus_xpoints",
    "label": "Punkte minus xPunkte",
-   "value": -4.4878,
+   "value": -4.5162,
    "fmt": "signed1",
    "rank": 17
   }
@@ -116,7 +116,7 @@
     {
      "key": "xga_setplay_pg",
      "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.595,
+     "value": 0.5936,
      "fmt": "dec2",
      "rank": 16
     }
@@ -131,7 +131,7 @@
     {
      "key": "xga_setplay_pg",
      "label": "Zugelassene xG nach Standards pro Spiel",
-     "value": 0.595,
+     "value": 0.5936,
      "fmt": "dec2",
      "rank": 16
     }
@@ -157,7 +157,7 @@
     {
      "key": "xg_setplay_pg",
      "label": "xG nach Standards pro Spiel",
-     "value": 0.6136,
+     "value": 0.6164,
      "fmt": "dec2",
      "rank": 1
     }
@@ -218,10 +218,10 @@
  "scoring": {
   "situations": {
    "Spielaufbau": {
-    "goals": 17,
-    "xg": 12.89,
-    "shots": 122,
-    "share": 0.654
+    "goals": 16,
+    "xg": 12.85,
+    "shots": 121,
+    "share": 0.615
    },
    "Konter": {
     "goals": 1,
@@ -230,10 +230,10 @@
     "share": 0.038
    },
    "Standard": {
-    "goals": 8,
-    "xg": 9.0,
-    "shots": 75,
-    "share": 0.308
+    "goals": 9,
+    "xg": 9.04,
+    "shots": 76,
+    "share": 0.346
    },
    "Elfmeter": {
     "goals": 0,
@@ -294,20 +294,20 @@
   "situations": {
    "Spielaufbau": {
     "goals": 17,
-    "xg": 9.31,
-    "shots": 98,
+    "xg": 9.25,
+    "shots": 97,
     "share": 0.567
    },
    "Konter": {
     "goals": 1,
-    "xg": 3.12,
-    "shots": 26,
+    "xg": 3.18,
+    "shots": 27,
     "share": 0.033
    },
    "Standard": {
     "goals": 9,
-    "xg": 8.75,
-    "shots": 77,
+    "xg": 8.68,
+    "shots": 76,
     "share": 0.3
    },
    "Elfmeter": {
@@ -342,14 +342,14 @@
    {
     "key": "xga_pg",
     "label": "Zugelassene xG pro Spiel",
-    "value": 1.7029,
+    "value": 1.7014,
     "fmt": "dec2",
     "rank": 7
    },
    {
     "key": "shots_against_pg",
     "label": "Zugelassene Schüsse pro Spiel",
-    "value": 14.6429,
+    "value": 14.5714,
     "fmt": "dec1",
     "rank": 5
    },
@@ -374,14 +374,14 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.6136,
+    "value": 0.6164,
     "fmt": "dec2",
     "rank": 1
    },
    {
     "key": "xga_setplay_pg",
     "label": "Zugelassene xG nach Standards pro Spiel",
-    "value": 0.595,
+    "value": 0.5936,
     "fmt": "dec2",
     "rank": 16
    },
@@ -393,7 +393,7 @@
     "rank": 6
    }
   ],
-  "goals_for": 8,
+  "goals_for": 9,
   "goals_against": 9,
   "corners_against": 4.71
  },
@@ -616,6 +616,278 @@
    3,
    4
   ]
+ },
+ "trends": {
+  "rows": [
+   {
+    "md": 1,
+    "opp": "SCP",
+    "gk_long_share": 0.4,
+    "gk_passes": 25,
+    "team_long_share": 0.091,
+    "own_half_share": 0.347,
+    "press": 6.917,
+    "zones": {
+     "left": 29,
+     "center": 32,
+     "right": 39
+    },
+    "formation": "3-1-4-2"
+   },
+   {
+    "md": 2,
+    "opp": "HSV",
+    "gk_long_share": 0.909,
+    "gk_passes": 33,
+    "team_long_share": 0.171,
+    "own_half_share": 0.354,
+    "press": 4.674,
+    "zones": {
+     "left": 29,
+     "center": 34,
+     "right": 37
+    },
+    "formation": "3-5-2"
+   },
+   {
+    "md": 3,
+    "opp": "SGE",
+    "gk_long_share": 0.485,
+    "gk_passes": 33,
+    "team_long_share": 0.107,
+    "own_half_share": 0.366,
+    "press": 4.021,
+    "zones": {
+     "left": 29,
+     "center": 30,
+     "right": 41
+    },
+    "formation": "3-1-4-2"
+   },
+   {
+    "md": 4,
+    "opp": "BMG",
+    "gk_long_share": 0.429,
+    "gk_passes": 28,
+    "team_long_share": 0.085,
+    "own_half_share": 0.365,
+    "press": 5.439,
+    "zones": {
+     "left": 30,
+     "center": 29,
+     "right": 41
+    },
+    "formation": "3-5-2"
+   },
+   {
+    "md": 5,
+    "opp": "B04",
+    "gk_long_share": 0.27,
+    "gk_passes": 37,
+    "team_long_share": 0.09,
+    "own_half_share": 0.397,
+    "press": 5.119,
+    "zones": {
+     "left": 31,
+     "center": 29,
+     "right": 40
+    },
+    "formation": "3-5-2"
+   },
+   {
+    "md": 6,
+    "opp": "S04",
+    "gk_long_share": 0.703,
+    "gk_passes": 37,
+    "team_long_share": 0.172,
+    "own_half_share": 0.426,
+    "press": 3.024,
+    "zones": {
+     "left": 42,
+     "center": 27,
+     "right": 31
+    },
+    "formation": "3-5-2"
+   },
+   {
+    "md": 7,
+    "opp": "SVW",
+    "gk_long_share": 0.286,
+    "gk_passes": 14,
+    "team_long_share": 0.064,
+    "own_half_share": 0.218,
+    "press": 8.806,
+    "zones": {
+     "left": 30,
+     "center": 32,
+     "right": 38
+    },
+    "formation": "3-5-2"
+   },
+   {
+    "md": 8,
+    "opp": "SVE",
+    "gk_long_share": 0.714,
+    "gk_passes": 28,
+    "team_long_share": 0.17,
+    "own_half_share": 0.378,
+    "press": 4.622,
+    "zones": {
+     "left": 37,
+     "center": 22,
+     "right": 41
+    },
+    "formation": "3-5-2"
+   },
+   {
+    "md": 9,
+    "opp": "FCB",
+    "gk_long_share": 0.935,
+    "gk_passes": 46,
+    "team_long_share": 0.21,
+    "own_half_share": 0.302,
+    "press": 6.18,
+    "zones": {
+     "left": 40,
+     "center": 25,
+     "right": 35
+    },
+    "formation": "3-5-2"
+   },
+   {
+    "md": 10,
+    "opp": "FCA",
+    "gk_long_share": 0.5,
+    "gk_passes": 40,
+    "team_long_share": 0.118,
+    "own_half_share": 0.431,
+    "press": 5.575,
+    "zones": {
+     "left": 29,
+     "center": 28,
+     "right": 43
+    },
+    "formation": "3-1-4-2"
+   },
+   {
+    "md": 11,
+    "opp": "FCU",
+    "gk_long_share": 0.641,
+    "gk_passes": 39,
+    "team_long_share": 0.151,
+    "own_half_share": 0.33,
+    "press": 4.857,
+    "zones": {
+     "left": 26,
+     "center": 32,
+     "right": 42
+    },
+    "formation": "3-5-2"
+   },
+   {
+    "md": 12,
+    "opp": "RBL",
+    "gk_long_share": 0.75,
+    "gk_passes": 36,
+    "team_long_share": 0.192,
+    "own_half_share": 0.33,
+    "press": 4.78,
+    "zones": {
+     "left": 28,
+     "center": 26,
+     "right": 46
+    },
+    "formation": "3-1-4-2"
+   },
+   {
+    "md": 13,
+    "opp": "SCF",
+    "gk_long_share": 0.656,
+    "gk_passes": 32,
+    "team_long_share": 0.134,
+    "own_half_share": 0.357,
+    "press": 9.091,
+    "zones": {
+     "left": 36,
+     "center": 26,
+     "right": 38
+    },
+    "formation": "3-5-2"
+   },
+   {
+    "md": 14,
+    "opp": "KOE",
+    "gk_long_share": 0.636,
+    "gk_passes": 33,
+    "team_long_share": 0.123,
+    "own_half_share": 0.349,
+    "press": 7.5,
+    "zones": {
+     "left": 33,
+     "center": 29,
+     "right": 38
+    },
+    "formation": "3-5-2"
+   }
+  ],
+  "items": [
+   {
+    "key": "gk_long_share",
+    "label": "Lange Bälle des Torwarts",
+    "before": 0.57,
+    "after": 0.681,
+    "fmt": "pct",
+    "text": "Der Torwart schlägt zuletzt deutlich öfter lang."
+   },
+   {
+    "key": "team_long_share",
+    "label": "Anteil langer Bälle (Team)",
+    "before": 0.13,
+    "after": 0.149,
+    "fmt": "pct"
+   },
+   {
+    "key": "own_half_share",
+    "label": "Pässe in der eigenen Hälfte",
+    "before": 0.356,
+    "after": 0.345,
+    "fmt": "pct"
+   },
+   {
+    "key": "press",
+    "label": "Gegnerische Pässe pro Defensivaktion",
+    "before": 5.38,
+    "after": 7.12,
+    "fmt": "dec1",
+    "text": "Presst zuletzt deutlich weniger: Der Gegner darf in seiner Hälfte länger passen."
+   }
+  ],
+  "recent_md": [
+   12,
+   13,
+   14
+  ],
+  "zones": {
+   "before": {
+    "left": 32.0,
+    "center": 29.1,
+    "right": 38.9
+   },
+   "after": {
+    "left": 32.3,
+    "center": 27.0,
+    "right": 40.7
+   }
+  },
+  "formation": {
+   "before": "3-5-2",
+   "recent": [
+    "3-1-4-2",
+    "3-5-2",
+    "3-5-2"
+   ],
+   "changed": false
+  }
  },
  "season": 2026
 }

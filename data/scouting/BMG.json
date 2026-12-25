@@ -52,9 +52,9 @@
    1
   ],
   "probs": [
-   0.3995,
-   0.2326,
-   0.368
+   0.4,
+   0.2318,
+   0.3682
   ]
  },
  "strengths": [],
@@ -229,7 +229,7 @@
    {
     "key": "field_tilt",
     "label": "Field Tilt",
-    "value": 0.4262,
+    "value": 0.4257,
     "fmt": "pct",
     "rank": 14
    }
@@ -244,7 +244,7 @@
   "situations": {
    "Spielaufbau": {
     "goals": 10,
-    "xg": 13.67,
+    "xg": 13.69,
     "shots": 129,
     "share": 0.526
    },
@@ -288,7 +288,7 @@
    {
     "key": "xg_pg",
     "label": "xG pro Spiel",
-    "value": 1.6371,
+    "value": 1.6457,
     "fmt": "dec2",
     "rank": 12
    },
@@ -302,14 +302,14 @@
    {
     "key": "xg_per_shot",
     "label": "xG pro Schuss",
-    "value": 0.1051,
+    "value": 0.1057,
     "fmt": "dec2",
     "rank": 14
    },
    {
     "key": "goals_minus_xg",
     "label": "Tore minus xG",
-    "value": -3.92,
+    "value": -4.04,
     "fmt": "signed1",
     "rank": 15
    }
@@ -399,7 +399,7 @@
    {
     "key": "xg_setplay_pg",
     "label": "xG nach Standards pro Spiel",
-    "value": 0.3179,
+    "value": 0.3214,
     "fmt": "dec2",
     "rank": 15
    },
@@ -430,7 +430,7 @@
    "minutes": 637,
    "goals": 2,
    "assists": 0,
-   "rating": 6.88,
+   "rating": 6.89,
    "xg90": 0.34,
    "xa90": 0.22,
    "why": [
@@ -461,7 +461,7 @@
    "goals": 2,
    "assists": 2,
    "rating": 7.0,
-   "xg90": 0.14,
+   "xg90": 0.15,
    "xa90": 0.24,
    "why": [
     "Gelbe Karten (100. Perzentil)",
@@ -475,7 +475,7 @@
    "minutes": 839,
    "goals": 2,
    "assists": 1,
-   "rating": 7.36,
+   "rating": 7.37,
    "xg90": 0.21,
    "xa90": 0.16,
    "why": [
@@ -503,7 +503,7 @@
   "Mittelfeld": {
    "id": 764507,
    "name": "Florian Neuhaus",
-   "rating": 7.36,
+   "rating": 7.37,
    "minutes": 839
   },
   "Abwehr": {
@@ -647,6 +647,279 @@
    4,
    16
   ]
+ },
+ "trends": {
+  "rows": [
+   {
+    "md": 1,
+    "opp": "RBL",
+    "gk_long_share": 0.368,
+    "gk_passes": 38,
+    "team_long_share": 0.098,
+    "own_half_share": 0.556,
+    "press": 5.351,
+    "zones": {
+     "left": 47,
+     "center": 24,
+     "right": 29
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 2,
+    "opp": "SVE",
+    "gk_long_share": 0.484,
+    "gk_passes": 31,
+    "team_long_share": 0.128,
+    "own_half_share": 0.385,
+    "press": 3.898,
+    "zones": {
+     "left": 36,
+     "center": 27,
+     "right": 37
+    },
+    "formation": "4-2-3-1"
+   },
+   {
+    "md": 3,
+    "opp": "SCF",
+    "gk_long_share": 0.722,
+    "gk_passes": 36,
+    "team_long_share": 0.158,
+    "own_half_share": 0.441,
+    "press": 7.25,
+    "zones": {
+     "left": 39,
+     "center": 29,
+     "right": 32
+    },
+    "formation": "4-4-2"
+   },
+   {
+    "md": 4,
+    "opp": "M05",
+    "gk_long_share": 0.583,
+    "gk_passes": 24,
+    "team_long_share": 0.134,
+    "own_half_share": 0.525,
+    "press": 4.757,
+    "zones": {
+     "left": 38,
+     "center": 32,
+     "right": 30
+    },
+    "formation": "3-4-2-1"
+   },
+   {
+    "md": 5,
+    "opp": "KOE",
+    "gk_long_share": 0.571,
+    "gk_passes": 35,
+    "team_long_share": 0.113,
+    "own_half_share": 0.377,
+    "press": 6.133,
+    "zones": {
+     "left": 38,
+     "center": 26,
+     "right": 36
+    },
+    "formation": "3-4-2-1"
+   },
+   {
+    "md": 6,
+    "opp": "TSG",
+    "gk_long_share": 0.385,
+    "gk_passes": 39,
+    "team_long_share": 0.159,
+    "own_half_share": 0.491,
+    "press": 4.0,
+    "zones": {
+     "left": 42,
+     "center": 27,
+     "right": 31
+    },
+    "formation": "4-4-2"
+   },
+   {
+    "md": 7,
+    "opp": "VFB",
+    "gk_long_share": 0.784,
+    "gk_passes": 37,
+    "team_long_share": 0.201,
+    "own_half_share": 0.382,
+    "press": 6.786,
+    "zones": {
+     "left": 38,
+     "center": 33,
+     "right": 29
+    },
+    "formation": "3-4-2-1"
+   },
+   {
+    "md": 8,
+    "opp": "SCP",
+    "gk_long_share": 0.576,
+    "gk_passes": 33,
+    "team_long_share": 0.156,
+    "own_half_share": 0.501,
+    "press": 7.091,
+    "zones": {
+     "left": 44,
+     "center": 26,
+     "right": 30
+    },
+    "formation": "3-4-2-1"
+   },
+   {
+    "md": 9,
+    "opp": "HSV",
+    "gk_long_share": 0.561,
+    "gk_passes": 41,
+    "team_long_share": 0.169,
+    "own_half_share": 0.414,
+    "press": 6.237,
+    "zones": {
+     "left": 36,
+     "center": 31,
+     "right": 33
+    },
+    "formation": "3-4-2-1"
+   },
+   {
+    "md": 10,
+    "opp": "BVB",
+    "gk_long_share": 0.62,
+    "gk_passes": 50,
+    "team_long_share": 0.165,
+    "own_half_share": 0.552,
+    "press": 3.857,
+    "zones": {
+     "left": 27,
+     "center": 32,
+     "right": 41
+    },
+    "formation": "3-4-2-1"
+   },
+   {
+    "md": 11,
+    "opp": "SVW",
+    "gk_long_share": 0.6,
+    "gk_passes": 35,
+    "team_long_share": 0.127,
+    "own_half_share": 0.375,
+    "press": 8.188,
+    "zones": {
+     "left": 32,
+     "center": 24,
+     "right": 44
+    },
+    "formation": "3-4-2-1"
+   },
+   {
+    "md": 12,
+    "opp": "B04",
+    "gk_long_share": 0.794,
+    "gk_passes": 34,
+    "team_long_share": 0.205,
+    "own_half_share": 0.348,
+    "press": 5.829,
+    "zones": {
+     "left": 31,
+     "center": 27,
+     "right": 42
+    },
+    "formation": "3-4-2-1"
+   },
+   {
+    "md": 13,
+    "opp": "SGE",
+    "gk_long_share": 0.708,
+    "gk_passes": 24,
+    "team_long_share": 0.211,
+    "own_half_share": 0.289,
+    "press": 4.152,
+    "zones": {
+     "left": 35,
+     "center": 23,
+     "right": 42
+    },
+    "formation": "3-4-2-1"
+   },
+   {
+    "md": 14,
+    "opp": "S04",
+    "gk_long_share": 0.51,
+    "gk_passes": 49,
+    "team_long_share": 0.133,
+    "own_half_share": 0.483,
+    "press": 3.205,
+    "zones": {
+     "left": 37,
+     "center": 34,
+     "right": 29
+    },
+    "formation": "3-4-2-1"
+   }
+  ],
+  "items": [
+   {
+    "key": "gk_long_share",
+    "label": "Lange Bälle des Torwarts",
+    "before": 0.569,
+    "after": 0.671,
+    "fmt": "pct",
+    "text": "Der Torwart schlägt zuletzt deutlich öfter lang."
+   },
+   {
+    "key": "team_long_share",
+    "label": "Anteil langer Bälle (Team)",
+    "before": 0.146,
+    "after": 0.183,
+    "fmt": "pct"
+   },
+   {
+    "key": "own_half_share",
+    "label": "Pässe in der eigenen Hälfte",
+    "before": 0.454,
+    "after": 0.373,
+    "fmt": "pct",
+    "text": "Zuletzt schneller in die gegnerische Hälfte."
+   },
+   {
+    "key": "press",
+    "label": "Gegnerische Pässe pro Defensivaktion",
+    "before": 5.78,
+    "after": 4.4,
+    "fmt": "dec1",
+    "text": "Presst zuletzt deutlich intensiver: Der Gegner kommt in seiner Hälfte weniger zum Passen."
+   }
+  ],
+  "recent_md": [
+   12,
+   13,
+   14
+  ],
+  "zones": {
+   "before": {
+    "left": 37.9,
+    "center": 28.3,
+    "right": 33.8
+   },
+   "after": {
+    "left": 34.3,
+    "center": 28.0,
+    "right": 37.7
+   }
+  },
+  "formation": {
+   "before": "3-4-2-1",
+   "recent": [
+    "3-4-2-1",
+    "3-4-2-1",
+    "3-4-2-1"
+   ],
+   "changed": false
+  }
  },
  "season": 2026
 }
