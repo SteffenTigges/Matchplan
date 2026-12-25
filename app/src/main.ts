@@ -7,6 +7,7 @@ import { renderMatch, renderMatchday } from "./views/spiele";
 import { renderStatus, type ProbeReport } from "./views/status";
 import { renderTable, renderTeam } from "./views/teams";
 import { renderMetricRanking, renderTeamStats } from "./views/teamstats";
+import { renderTrendBoard } from "./views/trendboard";
 import { renderAllResults, renderModelCheck } from "./views/prognose";
 import { fetchLive, fetchOldb, mergeOldb } from "./liveapi";
 import { isLive, renderEvents, renderLiveHead, renderPlayerTable, renderXgTimeline } from "./views/live";
@@ -170,8 +171,8 @@ async function viewFor(route: Route): Promise<string> {
   header(t?.short ?? route.key, "Teamprofil", "#teams");
   if (!t) return NO_DATA;
   const [mds, lineups, ts, idx, model] = await Promise.all([allMatchdays(), loadJson<Lineups>("lineups/current.json"), loadJson<TeamStats>("teamstats.json"), loadJson<PlayerIndex>("players.json"), loadJson<ModelCheck>("model.json")]);
-  const links = await loadJson<PlayerLinks>("player_links.json");
-  return renderTeam(route.key, season, table?.rows ?? [], mds.flatMap((d) => d.matches), lineups, (ts ? renderTeamStats(route.key, ts) : "") + (idx ? renderSquad(idx.players, route.key) : ""), model?.elo?.[route.key] ?? null, links);
+  const [links, scout] = await Promise.all([loadJson<PlayerLinks>("player_links.json"), loadJson<ScoutReport>(`scouting/${route.key}.json`)]);
+  return renderTeam(route.key, season, table?.rows ?? [], mds.flatMap((d) => d.matches), lineups, renderTrendBoard(scout?.trends, t) + (ts ? renderTeamStats(route.key, ts) : "") + (idx ? renderSquad(idx.players, route.key) : ""), model?.elo?.[route.key] ?? null, links);
 }
 
 let liveOnPage = false;

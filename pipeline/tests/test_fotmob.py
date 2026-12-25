@@ -91,7 +91,7 @@ def test_incomplete_zones_are_dropped():
 
 def test_match_has_player_ids():
     m = parse_match(load("fotmob_match.json"))
-    assert m["v"] == 5
+    assert m["v"] == 6
     assert m["lineups"]["home"]["players"][0]["id"] == 178778
     assert all(isinstance(p["id"], int) for p in m["players"])
 
@@ -145,3 +145,12 @@ def test_live_minute_is_cleaned():
     from matchplan_data.fotmob import parse_status
     st = parse_status(_ev_page([], {"started": True, "liveTime": {"short": "25‎’‎"}}))
     assert st["minute"] == "25'"
+
+
+def test_player_pass_totals():
+    from matchplan_data.fotmob import parse_match
+    nd = {"props": {"pageProps": {"general": {"matchId": "1"}, "content": {"playerStats": {"5": {"id": 5, "teamId": 8722, "name": "Zieler", "isGoalkeeper": True, "stats": [
+        {"stats": {"a": {"key": "accurate_passes", "stat": {"value": 18, "total": 20}}, "b": {"key": "long_balls_accurate", "stat": {"value": 4, "total": 6}},
+                   "c": {"key": "player_throws", "stat": {"value": 7}}}}]}}}}}}
+    p = parse_match(nd)["players"][0]
+    assert (p["passes_acc"], p["passes_tot"], p["long_acc"], p["long_tot"], p["throws"]) == (18, 20, 4, 6, 7)

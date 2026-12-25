@@ -139,6 +139,7 @@ export interface ScoutReport {
   lines: Partial<Record<"Abwehr" | "Mittelfeld" | "Angriff", { id: number; name: string; rating: number; minutes: number }>>;
   load: { id: number; name: string; minutes: number; full: boolean }[];
   absences: { name: string; kind: string; note: string }[];
+  trends?: Trends;
   reaction: {
     ht_lead: { games: number; points: number }; ht_draw: { games: number; points: number }; ht_trail: { games: number; points: number };
     points_from_behind: number; points_dropped: number; late_for: number; late_against: number; goals_for: number; goals_against: number;
@@ -166,3 +167,12 @@ export interface Referees {
 
 // --- Spieler-Verknüpfung (data/player_links.json) ---
 export interface PlayerLinks { li: Record<string, number>; names: Record<string, Record<string, number>> }
+
+// --- Trends (scouting/<team>.json → trends) ---
+export interface TrendItem { key: string; label: string; before: number | string; after: number | string; fmt: "pct" | "dec1" | "text"; text?: string }
+export interface Trends {
+  rows: { md: number; opp: string; gk_long_share: number | null; team_long_share: number | null; own_half_share: number | null; press: number | null; formation: string | null }[];
+  items: TrendItem[]; recent_md: number[]; note?: string;
+  zones?: { before: Record<"left" | "center" | "right", number>; after: Record<"left" | "center" | "right", number> };
+  formation?: { before: string; recent: string[]; changed: boolean };
+}
