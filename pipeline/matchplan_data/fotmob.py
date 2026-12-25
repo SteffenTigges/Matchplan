@@ -9,7 +9,7 @@ from .teams import team_by_fotmob
 
 BASE = "https://www.fotmob.com"
 LEAGUE_URL = f"{BASE}/leagues/54/fixtures/bundesliga"
-FORMAT_VERSION = 5  # erhöhen, wenn gespeicherte Spieldateien neu geladen werden müssen
+FORMAT_VERSION = 6  # erhöhen, wenn gespeicherte Spieldateien neu geladen werden müssen
 
 _NEXT = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 _COUNT_PCT = re.compile(r"^\s*(-?\d+(?:\.\d+)?)\s*\((\d+(?:\.\d+)?)%\)\s*$")
@@ -28,8 +28,10 @@ PLAYER_STATS = {
     "expected_assists": "xa", "total_shots": "shots", "chances_created": "key_passes", "touches_opp_box": "touches_box",
     "matchstats.headers.tackles": "tackles", "interceptions": "interceptions", "recoveries": "recoveries",
     "duel_won": "duels_won", "duel_lost": "duels_lost", "passes_into_final_third": "final_third_passes",
-    "dribbles_succeeded": "dribbles", "touches": "touches",
+    "dribbles_succeeded": "dribbles", "touches": "touches", "player_throws": "throws", "line_breaking_passes": "line_breaking",
 }
+# Werte mit „angekommen von gesamt“ (z. B. lange Bälle 4/6): beides speichern
+PLAYER_TOTALS = {"accurate_passes": ("passes_acc", "passes_tot"), "long_balls_accurate": ("long_acc", "long_tot")}
 
 
 def next_data(html: str) -> dict | None:
@@ -220,6 +222,10 @@ def parse_match(data: dict) -> dict:
                 field = PLAYER_STATS.get(s.get("key"))
                 if field and field not in row:
                     row[field] = _num((s.get("stat") or {}).get("value"))
+                pair = PLAYER_TOTALS.get(s.get("key"))
+                if pair and pair[0] not in row:
+                    row[pair[0]] = _num((s.get("stat") or {}).get("value"))
+                    row[pair[1]] = _num((s.get("stat") or {}).get("total"))
         players.append(row)
 
     return {"v": FORMAT_VERSION, "fm_id": int(pp.get("general", {}).get("matchId") or 0), "stats": stats, "shots": shots,

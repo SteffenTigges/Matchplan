@@ -5,6 +5,8 @@ from __future__ import annotations
 from collections import Counter, defaultdict
 from typing import Callable
 
+from .trends import build_trends, match_row
+
 SITUATIONS = {"RegularPlay": "Spielaufbau", "FastBreak": "Konter", "SetPiece": "Standard", "FromCorner": "Standard",
               "FreeKick": "Standard", "ThrowInSetPiece": "Standard", "IndividualPlay": "Spielaufbau", "Penalty": "Elfmeter"}
 GROUPS = ["Spielaufbau", "Konter", "Standard", "Elfmeter"]
@@ -301,4 +303,5 @@ def build_report(team: str, games: list[dict], fm_by_id: dict, ts: dict, index_r
         "load": last_load(pairs, team),
         "absences": (lineup or {}).get("missing") or [],
         "reaction": react,
+        "trends": build_trends([match_row(m, fm, team) for m, fm in pairs]),
     }
