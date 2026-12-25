@@ -283,7 +283,7 @@ def _update_players(out: Path, get: Callable[[str], str], now: datetime, at: str
                                         f"{sum(1 for v in sim.values() if v.get('same_age'))} mit Vergleich im selben Alter ({len(models)} Vorbilder)"}
     except Exception as e:
         status["vergleiche"] = {"ok": False, "at": at, "error": f"{type(e).__name__}: {e}"}
-    status["fotmob_players"] = {"ok": len(errors) < max(1, len(due[:PLAYER_CAP])) or not due, "at": at,
+    status["fotmob_players"] = {"ok": len(errors) <= max(2, len(due[:PLAYER_CAP]) // 20), "at": at,  # einzelne leere Profilseiten sind kein Ausfall
                                 "error": "; ".join(errors[:5]) + (f" (+{len(errors) - 5})" if len(errors) > 5 else "") or None,
                                 "note": f"{fresh} von {len(seen)} Profilen aktuell"}
 
