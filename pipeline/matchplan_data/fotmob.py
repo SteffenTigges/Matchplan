@@ -309,6 +309,8 @@ def _career(entries: list[dict]) -> list[dict]:
 
 
 def parse_player(data: dict) -> dict:
+    if not ((data.get("props") or {}).get("pageProps") or {}).get("data"):
+        raise RuntimeError("Profilseite ohne Spielerdaten")
     d = data["props"]["pageProps"]["data"]
     pt = d.get("primaryTeam") or {}
     team = _key(pt.get("teamId"))
