@@ -50,8 +50,8 @@
    "group": "Torwartspiel",
    "key": "goals_prevented",
    "title": "Verhinderte Tore",
-   "value": -0.76,
-   "per90": -0.7605,
+   "value": -0.83,
+   "per90": -0.8317000000000002,
    "pct": 3.4482758620689653,
    "fmt": "fraction"
   },
@@ -179,7 +179,7 @@
    {
     "key": "keeper_sweeper_actions",
     "title": "Sweeper actions",
-    "value": 0.22
+    "value": 0.19
    },
    {
     "key": "goals_conceded",
@@ -199,23 +199,31 @@
    {
     "key": "clean_sheet",
     "title": "Clean sheets",
-    "value": 0.11
+    "value": 0.1
    },
    {
     "key": "long_ball_succeeeded_accuracy",
     "title": "Long ball percentage",
-    "value": 0.19
+    "value": 0.16
    }
   ]
  },
  "seasons": [
   {
    "season": "2026/2027",
-   "apps": 1,
+   "apps": 2,
    "goals": 0,
    "assists": 0,
-   "rating": 7.04,
+   "rating": 6.28,
    "competitions": [
+    {
+     "league": "Bundesliga",
+     "league_id": 54,
+     "apps": 1,
+     "goals": 0,
+     "assists": 0,
+     "rating": 5.53
+    },
     {
      "league": "DFB Pokal",
      "league_id": 209,
@@ -300,7 +308,7 @@
     "team": "Eintracht Frankfurt",
     "start": "2023-08-29",
     "end": null,
-    "apps": 31,
+    "apps": 32,
     "goals": 0,
     "kind": null
    },
@@ -344,5 +352,5 @@
   }
  ],
  "v": 2,
- "fetched_at": "2026-12-19T16:35:26+00:00"
+ "fetched_at": "2026-12-26T20:07:07+00:00"
 }
