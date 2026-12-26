@@ -42,9 +42,9 @@
    "group": "Abschluss",
    "key": "expected_goals",
    "title": "xG",
-   "value": 1.3,
-   "per90": 0.3171277173913044,
-   "pct": 33.33333333333333,
+   "value": 1.41,
+   "per90": 0.29402771362586616,
+   "pct": 25.49019607843137,
    "fmt": "fraction"
   },
   {
@@ -52,26 +52,26 @@
    "key": "expected_goals_on_target",
    "title": "xGOT",
    "value": 0.62,
-   "per90": 0.15224184782608696,
-   "pct": 11.76470588235294,
+   "per90": 0.12938799076212473,
+   "pct": 7.8431372549019605,
    "fmt": "fraction"
   },
   {
    "group": "Abschluss",
    "key": "non_penalty_xg",
    "title": "xG ohne Elfmeter",
-   "value": 1.3,
-   "per90": 0.3171277173913044,
-   "pct": 35.294117647058826,
+   "value": 1.41,
+   "per90": 0.29402771362586616,
+   "pct": 29.411764705882355,
    "fmt": "fraction"
   },
   {
    "group": "Abschluss",
    "key": "shots",
    "title": "Schüsse",
-   "value": 10,
-   "per90": 2.4456521739130435,
-   "pct": 31.372549019607842,
+   "value": 12,
+   "per90": 2.4942263279445727,
+   "pct": 33.33333333333333,
    "fmt": "number"
   },
   {
@@ -79,17 +79,17 @@
    "key": "ShotsOnTarget",
    "title": "Schüsse aufs Tor",
    "value": 3,
-   "per90": 0.733695652173913,
-   "pct": 21.568627450980394,
+   "per90": 0.6235565819861432,
+   "pct": 15.686274509803921,
    "fmt": "number"
   },
   {
    "group": "Abschluss",
    "key": "headed_shots",
    "title": "Kopfballschüsse",
-   "value": 3,
-   "per90": 0.733695652173913,
-   "pct": 58.82352941176471,
+   "value": 4,
+   "per90": 0.8314087759815242,
+   "pct": 60.78431372549019,
    "fmt": "number"
   },
   {
@@ -105,27 +105,27 @@
    "group": "Passspiel",
    "key": "expected_assists",
    "title": "xA",
-   "value": 0.14,
-   "per90": 0.03396086902173913,
-   "pct": 7.8431372549019605,
+   "value": 0.34,
+   "per90": 0.0707300688221709,
+   "pct": 25.49019607843137,
    "fmt": "fraction"
   },
   {
    "group": "Passspiel",
    "key": "successful_passes",
    "title": "Angekommene Pässe",
-   "value": 94,
-   "per90": 22.98913043478261,
-   "pct": 92.15686274509804,
+   "value": 103,
+   "per90": 21.40877598152425,
+   "pct": 88.23529411764706,
    "fmt": "number"
   },
   {
    "group": "Passspiel",
    "key": "successful_passes_accuracy",
    "title": "Passquote",
-   "value": 72.9,
-   "per90": 72.86821705426357,
-   "pct": 58.82352941176471,
+   "value": 73.0,
+   "per90": 73.04964539007092,
+   "pct": 56.86274509803921,
    "fmt": "percent"
   },
   {
@@ -133,7 +133,7 @@
    "key": "long_balls_accurate",
    "title": "Lange Bälle angekommen",
    "value": 6,
-   "per90": 1.467391304347826,
+   "per90": 1.2471131639722863,
    "pct": 92.15686274509804,
    "fmt": "number"
   },
@@ -151,17 +151,26 @@
    "key": "line_breaking_passes",
    "title": "Linien brechende Pässe",
    "value": 15,
-   "per90": 3.6684782608695654,
-   "pct": 82.35294117647058,
+   "per90": 3.1177829099307157,
+   "pct": 78.43137254901961,
    "fmt": "number"
   },
   {
    "group": "Passspiel",
    "key": "chances_created",
    "title": "Torchancen vorbereitet",
-   "value": 3,
-   "per90": 0.733695652173913,
-   "pct": 15.686274509803921,
+   "value": 6,
+   "per90": 1.2471131639722863,
+   "pct": 54.90196078431373,
+   "fmt": "number"
+  },
+  {
+   "group": "Passspiel",
+   "key": "big_chance_created_team_title",
+   "title": "Großchancen vorbereitet",
+   "value": 1,
+   "per90": 0.20785219399538105,
+   "pct": 52.94117647058824,
    "fmt": "number"
   },
   {
@@ -169,25 +178,25 @@
    "key": "dribbles_succeeded",
    "title": "Erfolgreiche Dribblings",
    "value": 3,
-   "per90": 0.733695652173913,
-   "pct": 52.94117647058824,
+   "per90": 0.6235565819861432,
+   "pct": 41.17647058823529,
    "fmt": "number"
   },
   {
    "group": "Ballbesitz & Dribbling",
    "key": "won_contest_subtitle",
    "title": "Dribbling-Quote",
-   "value": 42.9,
-   "per90": 42.857142857142854,
-   "pct": 43.13725490196079,
+   "value": 37.5,
+   "per90": 37.5,
+   "pct": 23.52941176470588,
    "fmt": "percent"
   },
   {
    "group": "Ballbesitz & Dribbling",
    "key": "duel_won",
    "title": "Zweikämpfe gewonnen",
-   "value": 36,
-   "per90": 8.804347826086957,
+   "value": 40,
+   "per90": 8.314087759815243,
    "pct": 86.27450980392157,
    "fmt": "number"
   },
@@ -195,17 +204,17 @@
    "group": "Ballbesitz & Dribbling",
    "key": "duel_won_percent",
    "title": "Zweikampfquote",
-   "value": 58.1,
-   "per90": 58.064516129032256,
-   "pct": 100,
+   "value": 54.1,
+   "per90": 54.054054054054056,
+   "pct": 92.15686274509804,
    "fmt": "percent"
   },
   {
    "group": "Ballbesitz & Dribbling",
    "key": "aerials_won",
    "title": "Luftzweikämpfe gewonnen",
-   "value": 19,
-   "per90": 4.646739130434782,
+   "value": 22,
+   "per90": 4.572748267898383,
    "pct": 86.27450980392157,
    "fmt": "number"
   },
@@ -213,8 +222,8 @@
    "group": "Ballbesitz & Dribbling",
    "key": "aerials_won_percent",
    "title": "Luftzweikampfquote",
-   "value": 63.3,
-   "per90": 63.333333333333336,
+   "value": 61.1,
+   "per90": 61.111111111111114,
    "pct": 94.11764705882352,
    "fmt": "percent"
   },
@@ -222,18 +231,18 @@
    "group": "Ballbesitz & Dribbling",
    "key": "touches",
    "title": "Ballkontakte",
-   "value": 206,
-   "per90": 50.3804347826087,
-   "pct": 90.19607843137256,
+   "value": 232,
+   "per90": 48.22170900692841,
+   "pct": 86.27450980392157,
    "fmt": "number"
   },
   {
    "group": "Ballbesitz & Dribbling",
    "key": "touches_opp_box",
    "title": "Ballaktionen im gegn. Strafraum",
-   "value": 22,
-   "per90": 5.380434782608696,
-   "pct": 43.13725490196079,
+   "value": 28,
+   "per90": 5.81986143187067,
+   "pct": 58.82352941176471,
    "fmt": "number"
   },
   {
@@ -241,8 +250,8 @@
    "key": "dispossessed",
    "title": "Ballverluste im Zweikampf",
    "value": 3,
-   "per90": 0.733695652173913,
-   "pct": 80.3921568627451,
+   "per90": 0.6235565819861432,
+   "pct": 84.31372549019608,
    "fmt": "number"
   },
   {
@@ -250,25 +259,25 @@
    "key": "fouls_won",
    "title": "Gefoult worden",
    "value": 6,
-   "per90": 1.467391304347826,
-   "pct": 68.62745098039215,
+   "per90": 1.2471131639722863,
+   "pct": 62.745098039215684,
    "fmt": "number"
   },
   {
    "group": "Defensive",
    "key": "defensive_actions",
    "title": "Defensivaktionen",
-   "value": 16,
-   "per90": 3.9130434782608696,
-   "pct": 80.3921568627451,
+   "value": 22,
+   "per90": 4.572748267898383,
+   "pct": 92.15686274509804,
    "fmt": "number"
   },
   {
    "group": "Defensive",
    "key": "matchstats.headers.tackles",
    "title": "Tacklings",
-   "value": 8,
-   "per90": 1.9565217391304348,
+   "value": 9,
+   "per90": 1.8706697459584294,
    "pct": 90.19607843137256,
    "fmt": "number"
   },
@@ -276,26 +285,35 @@
    "group": "Defensive",
    "key": "interceptions",
    "title": "Abgefangene Bälle",
+   "value": 2,
+   "per90": 0.4157043879907621,
+   "pct": 72.54901960784314,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "blocked_shots",
+   "title": "Geblockte Abschlüsse",
    "value": 1,
-   "per90": 0.24456521739130435,
-   "pct": 45.09803921568628,
+   "per90": 0.20785219399538105,
+   "pct": 70.58823529411765,
    "fmt": "number"
   },
   {
    "group": "Defensive",
    "key": "fouls",
    "title": "Fouls",
-   "value": 8,
-   "per90": 1.9565217391304348,
-   "pct": 19.607843137254903,
+   "value": 11,
+   "per90": 2.2863741339491916,
+   "pct": 9.803921568627452,
    "fmt": "number"
   },
   {
    "group": "Defensive",
    "key": "recoveries",
    "title": "Ballgewinne",
-   "value": 24,
-   "per90": 5.869565217391304,
+   "value": 25,
+   "per90": 5.196304849884527,
    "pct": 94.11764705882352,
    "fmt": "number"
   },
@@ -304,17 +322,26 @@
    "key": "poss_won_att_3rd_team_title",
    "title": "Ballgewinne im Angriffsdrittel",
    "value": 4,
-   "per90": 0.9782608695652174,
-   "pct": 76.47058823529412,
+   "per90": 0.8314087759815242,
+   "pct": 64.70588235294117,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "dribbled_past",
+   "title": "Ausgedribbelt worden",
+   "value": 1,
+   "per90": 0.20785219399538105,
+   "pct": 72.54901960784314,
    "fmt": "number"
   },
   {
    "group": "Defensive",
    "key": "clearances",
    "title": "Klärungen",
-   "value": 7,
-   "per90": 1.7119565217391306,
-   "pct": 74.50980392156863,
+   "value": 10,
+   "per90": 2.0785219399538106,
+   "pct": 82.35294117647058,
    "fmt": "number"
   },
   {
@@ -330,8 +357,8 @@
    "group": "Defensive",
    "key": "goals_conceded_while_on_pitch",
    "title": "Gegentore während auf dem Platz",
-   "value": 7,
-   "per90": 1.7119565217391306,
+   "value": 8,
+   "per90": 1.6628175519630484,
    "pct": 60.78431372549019,
    "fmt": "number"
   },
@@ -339,9 +366,9 @@
    "group": "Defensive",
    "key": "expected_goals_against_while_on_pitch",
    "title": "Zugelassene xG während auf dem Platz",
-   "value": 5.28,
-   "per90": 1.2920625000000001,
-   "pct": 90.19607843137256,
+   "value": 6.48,
+   "per90": 1.3472355658198614,
+   "pct": 88.23529411764706,
    "fmt": "fraction"
   },
   {
@@ -349,8 +376,8 @@
    "key": "yellow_cards",
    "title": "Gelbe Karten",
    "value": 2,
-   "per90": 0.4891304347826087,
-   "pct": 9.803921568627452,
+   "per90": 0.4157043879907621,
+   "pct": 13.725490196078432,
    "fmt": "number"
   },
   {
@@ -369,7 +396,7 @@
    {
     "key": "chances_created",
     "title": "Chances created",
-    "value": 0.34
+    "value": 0.41
    },
    {
     "key": "aerials_won",
@@ -384,35 +411,35 @@
    {
     "key": "goals",
     "title": "Goals",
-    "value": 0.04
+    "value": 0.05
    },
    {
     "key": "shot_attempts",
     "title": "Shot attempts",
-    "value": 0.13
+    "value": 0.12
    },
    {
     "key": "touches",
     "title": "Touches",
-    "value": 0.8
+    "value": 0.82
    }
   ]
  },
  "seasons": [
   {
    "season": "2026/2027",
-   "apps": 20,
+   "apps": 21,
    "goals": 1,
    "assists": 0,
-   "rating": 6.56,
+   "rating": 6.6,
    "competitions": [
     {
      "league": "Bundesliga",
      "league_id": 54,
-     "apps": 12,
+     "apps": 13,
      "goals": 0,
      "assists": 0,
-     "rating": 6.47
+     "rating": 6.53
     },
     {
      "league": "DFB Pokal",
@@ -428,7 +455,7 @@
      "apps": 6,
      "goals": 0,
      "assists": 0,
-     "rating": 6.54
+     "rating": 6.55
     }
    ]
   },
@@ -798,7 +825,7 @@
     "team": "Freiburg",
     "start": "2018-01-01",
     "end": null,
-    "apps": 332,
+    "apps": 333,
     "goals": 50,
     "kind": null
    },
@@ -857,5 +884,5 @@
   }
  ],
  "v": 2,
- "fetched_at": "2026-12-19T14:58:37+00:00"
+ "fetched_at": "2026-12-26T15:41:14+00:00"
 }

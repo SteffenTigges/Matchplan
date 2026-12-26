@@ -23,17 +23,17 @@
    "group": "Torwartspiel",
    "key": "saves",
    "title": "Paraden",
-   "value": 33,
-   "per90": 2.5384615384615383,
-   "pct": 24.137931034482758,
+   "value": 35,
+   "per90": 2.5,
+   "pct": 10.344827586206897,
    "fmt": "number"
   },
   {
    "group": "Torwartspiel",
    "key": "save_percentage",
    "title": "Paradenquote",
-   "value": 63.5,
-   "per90": 63.46153846153846,
+   "value": 63.6,
+   "per90": 63.63636363636363,
    "pct": 34.48275862068966,
    "fmt": "percent"
   },
@@ -41,18 +41,18 @@
    "group": "Torwartspiel",
    "key": "goals_conceded",
    "title": "Gegentore",
-   "value": 19,
-   "per90": 1.4615384615384617,
-   "pct": 72.41379310344827,
+   "value": 20,
+   "per90": 1.4285714285714284,
+   "pct": 75.86206896551724,
    "fmt": "number"
   },
   {
    "group": "Torwartspiel",
    "key": "goals_prevented",
    "title": "Verhinderte Tore",
-   "value": -2.36,
-   "per90": -0.18184615384615382,
-   "pct": 13.793103448275861,
+   "value": -2.15,
+   "per90": -0.15328571428571428,
+   "pct": 24.137931034482758,
    "fmt": "fraction"
   },
   {
@@ -60,7 +60,7 @@
    "key": "clean_sheet_team_title",
    "title": "Spiele ohne Gegentor",
    "value": 4,
-   "per90": 0.3076923076923077,
+   "per90": 0.2857142857142857,
    "pct": 65.51724137931035,
    "fmt": "number"
   },
@@ -78,8 +78,8 @@
    "key": "penalty_goals_conceded",
    "title": "Penalties conceded",
    "value": 1,
-   "per90": 0.07692307692307693,
-   "pct": 24.137931034482758,
+   "per90": 0.07142857142857142,
+   "pct": 31.03448275862069,
    "fmt": "number"
   },
   {
@@ -88,7 +88,7 @@
    "title": "Penalty saves %",
    "value": 0.0,
    "per90": 0,
-   "pct": 44.827586206896555,
+   "pct": 41.37931034482759,
    "fmt": "percent"
   },
   {
@@ -105,34 +105,34 @@
    "key": "keeper_sweeper",
    "title": "Acted as sweeper",
    "value": 1,
-   "per90": 0.07692307692307693,
-   "pct": 13.793103448275861,
+   "per90": 0.07142857142857142,
+   "pct": 10.344827586206897,
    "fmt": "number"
   },
   {
    "group": "Torwartspiel",
    "key": "keeper_high_claim",
    "title": "High claims",
-   "value": 11,
-   "per90": 0.8461538461538461,
-   "pct": 51.724137931034484,
+   "value": 12,
+   "per90": 0.8571428571428572,
+   "pct": 44.827586206896555,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "successful_passes",
    "title": "Angekommene Pässe",
-   "value": 289,
-   "per90": 22.230769230769234,
-   "pct": 44.827586206896555,
+   "value": 311,
+   "per90": 22.214285714285715,
+   "pct": 48.275862068965516,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "successful_passes_accuracy",
    "title": "Passquote",
-   "value": 76.9,
-   "per90": 76.86170212765957,
+   "value": 77.2,
+   "per90": 77.1712158808933,
    "pct": 82.75862068965517,
    "fmt": "percent"
   },
@@ -140,17 +140,17 @@
    "group": "Distribution",
    "key": "long_balls_accurate",
    "title": "Lange Bälle angekommen",
-   "value": 71,
-   "per90": 5.461538461538462,
-   "pct": 24.137931034482758,
+   "value": 76,
+   "per90": 5.428571428571429,
+   "pct": 20.689655172413794,
    "fmt": "number"
   },
   {
    "group": "Distribution",
    "key": "long_ball_succeeeded_accuracy",
    "title": "Quote lange Bälle",
-   "value": 45.5,
-   "per90": 45.51282051282051,
+   "value": 45.8,
+   "per90": 45.78313253012048,
    "pct": 82.75862068965517,
    "fmt": "percent"
   },
@@ -159,7 +159,7 @@
    "key": "expected_assists",
    "title": "xA",
    "value": 0.15,
-   "per90": 0.011490976153846156,
+   "per90": 0.010670192142857145,
    "pct": 82.75862068965517,
    "fmt": "fraction"
   },
@@ -188,7 +188,7 @@
    {
     "key": "keeper_sweeper_actions",
     "title": "Sweeper actions",
-    "value": 0.11
+    "value": 0.07
    },
    {
     "key": "goals_conceded",
@@ -198,40 +198,40 @@
    {
     "key": "save_percentage",
     "title": "Save percentage",
-    "value": 0.57
+    "value": 0.46
    },
    {
     "key": "keeper_high_claim",
     "title": "High claims",
-    "value": 0.75
+    "value": 0.69
    },
    {
     "key": "clean_sheet",
     "title": "Clean sheets",
-    "value": 0.63
+    "value": 0.64
    },
    {
     "key": "long_ball_succeeeded_accuracy",
     "title": "Long ball percentage",
-    "value": 0.74
+    "value": 0.78
    }
   ]
  },
  "seasons": [
   {
    "season": "2026/2027",
-   "apps": 18,
+   "apps": 19,
    "goals": 0,
    "assists": 0,
-   "rating": 6.99,
+   "rating": 6.98,
    "competitions": [
     {
      "league": "Bundesliga",
      "league_id": 54,
-     "apps": 13,
+     "apps": 14,
      "goals": 0,
      "assists": 0,
-     "rating": 6.69
+     "rating": 6.71
     },
     {
      "league": "Europa League",
@@ -627,7 +627,7 @@
     "team": "Bayer Leverkusen",
     "start": "2025-06-03",
     "end": null,
-    "apps": 52,
+    "apps": 53,
     "goals": 0,
     "kind": null
    },
@@ -739,5 +739,5 @@
   }
  ],
  "v": 2,
- "fetched_at": "2026-12-19T14:58:37+00:00"
+ "fetched_at": "2026-12-26T15:41:14+00:00"
 }
