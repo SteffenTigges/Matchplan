@@ -13,8 +13,8 @@
  "contract_end": "2029-06-30",
  "positions": [
   {
-   "label": "Rechtsaußen",
-   "short": "RW",
+   "label": "Stürmer",
+   "short": "ST",
    "main": true
   },
   {
@@ -23,8 +23,8 @@
    "main": false
   },
   {
-   "label": "Stürmer",
-   "short": "ST",
+   "label": "Rechtsaußen",
+   "short": "RW",
    "main": false
   }
  ],
@@ -35,7 +35,7 @@
    "title": "Tore",
    "value": 1,
    "per90": 0.5,
-   "pct": 60.78431372549019,
+   "pct": 58.82352941176471,
    "fmt": "number"
   },
   {
@@ -44,7 +44,7 @@
    "title": "xG",
    "value": 1.48,
    "per90": 0.7388,
-   "pct": 82.35294117647058,
+   "pct": 78.43137254901961,
    "fmt": "fraction"
   },
   {
@@ -53,7 +53,7 @@
    "title": "xGOT",
    "value": 0.65,
    "per90": 0.32625,
-   "pct": 37.254901960784316,
+   "pct": 33.33333333333333,
    "fmt": "fraction"
   },
   {
@@ -62,7 +62,7 @@
    "title": "xG ohne Elfmeter",
    "value": 1.48,
    "per90": 0.7388,
-   "pct": 86.27450980392157,
+   "pct": 84.31372549019608,
    "fmt": "fraction"
   },
   {
@@ -150,9 +150,9 @@
    "group": "Passspiel",
    "key": "line_breaking_passes",
    "title": "Linien brechende Pässe",
-   "value": 7,
-   "per90": 3.5,
-   "pct": 82.35294117647058,
+   "value": 8,
+   "per90": 4,
+   "pct": 88.23529411764706,
    "fmt": "number"
   },
   {
@@ -197,7 +197,7 @@
    "title": "Erfolgreiche Dribblings",
    "value": 2,
    "per90": 1,
-   "pct": 66.66666666666666,
+   "pct": 64.70588235294117,
    "fmt": "number"
   },
   {
@@ -251,7 +251,7 @@
    "title": "Ballkontakte",
    "value": 99,
    "per90": 49.50000000000001,
-   "pct": 88.23529411764706,
+   "pct": 90.19607843137256,
    "fmt": "number"
   },
   {
@@ -287,7 +287,7 @@
    "title": "Tacklings",
    "value": 1,
    "per90": 0.5,
-   "pct": 29.411764705882355,
+   "pct": 33.33333333333333,
    "fmt": "number"
   },
   {
@@ -314,7 +314,7 @@
    "title": "Fouls",
    "value": 1,
    "per90": 0.5,
-   "pct": 84.31372549019608,
+   "pct": 86.27450980392157,
    "fmt": "number"
   },
   {
@@ -341,7 +341,7 @@
    "title": "Ausgedribbelt worden",
    "value": 1,
    "per90": 0.5,
-   "pct": 35.294117647058826,
+   "pct": 31.372549019607842,
    "fmt": "number"
   },
   {
@@ -377,7 +377,7 @@
    "title": "Zugelassene xG während auf dem Platz",
    "value": 4.42,
    "per90": 2.2075500000000003,
-   "pct": 27.450980392156865,
+   "pct": 25.49019607843137,
    "fmt": "fraction"
   },
   {
@@ -400,37 +400,37 @@
   }
  ],
  "traits": {
-  "title": "Stats compared to other attacking midfielders/wingers",
+  "title": "Stats compared to other forwards",
   "items": [
    {
     "key": "chances_created",
     "title": "Chances created",
-    "value": 0.35
+    "value": 0.9
    },
    {
     "key": "aerials_won",
     "title": "Aerial duels",
-    "value": 0.65
+    "value": 0.23
    },
    {
     "key": "defensive_actions",
     "title": "Defensive actions",
-    "value": 0.61
+    "value": 0.86
    },
    {
     "key": "goals",
     "title": "Goals",
-    "value": 0.6
+    "value": 0.26
    },
    {
     "key": "shot_attempts",
     "title": "Shot attempts",
-    "value": 0.96
+    "value": 0.94
    },
    {
     "key": "touches",
     "title": "Touches",
-    "value": 0.02
+    "value": 0.6
    }
   ]
  },
@@ -873,5 +873,5 @@
   }
  ],
  "v": 2,
- "fetched_at": "2026-12-20T15:14:18+00:00"
+ "fetched_at": "2026-12-27T16:06:53+00:00"
 }
