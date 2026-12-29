@@ -227,8 +227,24 @@
   "senior": [
    {
     "team": "Bayer Leverkusen",
-    "start": "2026-02-02",
+    "start": "2027-07-01",
     "end": null,
+    "apps": null,
+    "goals": null,
+    "kind": "Leihende"
+   },
+   {
+    "team": "Wolfsburg",
+    "start": "2027-01-01",
+    "end": "2027-06-30",
+    "apps": null,
+    "goals": null,
+    "kind": "Leihe"
+   },
+   {
+    "team": "Bayer Leverkusen",
+    "start": "2026-02-02",
+    "end": "2027-01-01",
     "apps": 3,
     "goals": 0,
     "kind": "Leihende"
@@ -315,6 +331,13 @@
  "transfers": [
   {
    "from": "Leverkusen",
+   "to": "Wolfsburg",
+   "date": "2027-01-01",
+   "fee": "Leihe",
+   "loan": true
+  },
+  {
+   "from": "Leverkusen",
    "to": "Sturm Graz",
    "date": "2025-07-02",
    "fee": "Leihe",
@@ -336,5 +359,5 @@
   }
  ],
  "v": 2,
- "fetched_at": "2026-12-21T23:06:05+00:00"
+ "fetched_at": "2026-12-29T00:39:50+00:00"
 }
