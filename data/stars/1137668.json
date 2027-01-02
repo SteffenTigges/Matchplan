@@ -1,0 +1,865 @@
+{
+ "id": 1137668,
+ "name": "Moisés Caicedo",
+ "team": null,
+ "team_name": "Chelsea",
+ "birth_date": "2001-11-02",
+ "age": 25,
+ "height_cm": 178,
+ "foot": "rechts",
+ "country": "Ecuador",
+ "shirt": 25,
+ "market_value": 101772641,
+ "contract_end": "2033-06-30",
+ "positions": [
+  {
+   "label": "Defensives Mittelfeld",
+   "short": "DM",
+   "main": true
+  },
+  {
+   "label": "Innenverteidiger",
+   "short": "CB",
+   "main": false
+  },
+  {
+   "label": "Zentrales Mittelfeld",
+   "short": "CM",
+   "main": false
+  }
+ ],
+ "stats": [
+  {
+   "group": "Abschluss",
+   "key": "goals",
+   "title": "Tore",
+   "value": 3,
+   "per90": 0.254957507082153,
+   "pct": 89.1566265060241,
+   "fmt": "number"
+  },
+  {
+   "group": "Abschluss",
+   "key": "expected_goals",
+   "title": "xG",
+   "value": 0.38,
+   "per90": 0.03248158662920295,
+   "pct": 25.301204819277107,
+   "fmt": "fraction"
+  },
+  {
+   "group": "Abschluss",
+   "key": "expected_goals_on_target",
+   "title": "xGOT",
+   "value": 0.91,
+   "per90": 0.07709065341409137,
+   "pct": 66.26506024096386,
+   "fmt": "fraction"
+  },
+  {
+   "group": "Abschluss",
+   "key": "non_penalty_xg",
+   "title": "xG ohne Elfmeter",
+   "value": 0.38,
+   "per90": 0.03248158662920295,
+   "pct": 25.301204819277107,
+   "fmt": "fraction"
+  },
+  {
+   "group": "Abschluss",
+   "key": "shots",
+   "title": "Schüsse",
+   "value": 6,
+   "per90": 0.509915014164306,
+   "pct": 18.072289156626507,
+   "fmt": "number"
+  },
+  {
+   "group": "Abschluss",
+   "key": "ShotsOnTarget",
+   "title": "Schüsse aufs Tor",
+   "value": 3,
+   "per90": 0.254957507082153,
+   "pct": 50.602409638554214,
+   "fmt": "number"
+  },
+  {
+   "group": "Abschluss",
+   "key": "headed_shots",
+   "title": "Kopfballschüsse",
+   "value": 3,
+   "per90": 0.254957507082153,
+   "pct": 85.54216867469879,
+   "fmt": "number"
+  },
+  {
+   "group": "Physical",
+   "key": "physical_metrics_topspeed",
+   "title": "Top Speed",
+   "value": 32.5,
+   "per90": 32.5,
+   "pct": 56.62650602409639,
+   "fmt": "kph"
+  },
+  {
+   "group": "Physical",
+   "key": "physical_metrics_distance_covered",
+   "title": "Total Distance Covered",
+   "value": 121642.4,
+   "per90": 10337.877567280453,
+   "pct": 0,
+   "fmt": "meter"
+  },
+  {
+   "group": "Physical",
+   "key": "physical_metrics_running",
+   "title": "Running",
+   "value": 24376.0,
+   "per90": 2071.6179261464235,
+   "pct": 2.4096385542168677,
+   "fmt": "meter"
+  },
+  {
+   "group": "Physical",
+   "key": "physical_metrics_sprinting",
+   "title": "Sprinting",
+   "value": 1329.1,
+   "per90": 112.95112415346141,
+   "pct": 12.048192771084338,
+   "fmt": "meter"
+  },
+  {
+   "group": "Physical",
+   "key": "physical_metrics_number_of_sprints",
+   "title": "Number of Sprints",
+   "value": 68,
+   "per90": 5.779036827195468,
+   "pct": 13.253012048192772,
+   "fmt": "number"
+  },
+  {
+   "group": "Passspiel",
+   "key": "assists",
+   "title": "Vorlagen",
+   "value": 1,
+   "per90": 0.08498583569405099,
+   "pct": 55.42168674698795,
+   "fmt": "number"
+  },
+  {
+   "group": "Passspiel",
+   "key": "expected_assists",
+   "title": "xA",
+   "value": 0.87,
+   "per90": 0.07370604502918363,
+   "pct": 45.78313253012048,
+   "fmt": "fraction"
+  },
+  {
+   "group": "Passspiel",
+   "key": "successful_passes",
+   "title": "Angekommene Pässe",
+   "value": 808,
+   "per90": 68.6685552407932,
+   "pct": 92.7710843373494,
+   "fmt": "number"
+  },
+  {
+   "group": "Passspiel",
+   "key": "successful_passes_accuracy",
+   "title": "Passquote",
+   "value": 91.2,
+   "per90": 91.19638826185101,
+   "pct": 85.54216867469879,
+   "fmt": "percent"
+  },
+  {
+   "group": "Passspiel",
+   "key": "long_balls_accurate",
+   "title": "Lange Bälle angekommen",
+   "value": 34,
+   "per90": 2.889518413597734,
+   "pct": 80.72289156626506,
+   "fmt": "number"
+  },
+  {
+   "group": "Passspiel",
+   "key": "long_ball_succeeeded_accuracy",
+   "title": "Quote lange Bälle",
+   "value": 59.6,
+   "per90": 59.64912280701754,
+   "pct": 68.67469879518072,
+   "fmt": "percent"
+  },
+  {
+   "group": "Passspiel",
+   "key": "line_breaking_passes",
+   "title": "Linien brechende Pässe",
+   "value": 141,
+   "per90": 11.983002832861189,
+   "pct": 55.42168674698795,
+   "fmt": "number"
+  },
+  {
+   "group": "Passspiel",
+   "key": "chances_created",
+   "title": "Torchancen vorbereitet",
+   "value": 11,
+   "per90": 0.9348441926345609,
+   "pct": 46.98795180722892,
+   "fmt": "number"
+  },
+  {
+   "group": "Passspiel",
+   "key": "big_chance_created_team_title",
+   "title": "Großchancen vorbereitet",
+   "value": 2,
+   "per90": 0.16997167138810199,
+   "pct": 61.44578313253012,
+   "fmt": "number"
+  },
+  {
+   "group": "Ballbesitz & Dribbling",
+   "key": "dribbles_succeeded",
+   "title": "Erfolgreiche Dribblings",
+   "value": 8,
+   "per90": 0.6798866855524079,
+   "pct": 67.46987951807229,
+   "fmt": "number"
+  },
+  {
+   "group": "Ballbesitz & Dribbling",
+   "key": "won_contest_subtitle",
+   "title": "Dribbling-Quote",
+   "value": 57.1,
+   "per90": 57.142857142857146,
+   "pct": 60.24096385542169,
+   "fmt": "percent"
+  },
+  {
+   "group": "Ballbesitz & Dribbling",
+   "key": "duel_won",
+   "title": "Zweikämpfe gewonnen",
+   "value": 67,
+   "per90": 5.694050991501416,
+   "pct": 62.65060240963856,
+   "fmt": "number"
+  },
+  {
+   "group": "Ballbesitz & Dribbling",
+   "key": "duel_won_percent",
+   "title": "Zweikampfquote",
+   "value": 60.4,
+   "per90": 60.36036036036036,
+   "pct": 87.95180722891565,
+   "fmt": "percent"
+  },
+  {
+   "group": "Ballbesitz & Dribbling",
+   "key": "aerials_won",
+   "title": "Luftzweikämpfe gewonnen",
+   "value": 8,
+   "per90": 0.6798866855524079,
+   "pct": 25.301204819277107,
+   "fmt": "number"
+  },
+  {
+   "group": "Ballbesitz & Dribbling",
+   "key": "aerials_won_percent",
+   "title": "Luftzweikampfquote",
+   "value": 66.7,
+   "per90": 66.66666666666667,
+   "pct": 86.74698795180723,
+   "fmt": "percent"
+  },
+  {
+   "group": "Ballbesitz & Dribbling",
+   "key": "touches",
+   "title": "Ballkontakte",
+   "value": 1062,
+   "per90": 90.25495750708215,
+   "pct": 91.56626506024097,
+   "fmt": "number"
+  },
+  {
+   "group": "Ballbesitz & Dribbling",
+   "key": "touches_opp_box",
+   "title": "Ballaktionen im gegn. Strafraum",
+   "value": 20,
+   "per90": 1.6997167138810199,
+   "pct": 67.46987951807229,
+   "fmt": "number"
+  },
+  {
+   "group": "Ballbesitz & Dribbling",
+   "key": "dispossessed",
+   "title": "Ballverluste im Zweikampf",
+   "value": 7,
+   "per90": 0.5949008498583569,
+   "pct": 56.62650602409639,
+   "fmt": "number"
+  },
+  {
+   "group": "Ballbesitz & Dribbling",
+   "key": "fouls_won",
+   "title": "Gefoult worden",
+   "value": 26,
+   "per90": 2.2096317280453257,
+   "pct": 89.1566265060241,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "defensive_actions",
+   "title": "Defensivaktionen",
+   "value": 140,
+   "per90": 11.89801699716714,
+   "pct": 78.3132530120482,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "matchstats.headers.tackles",
+   "title": "Tacklings",
+   "value": 26,
+   "per90": 2.2096317280453257,
+   "pct": 59.036144578313255,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "interceptions",
+   "title": "Abgefangene Bälle",
+   "value": 27,
+   "per90": 2.2946175637393766,
+   "pct": 95.18072289156626,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "blocked_shots",
+   "title": "Geblockte Abschlüsse",
+   "value": 5,
+   "per90": 0.42492917847025496,
+   "pct": 66.26506024096386,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "fouls",
+   "title": "Fouls",
+   "value": 18,
+   "per90": 1.529745042492918,
+   "pct": 43.373493975903614,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "recoveries",
+   "title": "Ballgewinne",
+   "value": 69,
+   "per90": 5.864022662889519,
+   "pct": 71.08433734939759,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "poss_won_att_3rd_team_title",
+   "title": "Ballgewinne im Angriffsdrittel",
+   "value": 5,
+   "per90": 0.42492917847025496,
+   "pct": 49.39759036144578,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "dribbled_past",
+   "title": "Ausgedribbelt worden",
+   "value": 9,
+   "per90": 0.764872521246459,
+   "pct": 60.24096385542169,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "clearances",
+   "title": "Klärungen",
+   "value": 13,
+   "per90": 1.1048158640226629,
+   "pct": 20.481927710843372,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "clean_sheet_team_title",
+   "title": "Spiele ohne Gegentor",
+   "value": 1,
+   "per90": 0.08498583569405099,
+   "pct": 45.78313253012048,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "goals_conceded_while_on_pitch",
+   "title": "Gegentore während auf dem Platz",
+   "value": 12,
+   "per90": 1.019830028328612,
+   "pct": 74.69879518072288,
+   "fmt": "number"
+  },
+  {
+   "group": "Defensive",
+   "key": "expected_goals_against_while_on_pitch",
+   "title": "Zugelassene xG während auf dem Platz",
+   "value": 14.37,
+   "per90": 1.2215099388749335,
+   "pct": 81.92771084337349,
+   "fmt": "fraction"
+  },
+  {
+   "group": "Disziplin",
+   "key": "yellow_cards",
+   "title": "Gelbe Karten",
+   "value": 4,
+   "per90": 0.33994334277620397,
+   "pct": 26.506024096385545,
+   "fmt": "number"
+  },
+  {
+   "group": "Disziplin",
+   "key": "red_cards",
+   "title": "Rote Karten",
+   "value": 0,
+   "per90": 0,
+   "pct": 100,
+   "fmt": "number"
+  }
+ ],
+ "traits": {
+  "title": "Stats compared to other midfielders",
+  "items": [
+   {
+    "key": "chances_created",
+    "title": "Chances created",
+    "value": 0.51
+   },
+   {
+    "key": "aerials_won",
+    "title": "Aerial duels",
+    "value": 0.29
+   },
+   {
+    "key": "defensive_actions",
+    "title": "Defensive actions",
+    "value": 0.7
+   },
+   {
+    "key": "goals",
+    "title": "Goals",
+    "value": 0.66
+   },
+   {
+    "key": "shot_attempts",
+    "title": "Shot attempts",
+    "value": 0.3
+   },
+   {
+    "key": "touches",
+    "title": "Touches",
+    "value": 0.93
+   }
+  ]
+ },
+ "seasons": [
+  {
+   "season": "2026/2027",
+   "apps": 15,
+   "goals": 3,
+   "assists": 1,
+   "rating": 7.51,
+   "competitions": [
+    {
+     "league": "Premier League",
+     "league_id": 47,
+     "apps": 14,
+     "goals": 3,
+     "assists": 1,
+     "rating": 7.49
+    },
+    {
+     "league": "EFL Cup",
+     "league_id": 133,
+     "apps": 1,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.86
+    }
+   ]
+  },
+  {
+   "season": "2025/2026",
+   "apps": 55,
+   "goals": 5,
+   "assists": 2,
+   "rating": 7.21,
+   "competitions": [
+    {
+     "league": "Premier League",
+     "league_id": 47,
+     "apps": 33,
+     "goals": 3,
+     "assists": 1,
+     "rating": 7.18
+    },
+    {
+     "league": "FA Cup",
+     "league_id": 132,
+     "apps": 4,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.51
+    },
+    {
+     "league": "EFL Cup",
+     "league_id": 133,
+     "apps": 3,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.69
+    },
+    {
+     "league": "Champions League",
+     "league_id": 42,
+     "apps": 10,
+     "goals": 2,
+     "assists": 0,
+     "rating": 7.05
+    },
+    {
+     "league": "FIFA Club World Cup",
+     "league_id": 78,
+     "apps": 5,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.6
+    }
+   ]
+  },
+  {
+   "season": "2024/2025",
+   "apps": 45,
+   "goals": 2,
+   "assists": 3,
+   "rating": 7.5,
+   "competitions": [
+    {
+     "league": "Premier League",
+     "league_id": 47,
+     "apps": 38,
+     "goals": 1,
+     "assists": 2,
+     "rating": 7.49
+    },
+    {
+     "league": "FA Cup",
+     "league_id": 132,
+     "apps": 1,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.77
+    },
+    {
+     "league": "Conference League",
+     "league_id": 10216,
+     "apps": 6,
+     "goals": 1,
+     "assists": 1,
+     "rating": 7.72
+    }
+   ]
+  },
+  {
+   "season": "2023/2024",
+   "apps": 48,
+   "goals": 1,
+   "assists": 4,
+   "rating": 7.11,
+   "competitions": [
+    {
+     "league": "Premier League",
+     "league_id": 47,
+     "apps": 35,
+     "goals": 1,
+     "assists": 3,
+     "rating": 7.05
+    },
+    {
+     "league": "FA Cup",
+     "league_id": 132,
+     "apps": 6,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.24
+    },
+    {
+     "league": "EFL Cup",
+     "league_id": 133,
+     "apps": 7,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.34
+    }
+   ]
+  },
+  {
+   "season": "2022/2023",
+   "apps": 43,
+   "goals": 1,
+   "assists": 1,
+   "rating": 7.32,
+   "competitions": [
+    {
+     "league": "Premier League",
+     "league_id": 47,
+     "apps": 37,
+     "goals": 1,
+     "assists": 1,
+     "rating": 7.32
+    },
+    {
+     "league": "FA Cup",
+     "league_id": 132,
+     "apps": 4,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.57
+    },
+    {
+     "league": "EFL Cup",
+     "league_id": 133,
+     "apps": 2,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.02
+    }
+   ]
+  },
+  {
+   "season": "2021/2022",
+   "apps": 9,
+   "goals": 1,
+   "assists": 1,
+   "rating": 7.25,
+   "competitions": [
+    {
+     "league": "Premier League",
+     "league_id": 47,
+     "apps": 8,
+     "goals": 1,
+     "assists": 1,
+     "rating": 7.41
+    },
+    {
+     "league": "FA Cup",
+     "league_id": 132,
+     "apps": 1,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.02
+    }
+   ]
+  },
+  {
+   "season": "2021/2022",
+   "apps": 14,
+   "goals": 2,
+   "assists": 0,
+   "rating": 6.71,
+   "competitions": [
+    {
+     "league": "First Division A",
+     "league_id": 40,
+     "apps": 12,
+     "goals": 1,
+     "assists": 0,
+     "rating": 6.71
+    },
+    {
+     "league": "Belgian Cup",
+     "league_id": 149,
+     "apps": 2,
+     "goals": 1,
+     "assists": 0,
+     "rating": null
+    }
+   ]
+  },
+  {
+   "season": "2021/2022",
+   "apps": 1,
+   "goals": 0,
+   "assists": 1,
+   "rating": 7.96,
+   "competitions": [
+    {
+     "league": "EFL Cup",
+     "league_id": 133,
+     "apps": 1,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.96
+    }
+   ]
+  },
+  {
+   "season": "2020",
+   "apps": 28,
+   "goals": 6,
+   "assists": 2,
+   "rating": 6.88,
+   "competitions": [
+    {
+     "league": "Serie A",
+     "league_id": 246,
+     "apps": 22,
+     "goals": 4,
+     "assists": 1,
+     "rating": null
+    },
+    {
+     "league": "Copa Libertadores",
+     "league_id": 45,
+     "apps": 6,
+     "goals": 2,
+     "assists": 1,
+     "rating": 6.88
+    }
+   ]
+  },
+  {
+   "season": "2019",
+   "apps": 3,
+   "goals": 0,
+   "assists": 0,
+   "rating": null,
+   "competitions": [
+    {
+     "league": "Serie A",
+     "league_id": 246,
+     "apps": 3,
+     "goals": 0,
+     "assists": 0,
+     "rating": null
+    }
+   ]
+  }
+ ],
+ "career": {
+  "senior": [
+   {
+    "team": "Chelsea",
+    "start": "2023-08-14",
+    "end": null,
+    "apps": 163,
+    "goals": 11,
+    "kind": null
+   },
+   {
+    "team": "Brighton & Hove Albion",
+    "start": "2022-01-13",
+    "end": "2023-08-14",
+    "apps": 52,
+    "goals": 2,
+    "kind": "Leihende"
+   },
+   {
+    "team": "Beerschot",
+    "start": "2021-09-01",
+    "end": "2022-01-12",
+    "apps": 14,
+    "goals": 2,
+    "kind": "Leihe"
+   },
+   {
+    "team": "Brighton & Hove Albion",
+    "start": "2021-02-01",
+    "end": "2021-08-31",
+    "apps": 1,
+    "goals": 0,
+    "kind": null
+   },
+   {
+    "team": "Independiente del Valle",
+    "start": "2016-08-23",
+    "end": "2021-02-01",
+    "apps": 31,
+    "goals": 6,
+    "kind": null
+   }
+  ],
+  "youth": [
+   {
+    "team": "Brighton & Hove Albion U23",
+    "start": "2021-02-25",
+    "end": "2023-08-14",
+    "apps": 5,
+    "goals": 0,
+    "kind": null
+   },
+   {
+    "team": "CSD Independiente del Valle Under 20",
+    "start": "2020-01-01",
+    "end": "2021-02-01",
+    "apps": 3,
+    "goals": 1,
+    "kind": null
+   },
+   {
+    "team": "CSD Independiente del Valle Under 17",
+    "start": "2016-01-01",
+    "end": "2017-12-31",
+    "apps": null,
+    "goals": null,
+    "kind": null
+   }
+  ],
+  "national": [
+   {
+    "team": "Ecuador",
+    "start": "2020-10-03",
+    "end": null,
+    "apps": 67,
+    "goals": 4,
+    "kind": null
+   }
+  ],
+  "national_youth": []
+ },
+ "transfers": [
+  {
+   "from": "Brighton",
+   "to": "Chelsea",
+   "date": "2023-08-14",
+   "fee": "fee",
+   "loan": false
+  },
+  {
+   "from": "Brighton",
+   "to": "Beerschot",
+   "date": "2021-08-31",
+   "fee": "Leihe",
+   "loan": true
+  },
+  {
+   "from": "C.S.D. Independiente del Valle",
+   "to": "Brighton",
+   "date": "2021-02-01",
+   "fee": "fee",
+   "loan": false
+  }
+ ],
+ "v": 2,
+ "fetched_at": "2027-01-02T16:14:36+00:00",
+ "star_rating": 7.49,
+ "star_league": 47
+}
